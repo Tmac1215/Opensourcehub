@@ -1,0 +1,1245 @@
+{
+  "_comment": "Head-to-head comparison pages. a and b are tool slugs from software.json; a page is skipped if either tool is missing.",
+  "comparisons": [
+    {
+      "slug": "bitwarden-vs-vaultwarden",
+      "a": "bitwarden",
+      "b": "vaultwarden",
+      "intro": "Bitwarden is the official server behind the Bitwarden password manager, written in C# with SQL Server. Vaultwarden is an unofficial, lighter server written in Rust that speaks the same API, so the regular Bitwarden apps and browser extensions work with it. The main difference is weight and backing. Bitwarden is the full, company-backed stack made of several services. Vaultwarden is a small community project that is easy to run on modest hardware.",
+      "choose_a": [
+        "It is the official server, built and supported by Bitwarden itself.",
+        "You want features and fixes to arrive from the same team as the apps.",
+        "Your company needs vendor-backed software for audits or compliance."
+      ],
+      "choose_b": [
+        "It runs comfortably on small hardware like a Raspberry Pi or tiny VPS.",
+        "Setup is a single container instead of a multi-service Docker stack.",
+        "It still works with the official Bitwarden apps and browser extensions."
+      ],
+      "verdict": "Pick Vaultwarden if you are self-hosting for yourself, your family or a small team and want something light and simple to run. Pick the official Bitwarden server if you are a business that needs vendor support and the official code path. Both work with the same apps, so your day-to-day experience is very similar.",
+      "faqs": [
+        {
+          "question": "Is Vaultwarden the same as Bitwarden?",
+          "answer": "No. Vaultwarden is an unofficial server that implements the Bitwarden client API in Rust. It works with the official Bitwarden apps, but it is not associated with Bitwarden, Inc. If you hit a bug while using Vaultwarden, report it to the Vaultwarden project, not to Bitwarden's support channels."
+        },
+        {
+          "question": "Can I migrate from Bitwarden to Vaultwarden?",
+          "answer": "Yes, in most cases. Since both servers work with the same Bitwarden clients, you can export your vault from a Bitwarden app and import it into an account on your Vaultwarden server. Attachments and organization data may need extra steps, so check the Vaultwarden docs and keep a backup before you switch."
+        },
+        {
+          "question": "Which is easier to self-host, Bitwarden or Vaultwarden?",
+          "answer": "Vaultwarden is usually easier. It runs as a single lightweight container and is designed for setups where the official server would be too heavy. The official Bitwarden server uses several Docker containers and SQL Server, which needs more memory and more care. Either way, you will need HTTPS for the web vault to work."
+        }
+      ]
+    },
+    {
+      "slug": "nocodb-vs-baserow",
+      "a": "nocodb",
+      "b": "baserow",
+      "intro": "NocoDB and Baserow are both no-code database tools that people use in place of Airtable. You get a spreadsheet-style interface on top of real tables, plus views, automations, apps and AI features. The biggest difference is how they treat your data and licensing. NocoDB can connect straight to an existing PostgreSQL or MySQL database and build on the real tables. Baserow is open core under MIT, while NocoDB now uses a Sustainable Use License.",
+      "choose_a": [
+        "It can sit on top of your existing PostgreSQL or MySQL database.",
+        "It can import data from Airtable, CSV, Excel and JSON.",
+        "Grid, kanban, calendar, gallery and form views come built in."
+      ],
+      "choose_b": [
+        "Its non-premium features are under the permissive MIT license.",
+        "It bundles databases, automations, apps, dashboards and AI agents together.",
+        "Self-hosting has no storage restrictions, according to the project."
+      ],
+      "verdict": "Pick NocoDB if you already have a SQL database and want a friendly interface and API on top of it without moving data. Pick Baserow if you want a classic open-source license for the core and an all-in-one no-code workspace. Check each project's license before building a commercial product on it.",
+      "faqs": [
+        {
+          "question": "Is NocoDB still open source?",
+          "answer": "NocoDB's README says the project is licensed under a Sustainable Use License. That is a source-available license with limits, not a standard OSI open-source license like MIT or AGPL. You can still self-host it, but read the license text to see whether your intended use is allowed, especially for commercial products."
+        },
+        {
+          "question": "Can I move my data from Airtable to NocoDB or Baserow?",
+          "answer": "NocoDB lists importing from Airtable, CSV, Excel and JSON in its README. Baserow is also built as an Airtable alternative, and CSV is a common path between tools. Formulas, automations and linked records may not carry over exactly, so check each project's import docs and test with a copy first."
+        },
+        {
+          "question": "Which is easier to self-host, NocoDB or Baserow?",
+          "answer": "Both offer Docker-based installs. NocoDB has an auto-upstall script that sets up Docker Compose with PostgreSQL and Redis on a Linux server. Baserow also self-hosts with Docker and says it has no storage restrictions. For most people the effort is similar, so pick based on features and license."
+        }
+      ]
+    },
+    {
+      "slug": "medusa-vs-saleor",
+      "a": "medusa",
+      "b": "saleor",
+      "intro": "Medusa and Saleor are open-source, headless commerce platforms that developers use to build custom stores instead of using Shopify. Medusa is built with Node.js and TypeScript and gives you commerce modules plus a framework for customizing them. Saleor is written in Python and is GraphQL-only, so every part of the backend is reached through its API. The main difference is the stack and how you extend it: code modules in Medusa versus API-first apps and webhooks in Saleor.",
+      "choose_a": [
+        "Your team works in JavaScript or TypeScript and Node.js.",
+        "You want to customize commerce logic with modules and workflows in code.",
+        "You need a starting point for marketplaces, B2B or point of sale setups."
+      ],
+      "choose_b": [
+        "You want a GraphQL-only API for everything in the backend.",
+        "You prefer extending through separate apps and webhooks over plugins.",
+        "Native multichannel control over pricing, currencies and stock matters to you."
+      ],
+      "verdict": "Pick Medusa if your developers live in the JavaScript world and want to shape commerce logic directly in code. Pick Saleor if you want a strict API-first, GraphQL backend and plan to extend it with independent services in any language. Both are for teams with developers, not for store owners looking for a drag-and-drop builder.",
+      "faqs": [
+        {
+          "question": "Is Medusa better than Saleor?",
+          "answer": "Neither is better for everyone. Medusa fits teams that want a Node.js framework they can customize in code. Saleor fits teams that want a GraphQL-only, API-first backend and like building extensions as separate apps. Try a local install of each and see which model your developers find easier to work with."
+        },
+        {
+          "question": "Are Medusa and Saleor free to use?",
+          "answer": "Both are open source. Medusa uses an open-core model with an MIT-licensed core and some Enterprise Edition packages under a separate license. Saleor describes itself as a single open-source version without feature fragmentation. Both also offer managed cloud options, so check each project's site for current terms."
+        },
+        {
+          "question": "Do I need a developer to use Medusa or Saleor?",
+          "answer": "Yes, in practice. Both are headless platforms, which means you build or adapt a storefront and connect it to their APIs. Each ships an admin dashboard and starter storefront options, but setup, hosting and customization take developer skills. If you want a no-code store, these are probably not the right fit."
+        }
+      ]
+    },
+    {
+      "slug": "hoppscotch-vs-bruno",
+      "a": "hoppscotch",
+      "b": "bruno",
+      "intro": "Hoppscotch and Bruno are open-source API clients that people use in place of Postman or Insomnia. Hoppscotch is a lightweight API development tool that runs in the browser, as a desktop app and on the command line, with options for teams and self-hosting. Bruno is a desktop app that saves your collections as plain files in a folder. The main difference is where your work lives: Hoppscotch can sync through its workspace, while Bruno is offline-only and uses Git for sharing.",
+      "choose_a": [
+        "You want to send requests right in the browser with nothing to install.",
+        "It supports REST, GraphQL, WebSocket and other real-time protocols.",
+        "Your team wants shared workspaces and a self-hosted server."
+      ],
+      "choose_b": [
+        "Collections are plain files you can commit and review in Git.",
+        "It is offline-only, so nothing syncs to anyone's cloud.",
+        "The Bruno CLI runs your collections in CI pipelines."
+      ],
+      "verdict": "Pick Hoppscotch if you want a fast web-based client, shared team workspaces, or a self-hosted server your whole team can log into. Pick Bruno if you want your API collections to live next to your code in Git and never leave your machine. Many developers will be happy with either for everyday testing.",
+      "faqs": [
+        {
+          "question": "Is Bruno better than Hoppscotch?",
+          "answer": "It depends on how you work. Bruno is great if you want collections stored as files in your repo and shared through Git, with no cloud sync at all. Hoppscotch is great if you want to test APIs from a browser, use team workspaces, or run your own server. Try both on a real project."
+        },
+        {
+          "question": "Can I migrate from Postman to Hoppscotch or Bruno?",
+          "answer": "Both tools are positioned as Postman alternatives, and moving collections between API clients is a common need. Hoppscotch's README lists importing cURL commands and importing or exporting collections. Import formats change over time, so check each project's docs for current Postman import support before planning a big move."
+        },
+        {
+          "question": "Can I self-host Hoppscotch or Bruno?",
+          "answer": "Hoppscotch has self-hosting docs, so a team can run its own instance, with some features in an enterprise edition. Bruno does not need a server at all. It is an offline desktop app that stores collections on your own disk, and teams share them through Git or another version control tool."
+        }
+      ]
+    },
+    {
+      "slug": "posthog-vs-plausible-analytics",
+      "a": "posthog",
+      "b": "plausible-analytics",
+      "intro": "PostHog and Plausible Analytics are both open-source tools people use instead of Google Analytics, but they aim at different jobs. PostHog is a broad product platform with product analytics, web analytics, session replay, feature flags, experiments, error tracking and more. Plausible is a lightweight, cookie-free web analytics tool focused on privacy and a simple one-page dashboard. The main difference is scope: PostHog helps you study how people use your product, Plausible tells you about your site traffic.",
+      "choose_a": [
+        "You need product analytics, session replay and feature flags together.",
+        "You want to run experiments and track errors in the same tool.",
+        "You like digging into data with SQL and custom insights."
+      ],
+      "choose_b": [
+        "You want simple traffic stats on one clean page.",
+        "It uses no cookies and stores no personal data or IP addresses.",
+        "Its script is tiny and keeps your site fast."
+      ],
+      "verdict": "Pick Plausible if you run a website or blog and just want clear, privacy-friendly traffic numbers without cookie banners. Pick PostHog if you build a software product and want to understand user behavior, test changes and debug issues in one place. Plenty of teams would be over-served by PostHog and under-served by Plausible, so match the tool to the job.",
+      "faqs": [
+        {
+          "question": "Is PostHog better than Plausible Analytics?",
+          "answer": "They solve different problems. PostHog is a full product toolkit with analytics, session replay, feature flags and experiments. Plausible is a simple, privacy-first web analytics tool. If you only need visitor stats, Plausible is easier. If you need to understand how people use your app, PostHog does much more."
+        },
+        {
+          "question": "Can I import my Google Analytics data into Plausible?",
+          "answer": "Yes. Plausible's README says you can import your historical Google Analytics stats and continue where you left off. Some differences in how each tool counts visitors are normal, so expect the numbers to look a little different. Check Plausible's docs for the steps and which data is supported."
+        },
+        {
+          "question": "Which is easier to self-host, PostHog or Plausible?",
+          "answer": "Plausible is lighter. Its Community Edition is a focused analytics app, though some premium features like funnels and SSO are cloud-only. PostHog's open-source self-hosted version is meant for smaller volumes, and the project recommends its cloud once you grow. Read both projects' self-hosting docs for requirements before you start."
+        }
+      ]
+    },
+    {
+      "slug": "ghost-vs-writefreely",
+      "a": "ghost",
+      "b": "writefreely",
+      "intro": "Ghost and WriteFreely are open-source publishing platforms that people use in place of Medium or Substack. Ghost is a full publishing system with memberships, paid subscriptions and newsletters built in. WriteFreely is a clean, minimalist Markdown platform made for writers, with ActivityPub support so blogs can connect to the fediverse. The main difference is scope. Ghost helps you run a publication and earn from it. WriteFreely keeps the focus on simple, distraction-free writing.",
+      "choose_a": [
+        "You want to sell paid memberships and subscriptions to readers.",
+        "Newsletters to your members are built right into the platform.",
+        "You want themes and an API to shape your site."
+      ],
+      "choose_b": [
+        "You want a simple, distraction-free editor for plain writing.",
+        "Your blog can connect with fediverse sites over ActivityPub.",
+        "It runs as a single binary with SQLite or MySQL."
+      ],
+      "verdict": "Pick Ghost if you want to build an audience and earn money from it, with newsletters and paid memberships in one place. Pick WriteFreely if you just want to write and publish, keep things minimal and private, or connect with the fediverse. Ghost does more but asks more to run. WriteFreely is lighter and calmer.",
+      "faqs": [
+        {
+          "question": "Is Ghost better than WriteFreely?",
+          "answer": "Ghost is better if you want newsletters, memberships and paid subscriptions. WriteFreely is better if you want a calm, minimalist place to write, with privacy by default and federation through ActivityPub. They target different writers, so think about whether you want to run a publication or simply keep a blog."
+        },
+        {
+          "question": "Can I move my blog from WriteFreely to Ghost?",
+          "answer": "There is no official one-click migration between the two that we can confirm. Both work with text content, so moving posts usually means exporting your writing and importing it into the new platform, sometimes with a script. Check Ghost's and WriteFreely's docs for current import and export options before you plan a move."
+        },
+        {
+          "question": "Which is easier to self-host, Ghost or WriteFreely?",
+          "answer": "WriteFreely is usually simpler. It ships as a static binary and can use built-in SQLite, so a small server is enough. Ghost has a CLI that handles installs, including SSL setup, but it has more moving parts. Ghost also points people to its managed Ghost(Pro) service if they would rather not self-host."
+        }
+      ]
+    },
+    {
+      "slug": "frp-vs-rathole",
+      "a": "frp",
+      "b": "rathole",
+      "intro": "frp and Rathole are open-source reverse proxies that expose a service behind NAT or a firewall to the internet through a server with a public IP, much like ngrok. frp is written in Go and supports TCP, UDP, HTTP and HTTPS, with domain-based routing, dashboards and a P2P mode. Rathole is written in Rust and focuses on being small, fast and secure. The main difference is breadth versus lightness: frp has more features, Rathole uses fewer resources.",
+      "choose_a": [
+        "You need HTTP and HTTPS routing to internal services by domain name.",
+        "It offers a server dashboard, client admin UI and Prometheus metrics.",
+        "P2P mode can connect clients directly in some setups."
+      ],
+      "choose_b": [
+        "Its binary can be tiny enough for routers and embedded devices.",
+        "Per-service tokens are mandatory, and Noise or TLS encryption is easy.",
+        "Its benchmarks show high throughput with low memory use."
+      ],
+      "verdict": "Pick frp if you want a feature-rich tunnel with domain-based HTTP routing, dashboards and lots of configuration options. Pick Rathole if you mainly forward TCP or UDP ports and care about low memory use, small binaries and simple, secure defaults. If you already know frp, Rathole's configuration will feel familiar.",
+      "faqs": [
+        {
+          "question": "Is Rathole faster than frp?",
+          "answer": "Rathole's own benchmarks say it has similar latency to frp but can handle more connections and more bandwidth with less memory. Results always depend on your setup, so test with your real traffic. If raw performance and low resource use matter most, Rathole is worth a close look."
+        },
+        {
+          "question": "Can I migrate from frp to Rathole?",
+          "answer": "Yes, but you will rewrite your config by hand. Rathole's README says its usage is very similar to frp. The main differences are that each service is configured on both the client and server side, and a token is mandatory. Plan the new config, test one service, then move the rest."
+        },
+        {
+          "question": "Can frp or Rathole replace ngrok?",
+          "answer": "Both can expose a local service to the internet through your own server, which is the core of what ngrok does. You need a server with a public IP to run the server side. frp adds HTTP features like domain routing, while Rathole sticks to lean TCP and UDP forwarding."
+        }
+      ]
+    },
+    {
+      "slug": "formbricks-vs-heyform",
+      "a": "formbricks",
+      "b": "heyform",
+      "intro": "Formbricks and HeyForm are open-source tools for collecting answers from people, often used instead of Typeform. Formbricks is a survey and experience management platform, pitched as an alternative to Qualtrics, with in-app, website, link and email surveys. HeyForm is a conversational form builder for surveys, quizzes and polls, aimed at small businesses. The main difference is focus: Formbricks targets product feedback inside your app, while HeyForm makes friendly standalone forms easy to build.",
+      "choose_a": [
+        "You want surveys that pop up inside your app or website.",
+        "You need to target surveys at specific groups of users.",
+        "Your product team wants ongoing user and customer feedback."
+      ],
+      "choose_b": [
+        "You want Typeform-style conversational forms that feel friendly.",
+        "Conditional logic, file uploads and many input types are built in.",
+        "You want deep branding control, including custom CSS."
+      ],
+      "verdict": "Pick Formbricks if you run a software product and want to collect feedback from users at key moments in their journey. Pick HeyForm if you need good-looking standalone forms, quizzes and polls for a small business or project. Both are AGPL-licensed and can be self-hosted, so the right choice comes down to the job.",
+      "faqs": [
+        {
+          "question": "Is Formbricks better than HeyForm?",
+          "answer": "For in-app and website surveys aimed at product feedback, Formbricks is the stronger pick. For conversational forms, quizzes and polls with lots of styling control, HeyForm fits better. They overlap on link surveys, so if that is all you need, try both and see which editor you like."
+        },
+        {
+          "question": "Are Formbricks and HeyForm free to self-host?",
+          "answer": "Both are open source under AGPLv3, and both have self-hosting docs. Formbricks says you can host it with Docker without a subscription, though some code is under a separate enterprise license. HeyForm also offers a hosted cloud version. Check each project's docs for what is included when you self-host."
+        },
+        {
+          "question": "Can I move my forms from Typeform to Formbricks or HeyForm?",
+          "answer": "We could not confirm a built-in Typeform importer in either project's README. In most cases you rebuild your forms in the new tool, which is usually quick with their editors and templates. You can export past responses from your current tool and keep them alongside your new data."
+        }
+      ]
+    },
+    {
+      "slug": "tooljet-vs-appsmith",
+      "a": "tooljet",
+      "b": "appsmith",
+      "intro": "ToolJet and Appsmith are open-source low-code platforms for building internal tools like admin panels and dashboards, often used in place of Retool. Both connect to your databases and APIs and let you drag components onto a canvas. ToolJet leans into AI, with ToolJet AI building apps from a prompt and an MCP server for coding agents. Appsmith is a mature low-code builder with many data integrations. The licenses also differ: ToolJet is AGPL-3.0, Appsmith is Apache 2.0.",
+      "choose_a": [
+        "You want to generate internal apps from a prompt with AI.",
+        "Your developers use coding agents that can build apps through MCP.",
+        "You want visual building and AI building on the same apps."
+      ],
+      "choose_b": [
+        "It is under the permissive Apache 2.0 license.",
+        "It integrates with many databases and any REST or GraphQL API.",
+        "It installs with Docker, Kubernetes or an AWS AMI."
+      ],
+      "verdict": "Pick ToolJet if you want AI help building internal apps and like the idea of coding agents working through its MCP server. Pick Appsmith if you want a permissive license and a straightforward low-code builder for dashboards and admin panels. Both can be self-hosted, so a quick trial with your own data will settle it.",
+      "faqs": [
+        {
+          "question": "Is ToolJet better than Appsmith?",
+          "answer": "Neither wins for everyone. ToolJet stands out for AI app generation and its MCP server for coding agents, though some AI features are in its enterprise tier. Appsmith stands out for its Apache 2.0 license and broad data integrations. Build the same small tool in both and compare."
+        },
+        {
+          "question": "What license do ToolJet and Appsmith use?",
+          "answer": "ToolJet is released under the GNU Affero General Public License v3.0. Appsmith is licensed under the Apache License 2.0. Apache 2.0 is more permissive, while AGPL asks you to share changes if you offer the software over a network. Both have paid offerings too, so read the details for your use."
+        },
+        {
+          "question": "Can I migrate apps from Appsmith to ToolJet?",
+          "answer": "We could not find a migration tool between the two in their READMEs. Apps built in one low-code platform usually need to be rebuilt in the other, though your databases and APIs stay the same. Rebuild one simple app first to judge the effort before moving everything."
+        }
+      ]
+    },
+    {
+      "slug": "karakeep-vs-linkwarden",
+      "a": "karakeep",
+      "b": "linkwarden",
+      "intro": "Karakeep and Linkwarden are self-hosted bookmark managers that save web pages so you can read them later, often used in place of Pocket. Karakeep, previously called Hoarder, saves links, notes, images and PDFs, and adds AI tagging, summaries and full text search. Linkwarden focuses on collaboration and preservation, saving a screenshot, PDF and HTML copy of every page. The main difference is focus: Karakeep is a bookmark-everything app with AI, Linkwarden is a shared reading and archiving tool.",
+      "choose_a": [
+        "You want to save notes, images and PDFs, not just links.",
+        "AI tagging and summaries can run on local models through Ollama.",
+        "It has iOS and Android apps plus browser extensions."
+      ],
+      "choose_b": [
+        "It saves a screenshot, PDF and HTML copy of every page.",
+        "You want to highlight and annotate articles in a reader view.",
+        "It is built for sharing collections and working with others."
+      ],
+      "verdict": "Pick Karakeep if you want one place to throw links, notes and images, with AI doing the tagging and strong search to find things later. Pick Linkwarden if you care most about preserving pages and reading or annotating them with others. Both work well as a self-hosted Pocket replacement, and Karakeep can even import from Linkwarden.",
+      "faqs": [
+        {
+          "question": "Is Karakeep better than Linkwarden?",
+          "answer": "It depends on what you save. Karakeep is better for mixed content and AI-powered organization, with mobile apps and lots of importers. Linkwarden is better for preserving full copies of pages and annotating them, especially with a group. Both are self-hosted, so try each with your own bookmarks."
+        },
+        {
+          "question": "Can I migrate from Linkwarden to Karakeep?",
+          "answer": "Yes. Karakeep's README lists Linkwarden among its bookmark importers, along with Pocket, Omnivore, Instapaper, browser bookmarks and more. Export your data from Linkwarden, then import it into Karakeep. Archived page copies may not carry over, so check Karakeep's docs and keep your export as a backup."
+        },
+        {
+          "question": "Can Karakeep or Linkwarden replace Pocket?",
+          "answer": "Both can. Karakeep lists Pocket among its importers, so you can bring your saved items across. Linkwarden blends a read-it-later tool with a web archive, saving a copy of each page in case the original disappears. Either one keeps your reading list on your own server."
+        }
+      ]
+    },
+    {
+      "slug": "mattermost-vs-rocket-chat",
+      "a": "mattermost",
+      "b": "rocket-chat",
+      "intro": "Mattermost and Rocket.Chat are both self-hosted team chat platforms that people pick as Slack alternatives. Mattermost is an open-core platform aimed at technical work, with chat, workflow automation, voice calls and screen sharing, running as a single binary on PostgreSQL. Rocket.Chat is built for organizations with strict data protection needs, with end-to-end encryption, federation and air-gapped deployment options. The main difference is focus: Mattermost leans toward engineering and IT teams, while Rocket.Chat also covers talking with other companies and customers.",
+      "choose_a": [
+        "Built around developer workflows like DevSecOps and incident response",
+        "Runs as a single Linux binary backed by PostgreSQL",
+        "Chat, workflow automation, voice calls and screen sharing in one tool"
+      ],
+      "choose_b": [
+        "End-to-end encryption plus role and attribute-based access control",
+        "Federation lets you talk with people at other organizations",
+        "Supports self-hosted, cloud and fully air-gapped deployments"
+      ],
+      "verdict": "Pick Mattermost if you're an engineering or IT team that wants Slack-style chat tied into development and incident work, with a simple single-binary deploy. Pick Rocket.Chat if you need end-to-end encryption, federation with other organizations, or one tool for talking with customers as well as colleagues. Both have paid tiers, so check which features you need.",
+      "faqs": [
+        {
+          "question": "Is Mattermost better than Rocket.Chat?",
+          "answer": "Neither is better for everyone. Mattermost fits technical teams that want chat tied into workflows like incident response and DevSecOps. Rocket.Chat fits organizations that care most about encryption, federation and talking with outside people or customers. Try both with your own team before you commit, since how a chat tool feels day to day matters a lot."
+        },
+        {
+          "question": "Can I migrate from Mattermost to Rocket.Chat?",
+          "answer": "There's no simple one-click path between the two that we can confirm. Each stores messages, channels and users in its own way, so moving history usually takes export tools or scripts. Check the official docs of the tool you're moving to for its current import options, and test with a copy of your data first."
+        },
+        {
+          "question": "Which is easier to self-host, Mattermost or Rocket.Chat?",
+          "answer": "Mattermost has a small footprint: one Linux binary plus PostgreSQL, with install guides for Docker, Ubuntu and tarballs. Rocket.Chat supports self-hosted, cloud and air-gapped setups with a scalable architecture. For a small team, Mattermost's single binary may feel simpler to start with, but both projects publish detailed install docs worth reading first."
+        }
+      ]
+    },
+    {
+      "slug": "keycloak-vs-authentik",
+      "a": "keycloak",
+      "b": "authentik",
+      "intro": "Keycloak and authentik are open source identity providers you can self-host instead of using Okta or Auth0. Keycloak is a long-running Java project for identity and access management, with user federation, strong authentication, user management and fine-grained authorization. authentik is a Python-based identity provider focused on modern single sign-on, supporting SAML, OAuth2/OIDC, LDAP and RADIUS. The main difference is style: Keycloak is a broad IAM toolkit for securing your own apps, while authentik calls itself the authentication glue that ties many apps together.",
+      "choose_a": [
+        "Mature identity and access management with fine-grained authorization",
+        "User federation connects existing user directories to your apps",
+        "Apache-2.0 licensed and quick to try with one Docker command"
+      ],
+      "choose_b": [
+        "Speaks SAML, OAuth2/OIDC, LDAP and RADIUS from one tool",
+        "Docker Compose setup suits home labs and small deployments",
+        "Helm chart available for larger Kubernetes setups"
+      ],
+      "verdict": "Choose Keycloak if you're adding login and authorization to applications you build and want a proven, Apache-licensed IAM server. Choose authentik if you mainly want single sign-on in front of many existing apps, especially in a home lab or small company, and you value its LDAP and RADIUS support. Both can replace Okta or Auth0 for many teams.",
+      "faqs": [
+        {
+          "question": "Is Keycloak better than authentik?",
+          "answer": "It depends on the job. Keycloak is a broad identity and access management server with user federation and fine-grained authorization, a good fit when you build your own apps. authentik focuses on single sign-on across many apps and supports LDAP and RADIUS, which helps when you're connecting older services. Try both against the apps you actually need to protect."
+        },
+        {
+          "question": "Which is easier to self-host, Keycloak or authentik?",
+          "answer": "Both are easy to start. Keycloak runs from a downloaded distribution or a single Docker command in development mode, though production needs more configuration. authentik recommends Docker Compose for small or test setups and a Helm chart for larger ones. Read each project's production docs before going live, since identity is not something to set up casually."
+        },
+        {
+          "question": "Is authentik free to use?",
+          "answer": "authentik's core is open source under the MIT license, so you can self-host it for free. There is also an enterprise offering with its own license for extra features and support. Check the project's license files and website to see which features fall on each side before you plan a deployment for your company."
+        }
+      ]
+    },
+    {
+      "slug": "wekan-vs-planka",
+      "a": "wekan",
+      "b": "planka",
+      "intro": "WeKan and Planka are both self-hosted Kanban boards that people use instead of Trello. WeKan is a long-running, MIT-licensed project built with Meteor, packed with features like automation rules and broad import and export options, including Trello and Jira. Planka focuses on a clean, polished board with real-time collaboration, and offers a free Community edition plus a paid Pro edition. The main difference: WeKan gives you more features for free under a classic open source license, while Planka trades breadth for simplicity under a fair-code license.",
+      "choose_a": [
+        "MIT licensed, so you can use and change it freely",
+        "Imports boards from Trello and Jira, including attachments",
+        "Built-in automation rules similar to Trello Butler"
+      ],
+      "choose_b": [
+        "Clean, simple board that's quick for a team to learn",
+        "Notifications through many providers, plus webhooks and a REST API",
+        "Optional Pro edition adds SSO, templates and extra views"
+      ],
+      "verdict": "Pick WeKan if you want a feature-rich board under a true open source license, need to bring boards over from Trello or Jira, or want automation rules at no cost. Pick Planka if your team values a tidy, simple board, you're fine with a fair-code license, and you like having a Pro upgrade path for phones, SSO and more views.",
+      "faqs": [
+        {
+          "question": "Is WeKan better than Planka?",
+          "answer": "WeKan has more features and a classic MIT license, including automation rules and many import and export formats. Planka is simpler and more polished, with a Pro edition for teams that want extra views, SSO and support. If you want the most features for free, lean WeKan. If you want a clean board your team will pick up fast, try Planka."
+        },
+        {
+          "question": "Can I migrate from Trello to WeKan or Planka?",
+          "answer": "WeKan's import supports Trello, including JSON exports and zip files of many boards with their attachments. Planka's README doesn't list a Trello importer, so check its docs for current options. If moving existing Trello boards is your main concern, WeKan has the clearer documented path today. Test with one board before moving everything."
+        },
+        {
+          "question": "Is Planka open source?",
+          "answer": "Planka is distributed as fair-code under its own Fair Use License, alongside a commercial Pro and Enterprise license. The source code is visible and you can self-host the Community edition for free, but it isn't a classic open source license like WeKan's MIT license. Read Planka's license to make sure it fits how you plan to use it."
+        }
+      ]
+    },
+    {
+      "slug": "n8n-vs-activepieces",
+      "a": "n8n",
+      "b": "activepieces",
+      "intro": "n8n and Activepieces are both workflow automation tools you can self-host as Zapier alternatives. n8n is a fair-code platform that combines a visual canvas with custom JavaScript and Python code, a large integration library and AI agent features. Activepieces is an automation platform with an MIT-licensed Community edition, where integrations, called pieces, are TypeScript packages that also work as MCP servers for AI tools. The biggest differences are licensing and audience: n8n leans toward technical users, while Activepieces aims to be friendly for non-technical users too.",
+      "choose_a": [
+        "Mix visual building with JavaScript, Python and npm packages",
+        "Large library of integrations and ready-made workflow templates",
+        "Supports human approvals and multi-step AI agents inside workflows"
+      ],
+      "choose_b": [
+        "Community edition is MIT licensed, a classic open source license",
+        "Every piece doubles as an MCP server for Claude Desktop or Cursor",
+        "Designed to be approachable for non-technical users"
+      ],
+      "verdict": "Choose n8n if you're technical, want to drop into code when needed, and its Sustainable Use License fits how you plan to use it. Choose Activepieces if you want an MIT-licensed core, a gentler learning curve for non-developers, or integrations you can reuse as MCP servers in AI tools. Either can replace Zapier for many self-hosted setups.",
+      "faqs": [
+        {
+          "question": "Is n8n open source?",
+          "answer": "n8n describes itself as fair-code. It is distributed under the Sustainable Use License and the n8n Enterprise License, so the source is available and you can self-host it, but it isn't a classic open source license. Activepieces' Community edition, by contrast, is MIT licensed. Check n8n's license docs if you plan any commercial use."
+        },
+        {
+          "question": "Is n8n better than Activepieces?",
+          "answer": "n8n is often the stronger pick for technical users who want to write code inside workflows and use a large library of integrations and templates. Activepieces suits teams that want an MIT-licensed core, an easier start for non-developers, and pieces that also work as MCP servers. Build one real workflow in each before deciding."
+        },
+        {
+          "question": "Can I migrate from n8n to Activepieces?",
+          "answer": "We're not aware of an official tool that converts n8n workflows into Activepieces flows. The two use different formats, so expect to rebuild your automations by hand. Start with your most important workflows, run them side by side for a while, and check both projects' docs and forums for any newer import options."
+        }
+      ]
+    },
+    {
+      "slug": "immich-vs-photoprism",
+      "a": "immich",
+      "b": "photoprism",
+      "intro": "Immich and PhotoPrism are self-hosted photo and video libraries that many people consider as Google Photos alternatives. Immich focuses on high performance and a phone-first experience, with mobile apps that back up photos automatically, plus search by faces, objects and metadata. PhotoPrism is an AI-powered app for browsing and organizing large libraries, with automatic labels, face recognition, maps and detailed search filters in an installable web app. The key difference: Immich feels closest to Google Photos on your phone, while PhotoPrism shines at organizing an existing archive.",
+      "choose_a": [
+        "Official mobile apps with automatic and background backup",
+        "Search by metadata, objects, faces and CLIP on web and mobile",
+        "Shared albums and multi-user support out of the box"
+      ],
+      "choose_b": [
+        "Detailed search filters by label, location, color, quality and more",
+        "Handles RAW files and merges metadata from Exif, XMP and Google Photos",
+        "WebDAV access lets you manage files from Finder or Explorer"
+      ],
+      "verdict": "Pick Immich if you want a Google Photos replacement that backs up your family's phones automatically and feels like a modern mobile app. Pick PhotoPrism if you already have a big photo archive on disk, shoot RAW, or care most about detailed search, maps and metadata. Whichever you choose, keep a proper backup of your photos elsewhere.",
+      "faqs": [
+        {
+          "question": "Is Immich better than PhotoPrism?",
+          "answer": "For most people replacing Google Photos on their phones, Immich is the closer match thanks to its mobile apps with automatic backup. PhotoPrism is a strong choice for organizing a large existing archive, with detailed filters, maps and RAW support. Both have public demos, so try each with a few of your own albums before committing."
+        },
+        {
+          "question": "Can I move from Google Photos to Immich or PhotoPrism?",
+          "answer": "Yes, with some work. You can export your library from Google Photos and load it into either app. PhotoPrism says it can extract and merge metadata from sources like Google Photos. For Immich, check its docs for current import options. Keep your original export as a backup until you've checked that everything arrived."
+        },
+        {
+          "question": "Which is easier to self-host, Immich or PhotoPrism?",
+          "answer": "Both are usually run with Docker, and both publish step-by-step install guides. Hardware matters for both, since indexing, face recognition and search take processing time on large libraries. Read each project's system requirements before you start, and follow a 3-2-1 backup plan for your photos no matter which app you pick."
+        }
+      ]
+    },
+    {
+      "slug": "strapi-vs-directus",
+      "a": "strapi",
+      "b": "directus",
+      "intro": "Strapi and Directus are both open source headless CMS options people use instead of Contentful. Strapi is written fully in JavaScript and TypeScript: you design content types in a visual builder, and it generates REST and GraphQL APIs. Directus works the other way around. It wraps an existing SQL database with instant REST and GraphQL APIs and a visual Studio for editing data. So the main difference is that Strapi creates and owns your content model, while Directus sits on top of the database you already have.",
+      "choose_a": [
+        "Content-Type Builder lets you design content models visually",
+        "Fully JavaScript and TypeScript, easy for Node developers to extend",
+        "Built-in media library, i18n and draft and publish workflow"
+      ],
+      "choose_b": [
+        "Wraps existing SQL databases like Postgres, MySQL or MS SQL",
+        "Field-level permissions for both people and AI agents",
+        "Native MCP server connects AI tools directly to your data"
+      ],
+      "verdict": "Pick Strapi if you're starting a new project, your team works in JavaScript or TypeScript, and you want a classic headless CMS with a friendly editor. Pick Directus if you already have a SQL database, want an admin app and APIs on top of it, or need fine-grained permissions. Check Directus's license terms, since free use depends on your organization's size.",
+      "faqs": [
+        {
+          "question": "Is Directus free?",
+          "answer": "Directus says it is free for most organizations. Its README notes that companies under certain revenue and staff limits can use it for free, while larger organizations need a commercial license. The exact terms can change, so read Directus's license page carefully before you build a business project on it."
+        },
+        {
+          "question": "Is Strapi better than Directus?",
+          "answer": "They solve slightly different problems. Strapi is great when you start fresh and want to model content in a visual builder, with everything in JavaScript or TypeScript. Directus is better when your data already lives in a SQL database and you want APIs and an admin app on top. Pick the one that matches where your data starts."
+        },
+        {
+          "question": "Can I migrate from Strapi to Directus?",
+          "answer": "There's no official one-step converter we can point to. Because Directus works on top of SQL databases, one approach is to point it at a copy of your Strapi database and clean up from there, but the table layout won't map perfectly. Test on a copy first and check both projects' docs for guidance."
+        }
+      ]
+    },
+    {
+      "slug": "gitea-vs-gitlab",
+      "a": "gitea",
+      "b": "gitlab",
+      "intro": "Gitea and GitLab are both self-hosted platforms for Git hosting and team development, and both are common GitHub alternatives. Gitea is a lightweight Go application that covers Git hosting, code review, issues, kanban, wikis, a package registry and CI/CD that can reuse GitHub Actions. GitLab is a larger all-in-one DevOps platform with fine-grained access controls, merge requests and complete CI/CD pipelines. The main difference is weight: Gitea is small and simple to run, while GitLab packs in more features and is a heavier install.",
+      "choose_a": [
+        "Lightweight Go app that runs on many platforms and architectures",
+        "CI/CD can reuse workflows written for GitHub Actions",
+        "Package registry, wiki and kanban in one MIT-licensed project"
+      ],
+      "choose_b": [
+        "Complete built-in CI/CD pipelines for building, testing and deploying",
+        "Fine-grained access controls suited to larger organizations",
+        "Paid editions add enterprise features if you outgrow Community Edition"
+      ],
+      "verdict": "Pick Gitea if you're a small team, a solo developer or a home lab user who wants a fast, simple GitHub-style server that's easy to maintain. Pick GitLab if you're a larger organization that wants one platform for the whole DevOps cycle, with mature CI/CD and access controls, and you have the server capacity and admin time to run it.",
+      "faqs": [
+        {
+          "question": "Which is easier to self-host, Gitea or GitLab?",
+          "answer": "Gitea is usually easier. It's a single Go application that runs on Linux, macOS, Windows and BSD across many architectures, and it starts quickly from a container image. GitLab does much more out of the box, which also means a bigger install and more upkeep. Check each project's hardware requirements before choosing a server."
+        },
+        {
+          "question": "Can I migrate from GitLab to Gitea?",
+          "answer": "Your Git history always moves easily, since you can push any repository to a new remote. Gitea's documentation also covers migrating repositories from other Git services. Check Gitea's docs to see which GitLab items, like issues, labels and merge requests, come across in the current version, and try one project before moving everything."
+        },
+        {
+          "question": "Is GitLab open source?",
+          "answer": "GitLab is open core. GitLab Community Edition is available under the MIT license, while the Enterprise Edition adds features under a proprietary license. Most of the code is MIT, with files in the ee folder being source-available but proprietary. Gitea, by comparison, is MIT licensed as a whole."
+        }
+      ]
+    },
+    {
+      "slug": "actual-budget-vs-firefly-iii",
+      "a": "actual-budget",
+      "b": "firefly-iii",
+      "intro": "Actual Budget and Firefly III are self-hosted personal finance apps that people often look at as YNAB alternatives. Actual is a local-first budgeting app built around envelope budgeting, with sync between devices and desktop apps for Windows, Mac and Linux. Firefly III is a self-hosted finance manager that uses double-entry bookkeeping, with budgets, categories, tags, rules, recurring transactions and detailed reports. The main difference is approach: Actual is about planning where each dollar goes, while Firefly III is about tracking and analyzing where your money went.",
+      "choose_a": [
+        "Envelope budgeting that will feel familiar if you've used YNAB",
+        "Local-first, with sync so your changes move between devices",
+        "Can run as a desktop app with no server at all"
+      ],
+      "choose_b": [
+        "Double-entry bookkeeping for precise tracking across accounts",
+        "Rules and recurring transactions take care of repetitive work",
+        "Supports any currency and has a REST API covering almost everything"
+      ],
+      "verdict": "Choose Actual Budget if you want a YNAB-style envelope budget that's quick to use day to day, works offline, and can run without a server. Choose Firefly III if you like detailed bookkeeping, want rules to sort transactions, need multiple currencies, and enjoy digging into reports. Both keep your financial data under your control.",
+      "faqs": [
+        {
+          "question": "Is Actual Budget better than Firefly III?",
+          "answer": "If you want a simple, fast envelope budget like YNAB, Actual is usually the better fit. If you want detailed bookkeeping, automatic rules, many currencies and lots of reports, Firefly III goes deeper. Ask yourself if you mainly plan spending ahead or review it afterward, then pick the tool built for that habit."
+        },
+        {
+          "question": "Can I migrate from YNAB to Actual Budget?",
+          "answer": "Actual's community documentation includes a migration guide for people coming from other budgeting apps. Check it for the current steps for YNAB, since import options can change over time. Because both use envelope-style budgeting, your categories and habits should feel familiar after the move. Keep your YNAB export until you've checked your balances."
+        },
+        {
+          "question": "Which is easier to self-host, Actual Budget or Firefly III?",
+          "answer": "Actual is often easier to start with. You can run it as a local desktop app with no server, or self-host it with Docker when you want sync. Firefly III is a self-hosted web app with a Docker image, and importing bank data uses separate tools from its ecosystem. Both projects have clear install docs."
+        }
+      ]
+    },
+    {
+      "slug": "listmonk-vs-mautic",
+      "a": "listmonk",
+      "b": "mautic",
+      "intro": "listmonk and Mautic are self-hosted email marketing tools that people consider instead of Mailchimp. listmonk is a fast newsletter and mailing list manager packed into a single binary, with a PostgreSQL database and a modern dashboard. Mautic is a full marketing automation platform for multi-channel campaigns, contact segmentation and automated journeys, built in PHP. The core difference is scope: listmonk does newsletters and mailing lists very well, while Mautic is a bigger tool for running whole marketing programs.",
+      "choose_a": [
+        "Single binary plus PostgreSQL keeps setup and upgrades simple",
+        "Built for high performance, with a clean, modern dashboard",
+        "Focused on newsletters and lists, so there's less to learn"
+      ],
+      "choose_b": [
+        "Full marketing automation with unlimited segmentation and campaigns",
+        "Multi-channel marketing that goes beyond email newsletters",
+        "Fully customizable frontend and backend, plus your own integrations"
+      ],
+      "verdict": "Pick listmonk if you mainly send newsletters or announcements and want something fast, simple and light to run on a small server. Pick Mautic if you're a marketing team that needs automated multi-step campaigns and segmentation across channels, and you have the time to set up and maintain a larger PHP application.",
+      "faqs": [
+        {
+          "question": "Is listmonk better than Mautic?",
+          "answer": "For sending newsletters to mailing lists, listmonk is simpler, lighter and quicker to set up. For full marketing automation with segments, campaigns and multiple channels, Mautic does far more. Most small teams that only need newsletters will be happier with listmonk, while marketing teams running complex campaigns should look at Mautic."
+        },
+        {
+          "question": "Which is easier to self-host, listmonk or Mautic?",
+          "answer": "listmonk is easier. You run one binary or the Docker image, point it at PostgreSQL, and run its install command. Mautic is a larger PHP application, and its project recommends the production package from its website and tagged releases, since untagged source code is treated as alpha. Plan for more upkeep with Mautic."
+        },
+        {
+          "question": "Can listmonk replace Mailchimp?",
+          "answer": "For sending newsletters and managing mailing lists, listmonk covers the core job and runs on your own server. You'll need to connect it to an email sending service or SMTP server yourself. If you rely on Mailchimp's wider marketing automation features, Mautic is the closer match of the two."
+        }
+      ]
+    },
+    {
+      "slug": "appflowy-vs-affine",
+      "a": "appflowy",
+      "b": "affine",
+      "intro": "AppFlowy and AFFiNE are both open source workspaces built as Notion alternatives, and both aim to keep you in control of your data. AppFlowy is built with Flutter and Rust and brings docs, wikis, projects and AI together, with desktop and mobile apps and a self-hosting option. AFFiNE is a local-first knowledge base that merges docs, whiteboards and databases, so you can place any block on an open canvas. The main difference: AppFlowy sticks closer to Notion's page-based style, while AFFiNE blends Notion with a Miro-style whiteboard.",
+      "choose_a": [
+        "Familiar Notion-style workspace for notes, wikis and projects",
+        "Desktop apps plus iPhone and Android apps",
+        "Built with Flutter and Rust for native apps on each platform"
+      ],
+      "choose_b": [
+        "Docs and whiteboard fully merged on one edgeless canvas",
+        "Local-first design keeps your work on your own device",
+        "Community Edition is free to self-host under the MIT license"
+      ],
+      "verdict": "Pick AppFlowy if you want something that feels like Notion, with pages, databases and AI help, plus mobile apps for working on the go. Pick AFFiNE if you think visually and want docs, whiteboards and slides on one canvas, much like combining Notion and Miro. Both are free to try, so test them with a real project first.",
+      "faqs": [
+        {
+          "question": "Is AppFlowy better than AFFiNE?",
+          "answer": "It comes down to how you work. AppFlowy is closer to Notion, with pages, wikis and project views, and it offers mobile apps. AFFiNE suits visual thinkers who want docs and whiteboards on the same canvas. If you mostly write and organize, try AppFlowy. If you sketch, map and plan visually, try AFFiNE."
+        },
+        {
+          "question": "Can I import my Notion workspace into AppFlowy or AFFiNE?",
+          "answer": "Notion import is a common need for both tools, but options and limits change between releases. Check each project's docs for current Notion import support before you commit. Export your Notion workspace first and keep it as a backup, then try importing a small section to see how pages and databases come across."
+        },
+        {
+          "question": "Which is easier to self-host, AppFlowy or AFFiNE?",
+          "answer": "Both can be self-hosted, and both also have apps you can use before running any server. AppFlowy links to a self-hosting guide from its README, and AFFiNE's Community Edition is free to self-host under the MIT license. Check each project's docs for current requirements before you set up a server."
+        }
+      ]
+    },
+    {
+      "slug": "mattermost-vs-zulip",
+      "a": "mattermost",
+      "b": "zulip",
+      "intro": "Mattermost and Zulip are both open-source, self-hosted team chat apps that people use in place of Slack. Mattermost is an open-core platform aimed at secure collaboration, with chat, workflow automation, voice calls, screen sharing and AI integration, and it is often used for DevSecOps and incident response. Zulip's big difference is how it organizes talk: every message belongs to a topic inside a channel, which makes long or asynchronous discussions much easier to follow.",
+      "choose_a": [
+        "Your team wants familiar channel-based chat that feels close to Slack.",
+        "You need voice calls, screen sharing and workflow automation in one platform.",
+        "Your work centers on DevSecOps, incident response or IT service desks."
+      ],
+      "choose_b": [
+        "Topic-based threading keeps busy channels readable and easy to catch up on.",
+        "Your team works across time zones and relies on asynchronous discussion.",
+        "You prefer a fully open-source project over an open-core model."
+      ],
+      "verdict": "Pick Mattermost if your team wants familiar channel chat plus calls, automation and features built for security-focused engineering and operations work. Pick Zulip if conversations often happen across time zones or get buried in fast channels, because its topic threads make it easy to catch up later. Both run on your own servers, so try each with a small group first.",
+      "faqs": [
+        {
+          "question": "Is Mattermost better than Zulip?",
+          "answer": "Neither is better for everyone. Mattermost suits teams that want Slack-style channels plus calls, workflow automation and tools for DevSecOps and incident work. Zulip suits teams that value organized, asynchronous conversation, since every message lives in a named topic. The right choice depends on how your team actually talks day to day, so a short trial with real work helps."
+        },
+        {
+          "question": "Can I migrate from Mattermost to Zulip?",
+          "answer": "Zulip's documentation describes importing data from other chat tools, including Mattermost. What carries over can depend on your versions and export, so read Zulip's import guide closely before you start. Run a test import on a separate server first, check channels, users and history, then plan a cutover day with your team."
+        },
+        {
+          "question": "Which is easier to self-host, Mattermost or Zulip?",
+          "answer": "Both are well documented for self-hosting. Mattermost runs as a single Linux binary with PostgreSQL and offers Docker and Ubuntu install options. Zulip has detailed production install docs for running its server. For a small team, either is manageable, so check each project's current requirements before you choose a server size."
+        }
+      ]
+    },
+    {
+      "slug": "authentik-vs-zitadel",
+      "a": "authentik",
+      "b": "zitadel",
+      "intro": "authentik and ZITADEL are open-source identity providers you can self-host instead of using Okta or Auth0. Both handle single sign-on, multi-factor login and standards like OIDC and SAML. authentik leans toward self-hosters and IT teams, with LDAP and RADIUS support alongside modern SSO. ZITADEL is built API-first for developers, with a strict multi-tenant model of organizations and projects that fits SaaS and B2B products.",
+      "choose_a": [
+        "You need LDAP or RADIUS alongside SAML and OIDC single sign-on.",
+        "You want one login for a homelab or your company's internal apps.",
+        "Docker Compose suits small setups and a Helm chart covers larger ones."
+      ],
+      "choose_b": [
+        "You are building a SaaS or B2B product with multi-tenant organizations.",
+        "Every feature is reachable through gRPC, connectRPC and HTTP/JSON APIs.",
+        "You want a detailed event stream that gives a full audit trail."
+      ],
+      "verdict": "Choose authentik if you want one login for internal apps, a homelab or a company network, especially when protocols like LDAP or RADIUS matter. Choose ZITADEL if you are adding sign-in to your own product and need customer organizations, strong APIs and audit history. Both also sell enterprise options, so check which features sit in the free edition.",
+      "faqs": [
+        {
+          "question": "Is authentik better than ZITADEL?",
+          "answer": "It depends on the job. authentik is a strong fit for securing internal apps and self-hosted services, with SAML, OIDC, LDAP and RADIUS support. ZITADEL is designed for developers building multi-tenant products, with an API for every action and an event-based audit trail. Match the tool to whether you are protecting your own apps or your customers' logins."
+        },
+        {
+          "question": "Can I migrate from authentik to ZITADEL?",
+          "answer": "We are not aware of a one-click path between them. Both speak standard protocols like OIDC and SAML, so your apps can usually be pointed at a new provider, but users, groups and policies need planning. Check both projects' docs for import and export options, and move a few apps first before switching everything."
+        },
+        {
+          "question": "Which is easier to self-host, authentik or ZITADEL?",
+          "answer": "Both offer Docker Compose for a quick start and Kubernetes guides for bigger setups. authentik recommends Compose for small or test installs and its Helm chart for larger ones. ZITADEL says its Compose setup is up in minutes and scales horizontally without external session stores. For a small homelab, either is manageable."
+        }
+      ]
+    },
+    {
+      "slug": "vikunja-vs-planka",
+      "a": "vikunja",
+      "b": "planka",
+      "intro": "Vikunja and Planka are self-hosted task tools that people use instead of Trello. Vikunja is a general task manager: you organize tasks in projects and view them as a list, Gantt chart, table or Kanban board. Planka focuses on Kanban, with real-time collaborative boards, lists and cards in a Trello-like style. Licensing differs too: Vikunja is AGPL open source, while Planka is fair-code under its own Community license, with a paid Pro version.",
+      "choose_a": [
+        "You want list, Gantt, table and Kanban views of the same tasks.",
+        "You need reminders, repeating tasks, subtasks and CalDAV support.",
+        "You want to import existing tasks from Todoist, Trello or Microsoft To-Do."
+      ],
+      "choose_b": [
+        "Your team thinks in Kanban boards and wants a Trello-like feel.",
+        "Real-time updates show every change to all users without a refresh.",
+        "You want flexible notifications through a long list of providers."
+      ],
+      "verdict": "Pick Vikunja if you want a personal or team task manager with several views, due date reminders and imports from other tools, all under an open-source license. Pick Planka if your team lives on Kanban boards and wants a clean, real-time Trello replacement. Keep in mind that extras like Planka's calendar views and SSO are in its paid Pro edition.",
+      "faqs": [
+        {
+          "question": "Is Vikunja better than Planka?",
+          "answer": "They aim at slightly different needs. Vikunja is a full task manager with list, Gantt, table and Kanban views, reminders and repeating tasks. Planka is a focused, real-time Kanban board that feels close to Trello. If you mainly drag cards between columns, Planka fits well. If you plan work by dates and lists, Vikunja fits better."
+        },
+        {
+          "question": "Can I import my Trello boards into Vikunja?",
+          "answer": "Yes. Vikunja lists Trello as one of its import sources, along with Todoist and Microsoft To-Do, which makes it a practical landing spot if you are leaving Trello. Check Vikunja's docs for what each importer brings over, such as labels or attachments, and try the import on a test account before moving your whole team."
+        },
+        {
+          "question": "Is Planka open source?",
+          "answer": "Planka's source code is public and you can self-host it for free, but it is distributed as fair-code under its own Community license rather than a standard open-source license. Paid Pro and Enterprise licenses add features. If strict open-source licensing matters to you, read Planka's license guide or consider Vikunja, which uses AGPL-3.0."
+        }
+      ]
+    },
+    {
+      "slug": "plausible-analytics-vs-umami",
+      "a": "plausible-analytics",
+      "b": "umami",
+      "intro": "Plausible Analytics and Umami are privacy-first, cookie-free web analytics tools you can self-host or use in the cloud instead of Google Analytics. Plausible keeps things deliberately simple, with all key numbers on one dashboard, and its self-hosted edition runs on PostgreSQL and ClickHouse. Umami is a Node.js app that runs on PostgreSQL and reaches a bit further into product analytics, covering campaigns, behavior, conversions, retention and revenue.",
+      "choose_a": [
+        "You want one clutter-free dashboard that needs no training to read.",
+        "Self-hosting gives you raw data in ClickHouse to query directly.",
+        "You want a tool made in the EU that targets GDPR, CCPA and PECR."
+      ],
+      "choose_b": [
+        "Setup is lighter, since Node.js and PostgreSQL are all it needs.",
+        "You want product analytics like conversions and retention, not just traffic.",
+        "Its MIT license is more permissive than Plausible's AGPL."
+      ],
+      "verdict": "Choose Plausible if you want the simplest possible view of your traffic in a focused, privacy-first product with a polished dashboard. Choose Umami if you want an easy self-hosted setup on a single database, with room to grow into product analytics. For a personal blog, both are plenty, so pick the one whose dashboard you like best.",
+      "faqs": [
+        {
+          "question": "Is Plausible better than Umami?",
+          "answer": "Neither wins outright. Plausible focuses on simple, clear web stats on one page and uses ClickHouse for its analytics data. Umami adds more product analytics, like conversions and retention, and runs on PostgreSQL alone. Both skip cookies and aim to respect visitor privacy. Try each demo and pick the dashboard that answers your questions fastest."
+        },
+        {
+          "question": "Which is easier to self-host, Plausible or Umami?",
+          "answer": "Umami is usually lighter to run. It needs Node.js and a PostgreSQL database, and it ships Docker images and a compose file. Plausible Community Edition needs both PostgreSQL and ClickHouse, which adds another service to run and maintain. Both have install guides, so check current requirements before you pick a server."
+        },
+        {
+          "question": "Can I migrate from Plausible to Umami?",
+          "answer": "We are not aware of an official one-step migration between them. The simplest path is to add Umami's tracking script, run both tools side by side for a while, then switch. Plausible offers CSV export and a stats API, so you can keep your old numbers. Check Umami's docs for any import options."
+        }
+      ]
+    },
+    {
+      "slug": "jellyfin-vs-kodi",
+      "a": "jellyfin",
+      "b": "kodi",
+      "intro": "Jellyfin and Kodi are both free, open-source media projects, but they do different jobs. Jellyfin is a media server: it runs on one machine, organizes your movies, shows and music, and streams them to apps on your other devices. Kodi is a media player and home theater interface you install on each device, designed to be used from the couch with a remote. The two can work together, so you may not need to choose.",
+      "choose_a": [
+        "You want one central library that streams to phones, TVs and browsers.",
+        "Several people in your home watch on different devices.",
+        "You want a Plex-style server with no premium licenses or paid features."
+      ],
+      "choose_b": [
+        "You want a polished, remote-friendly interface for a home theater PC.",
+        "Its skinning engine and add-ons let you customize nearly everything.",
+        "It plays almost all popular audio and video formats on many platforms."
+      ],
+      "verdict": "Choose Jellyfin if you want a central server that stores your library and streams it to every screen in the house. Choose Kodi if you want a great couch experience on one TV or home theater PC, playing local or network files. If you want both, run Jellyfin as the server and check its docs for Kodi client options.",
+      "faqs": [
+        {
+          "question": "Is Jellyfin better than Kodi?",
+          "answer": "They are not direct rivals. Jellyfin is a server that manages your library and streams it to other devices. Kodi is a player you run on the device in front of you, known for its TV-friendly interface and skins. If you watch on many devices, start with Jellyfin. If you watch on one home theater setup, Kodi may be all you need."
+        },
+        {
+          "question": "Can I use Jellyfin with Kodi?",
+          "answer": "Yes, the two can work together. Jellyfin acts as the server, and Kodi can act as the player through community add-ons that connect to a Jellyfin library. Setup details change over time, so check Jellyfin's documentation for its current Kodi client options and follow the install steps listed there."
+        },
+        {
+          "question": "Does Kodi need a server like Jellyfin?",
+          "answer": "No. Kodi can play files stored on the same device or pulled over your network, and it builds its own library with covers, descriptions and fanart. A server like Jellyfin becomes useful when you want one shared library that streams to phones, browsers and other devices, not just the screen where Kodi runs."
+        }
+      ]
+    },
+    {
+      "slug": "directus-vs-payload",
+      "a": "directus",
+      "b": "payload",
+      "intro": "Directus and Payload are both used as headless CMS options in place of Contentful, but they start from different places. Directus wraps any SQL database you already have, giving you instant REST and GraphQL APIs plus a visual Studio for non-technical teammates. Payload is a Next.js-native framework you install in your app's code, giving you a full TypeScript backend and admin panel. Licenses differ too: Payload is MIT, while Directus uses a source-available license.",
+      "choose_a": [
+        "You want an API and admin app on top of an existing SQL database.",
+        "Non-technical teammates need a visual Studio to manage live data.",
+        "It works with Postgres, MySQL, SQLite, MS SQL, OracleDB and more."
+      ],
+      "choose_b": [
+        "You build with Next.js and want the CMS inside your /app folder.",
+        "The MIT license keeps commercial use simple for any company size.",
+        "You prefer defining your backend in TypeScript code rather than a UI."
+      ],
+      "verdict": "Choose Directus if you have an existing database, or want a no-code Studio where editors and admins work with data directly. Choose Payload if you are a developer building a Next.js site or app and want your CMS defined in code and shipped with it. Larger companies should read the Directus license terms before committing.",
+      "faqs": [
+        {
+          "question": "Is Directus better than Payload?",
+          "answer": "It depends on your stack. Directus is database-first: point it at a SQL database and get APIs plus a visual admin Studio, which suits mixed teams. Payload is code-first and lives inside a Next.js project, which suits developers who want everything in TypeScript. Licensing differs too, so check the Directus license if your company is large."
+        },
+        {
+          "question": "Is Directus free to use?",
+          "answer": "Directus uses a source-available license, not a standard open-source one. The project says most smaller organizations can use it for free, and there is a free core tier for everyone. Larger organizations using advanced or enterprise features need a commercial license. Read the Directus license page for the exact thresholds before you build on it."
+        },
+        {
+          "question": "Can I migrate from Directus to Payload?",
+          "answer": "We are not aware of an official migration tool between them. Because Directus sits on a standard SQL database, you can export your data and map it into Payload collections with a script. Plan your content models first, move a small sample, then check relations and media before moving everything."
+        }
+      ]
+    },
+    {
+      "slug": "grafana-vs-signoz",
+      "a": "grafana",
+      "b": "signoz",
+      "intro": "Grafana and SigNoz are open-source observability tools often used in place of Datadog. Grafana is a visualization and alerting layer: it connects to many data sources, like Prometheus, Loki, Elasticsearch and Postgres, and shows them in shared dashboards. SigNoz is an all-in-one, OpenTelemetry-native platform that collects logs, metrics and traces in one place, with APM, distributed tracing, dashboards and alerts built into a single product.",
+      "choose_a": [
+        "You already store data in Prometheus, Loki, InfluxDB or similar tools.",
+        "You want to mix several data sources in the same dashboard.",
+        "Panel plugins give you many different ways to visualize data."
+      ],
+      "choose_b": [
+        "You want logs, metrics and traces in one tool without assembling a stack.",
+        "Your apps already use OpenTelemetry, or you plan to adopt it.",
+        "You want APM views like latency, error rate and top endpoints built in."
+      ],
+      "verdict": "Choose Grafana if you already run data stores like Prometheus or Loki, or need dashboards across many different sources. Choose SigNoz if you are starting fresh with OpenTelemetry and want one product that handles logs, metrics and traces with APM built in. Either way, start with one service and expand once the setup feels right.",
+      "faqs": [
+        {
+          "question": "Is SigNoz better than Grafana?",
+          "answer": "They solve the problem in different ways. SigNoz is a single platform that brings together logs, metrics and traces using OpenTelemetry. Grafana mainly visualizes and alerts on data stored elsewhere, so you pair it with backends like Prometheus or Loki. SigNoz is simpler to start with, while Grafana is more flexible across many data sources."
+        },
+        {
+          "question": "Can SigNoz replace Grafana?",
+          "answer": "For many application monitoring needs, yes. SigNoz has its own dashboards, alerts and query tools, including PromQL and ClickHouse SQL. If you rely on Grafana to combine many unrelated sources, such as business databases alongside metrics, Grafana may still fit better. Compare the data sources you use today against SigNoz's docs first."
+        },
+        {
+          "question": "Which is easier to self-host, Grafana or SigNoz?",
+          "answer": "Grafana itself is fairly light, but a full monitoring setup also needs storage backends like Prometheus or Loki. SigNoz bundles more into one product, so there are fewer separate tools, and it offers Docker, Kubernetes and Linux installs. The easier choice depends on whether you already run data stores Grafana can use."
+        }
+      ]
+    },
+    {
+      "slug": "documenso-vs-docuseal",
+      "a": "documenso",
+      "b": "docuseal",
+      "intro": "Documenso and DocuSeal are open-source alternatives to DocuSign that you can self-host or use in the cloud. Documenso focuses on being a trusted, auditable signing tool, built on a modern TypeScript stack with PostgreSQL. DocuSeal centers on PDF forms: you place fields with a visual builder, then send documents to be filled and signed on any device. DocuSeal keeps some business features, like SSO and bulk send, in a paid Pro tier.",
+      "choose_a": [
+        "You want a modern TypeScript codebase you can read, audit and fork.",
+        "Trust and transparency in the signing process are your top priority.",
+        "You already run Node.js apps and PostgreSQL in your stack."
+      ],
+      "choose_b": [
+        "Its visual builder makes placing fields on PDFs quick and easy.",
+        "It uses SQLite by default, so a small setup is a single container.",
+        "You want mobile apps, signature verification and many signing languages."
+      ],
+      "verdict": "Choose Documenso if you care most about an open, auditable signing platform on a modern web stack and you are comfortable running Node.js with PostgreSQL. Choose DocuSeal if you want to turn PDFs into fillable, signable forms quickly, with a simple Docker start. Check each project's docs for paid features, since some business tools sit outside the free versions.",
+      "faqs": [
+        {
+          "question": "Is Documenso better than DocuSeal?",
+          "answer": "Both are good DocuSign alternatives with different strengths. Documenso emphasizes trust, with code you can audit and a TypeScript stack on PostgreSQL. DocuSeal emphasizes ease of use, with a WYSIWYG PDF field builder, mobile-friendly signing and a quick Docker start. Pick based on whether the codebase or fast form building matters more to you."
+        },
+        {
+          "question": "Which is easier to self-host, Documenso or DocuSeal?",
+          "answer": "DocuSeal is usually quicker to try. Its Docker container uses SQLite by default, and you can switch to PostgreSQL or MySQL later. Documenso needs Node.js and a PostgreSQL database, and it supports Docker, Docker Compose, Kubernetes and manual installs. Both have self-hosting docs worth reading before you deploy anything important."
+        },
+        {
+          "question": "Can I migrate from DocuSign to Documenso or DocuSeal?",
+          "answer": "We are not aware of a direct DocuSign import in either project. In practice, you download your templates and signed records from DocuSign, then rebuild your templates in the new tool. DocuSeal's Pro tier can create templates through its API, which helps with larger sets. Check each project's docs for current import options."
+        }
+      ]
+    },
+    {
+      "slug": "freshrss-vs-miniflux",
+      "a": "freshrss",
+      "b": "miniflux",
+      "intro": "FreshRSS and Miniflux are self-hosted RSS readers that people use instead of Feedly. FreshRSS is a feature-rich, multi-user PHP app with extensions, an anonymous reading mode and web scraping for sites without feeds. Miniflux is minimalist and opinionated: a single Go binary on PostgreSQL that strips trackers, fetches full articles and keeps the interface lean. Both work with mobile apps through the Fever and Google Reader APIs.",
+      "choose_a": [
+        "You want extensions and plenty of settings to tune your reader.",
+        "You can choose SQLite, PostgreSQL, MySQL or MariaDB as your database.",
+        "XPath scraping lets you follow sites that have no RSS feed."
+      ],
+      "choose_b": [
+        "You want a fast, distraction-free reader with few moving parts.",
+        "It removes pixel trackers and blocks external JavaScript in articles.",
+        "It runs as a single Go binary that only needs PostgreSQL."
+      ],
+      "verdict": "Choose FreshRSS if you want a flexible reader with extensions, multiple users, several database options and scraping for sites without feeds. Choose Miniflux if you want something small, fast and privacy-minded that you set up once and rarely think about again. Both support OPML, so moving your subscriptions between them later is fairly easy.",
+      "faqs": [
+        {
+          "question": "Is FreshRSS better than Miniflux?",
+          "answer": "It depends on your taste. FreshRSS offers more features, including extensions, an anonymous reading mode, custom tags and web scraping. Miniflux keeps things minimal with a clean, fast interface and privacy features like tracker removal. If you like to tinker and customize, FreshRSS fits. If you just want to read, Miniflux fits."
+        },
+        {
+          "question": "Can I migrate from FreshRSS to Miniflux?",
+          "answer": "Yes, for your subscriptions. Both support OPML, so you can export your feed list from FreshRSS and import it into Miniflux, or go the other way. Read and starred history may not carry over this way, so check each project's docs if keeping old articles and favorites matters to you."
+        },
+        {
+          "question": "Which is easier to self-host, FreshRSS or Miniflux?",
+          "answer": "Both are light. Miniflux ships as a single Go binary, a Docker image or Linux packages, and only needs PostgreSQL. FreshRSS needs a web server and PHP, but it can use SQLite, so there is no separate database to run, and it even works on a Raspberry Pi. Pick the stack you already know."
+        }
+      ]
+    },
+    {
+      "slug": "outline-vs-docmost",
+      "a": "outline",
+      "b": "docmost",
+      "intro": "Outline and Docmost are collaborative wikis that teams use in place of Notion or Confluence. Outline is a fast, real-time team knowledge base built with React and Node.js, with Markdown support and a hosted version. Docmost is an open-source wiki with spaces, permissions, diagrams, comments and Notion import in its core. Their licenses differ: Docmost's core is AGPL-3.0, while Outline uses the Business Source License 1.1, which is source-available.",
+      "choose_a": [
+        "Your team wants a fast, clean knowledge base built for growing teams.",
+        "Real-time collaboration and Markdown compatibility matter to your writers.",
+        "A hosted version is there if you later decide not to self-host."
+      ],
+      "choose_b": [
+        "Its core uses AGPL-3.0, a standard open-source license.",
+        "Built-in Draw.io, Excalidraw and Mermaid diagrams cover visual docs.",
+        "It imports from Notion, Markdown and HTML to ease switching."
+      ],
+      "verdict": "Choose Outline if you want a fast, polished team wiki with real-time editing and you are fine with its source-available license. Choose Docmost if a standard open-source license matters, or you want built-in diagrams and Notion import. Keep in mind that Docmost puts features like SSO, its REST API and some imports in paid editions.",
+      "faqs": [
+        {
+          "question": "Is Outline better than Docmost?",
+          "answer": "Both are capable team wikis with real-time collaboration. Outline focuses on speed and a polished editor, but uses the source-available BSL 1.1 license. Docmost offers diagrams, page history, comments and Notion import in an AGPL-licensed core, with SSO and more in paid editions. Try both with your team's real docs before deciding."
+        },
+        {
+          "question": "Can I migrate from Notion to Docmost or Outline?",
+          "answer": "Docmost lists Notion import among its core features, along with Markdown and HTML. Outline has its own import options, which are covered in its documentation. Either way, test with a small workspace first and check that pages, links and attachments came through as expected before moving your whole team."
+        },
+        {
+          "question": "Is Outline open source?",
+          "answer": "Outline's code is public and you can self-host it, but it uses the Business Source License 1.1. That is a source-available license with limits, not a standard open-source license. If you need an OSI-approved license, Docmost's core under AGPL-3.0 may suit you better. Read Outline's license file for the exact terms."
+        }
+      ]
+    },
+    {
+      "slug": "jitsi-meet-vs-bigbluebutton",
+      "a": "jitsi-meet",
+      "b": "bigbluebutton",
+      "intro": "Jitsi Meet and BigBlueButton are both open source video conferencing tools you can host yourself as an alternative to Zoom. Jitsi Meet is a general meeting app that runs in the browser and on mobile, and it can be embedded into your own web app. BigBlueButton is built first for online teaching, with slides, a shared whiteboard, breakout rooms, polls and a learning analytics dashboard. The main difference is focus: everyday meetings versus virtual classrooms.",
+      "choose_a": [
+        "You want quick, general video meetings that open right in the browser.",
+        "You plan to embed video calls inside your own app using its SDKs.",
+        "You can deploy it with Debian packages or the official Docker setup."
+      ],
+      "choose_b": [
+        "You teach online and need slides, whiteboard, shared notes and breakout rooms.",
+        "You want built-in learning analytics that moderators can view during sessions.",
+        "You need to record classes and share the playback with students later."
+      ],
+      "verdict": "Pick Jitsi Meet if you need everyday meetings for a team or community, or want to embed video calls in your own product. Pick BigBlueButton if you run classes, training or workshops, where whiteboards, breakout rooms, recordings and learning analytics matter more than a light, general-purpose meeting app.",
+      "faqs": [
+        {
+          "question": "Is Jitsi Meet better than BigBlueButton?",
+          "answer": "It depends on what you need. Jitsi Meet is a better fit for general meetings and for embedding video into your own app. BigBlueButton is better for teaching, since it was designed as a virtual classroom with slides, a multi-user whiteboard, breakout rooms, recordings and a learning analytics dashboard."
+        },
+        {
+          "question": "Which is easier to self-host, Jitsi Meet or BigBlueButton?",
+          "answer": "Jitsi Meet offers Debian packages and a full Docker setup, which gives you some choice in how you deploy it. BigBlueButton provides an install script, bbb-install.sh, that targets a supported Ubuntu release. Both need a properly sized server, so read each project's install docs before you choose."
+        },
+        {
+          "question": "Can BigBlueButton replace Zoom for online classes?",
+          "answer": "For many teachers, yes. BigBlueButton shares audio, video, slides with whiteboard notes, chat and the screen, and it adds polls, shared notes and breakout rooms. Presenters can record sessions for later. Test it with your own class size and network first, and check the docs for server requirements."
+        }
+      ]
+    },
+    {
+      "slug": "supabase-vs-appwrite",
+      "a": "supabase",
+      "b": "appwrite",
+      "intro": "Supabase and Appwrite are open source backend platforms often used as Firebase alternatives. Both give you authentication, a database, file storage, functions and realtime features, and both offer a managed cloud plus self-hosting. Supabase is built around a dedicated Postgres database, with auto-generated REST and GraphQL APIs on top. Appwrite is a set of modular services, including messaging, site hosting and a firewall, that you run with Docker. The main difference is how central Postgres is to the design.",
+      "choose_a": [
+        "You want a real Postgres database you can query with plain SQL.",
+        "You like auto-generated REST and GraphQL APIs built from your tables.",
+        "You need vector and embeddings tools for AI features alongside your data."
+      ],
+      "choose_b": [
+        "You want auth, storage, functions, messaging and hosting in one modular stack.",
+        "You prefer a self-hosted install that starts with a single Docker command.",
+        "You need built-in email, SMS and push notifications through one messaging service."
+      ],
+      "verdict": "Choose Supabase if your team is comfortable with SQL and wants Postgres at the heart of the app, with APIs generated from your schema. Choose Appwrite if you want a broad, Docker-based toolkit with messaging, site hosting and a firewall included, and you care more about ready-made services than about working directly with Postgres.",
+      "faqs": [
+        {
+          "question": "Is Supabase better than Appwrite?",
+          "answer": "Neither is better for everyone. Supabase suits developers who want a full Postgres database with SQL and generated APIs. Appwrite suits teams that want many backend services in one package, including messaging and hosting. Try both with a small project to see which workflow fits your team."
+        },
+        {
+          "question": "Which is easier to self-host, Supabase or Appwrite?",
+          "answer": "Appwrite is designed with self-hosting in mind and starts from a single Docker command that launches a setup wizard. Supabase can also be self-hosted, but it combines several services, such as Postgres, PostgREST, GoTrue and Realtime. Check each project's self-hosting docs for current requirements before deciding."
+        },
+        {
+          "question": "Can I migrate from Supabase to Appwrite?",
+          "answer": "There is no official one-click migration path mentioned in either project's README. Moving usually means exporting your data and users, recreating your schema and storage buckets, and rewriting code that calls Supabase APIs. Check both projects' docs and community guides for current migration advice before you start."
+        }
+      ]
+    },
+    {
+      "slug": "joplin-vs-standard-notes",
+      "a": "joplin",
+      "b": "standard-notes",
+      "intro": "Joplin and Standard Notes are open source note apps with apps for desktop and mobile, and both are popular Evernote alternatives. Joplin is an offline-first Markdown app with notebooks, tags, plugins and a web clipper, and it can sync through services like Nextcloud, Dropbox, OneDrive or Joplin Cloud. Standard Notes centers on end-to-end encrypted sync to its own service, which you can also self-host. The main difference is flexibility versus a simple, privacy-first setup.",
+      "choose_a": [
+        "You want to import your Evernote notes, including images and metadata.",
+        "You like Markdown notes and editing them in your own text editor.",
+        "You want to sync through Nextcloud, Dropbox, OneDrive or Joplin Cloud."
+      ],
+      "choose_b": [
+        "You want end-to-end encrypted sync that works out of the box.",
+        "You prefer a focused app built around privacy and long-term sustainability.",
+        "You want to publish a blog with email newsletters through Listed."
+      ],
+      "verdict": "Pick Joplin if you are leaving Evernote, want Markdown, plugins and a web clipper, and like choosing your own sync service. Pick Standard Notes if your top priority is encrypted notes that sync across devices with little setup, and you value a clean, focused app over lots of customization.",
+      "faqs": [
+        {
+          "question": "Is Joplin better than Standard Notes?",
+          "answer": "Joplin is better if you want Markdown, plugins, a web clipper and a choice of sync services. Standard Notes is better if you want end-to-end encrypted sync with minimal setup and a simple, focused app. Both are open source and available on major desktop and mobile platforms, so try each for a week."
+        },
+        {
+          "question": "Can I import Evernote notes into Joplin or Standard Notes?",
+          "answer": "Joplin's README says it can import notes exported from Evernote, including formatted content converted to Markdown, attachments and metadata. For Standard Notes, check its help pages for current import options, since its README does not describe an Evernote importer. Test with a small export before moving everything."
+        },
+        {
+          "question": "Which is easier to self-host, Joplin or Standard Notes?",
+          "answer": "Joplin does not require a server, since it can sync through services you may already use, like Nextcloud or Dropbox. Standard Notes lets you self-host its server and its web app, and the README shows how to build the web app. Check each project's docs for the server side."
+        }
+      ]
+    },
+    {
+      "slug": "umami-vs-matomo",
+      "a": "umami",
+      "b": "matomo",
+      "intro": "Umami and Matomo are open source web analytics tools and two common alternatives to Google Analytics. Umami is a lighter, privacy-first platform that works without cookies and covers traffic, campaigns, behavior, conversions and revenue. It runs on Node.js with PostgreSQL, with Docker images available. Matomo is a long-running, full-featured analytics platform built in PHP with MySQL or MariaDB, aiming to give you detailed reports with privacy built in. The main difference is simplicity versus depth.",
+      "choose_a": [
+        "You want simple, clean dashboards without cookies on your site.",
+        "You already run Node.js and PostgreSQL, or prefer Docker Compose.",
+        "You need quick traffic and campaign stats more than deep reporting."
+      ],
+      "choose_b": [
+        "You want a full-featured analytics suite close to Google Analytics.",
+        "Your server already runs PHP with MySQL or MariaDB.",
+        "You need detailed reports across both websites and apps."
+      ],
+      "verdict": "Choose Umami if you want privacy-friendly stats that are easy to read and quick to set up, especially for blogs, startups and product sites. Choose Matomo if you need a deeper analytics platform that feels closer to Google Analytics, and you are comfortable running a PHP and MySQL stack.",
+      "faqs": [
+        {
+          "question": "Is Umami better than Matomo?",
+          "answer": "Umami is better if you want a light, cookie-free tool with simple dashboards. Matomo is better if you need a full analytics suite with lots of reports, similar to Google Analytics. Both can run on your own server, so the choice mostly comes down to how much detail you need."
+        },
+        {
+          "question": "Which is easier to self-host, Umami or Matomo?",
+          "answer": "Umami needs Node.js and PostgreSQL, and it ships Docker images plus a Compose file that starts it with a database. Matomo needs PHP and MySQL or MariaDB, and its README describes a short web installer. Both are manageable, so pick the stack you already know how to maintain."
+        },
+        {
+          "question": "Can I migrate from Matomo to Umami?",
+          "answer": "Neither README describes a tool for moving historical data from Matomo into Umami. In practice, many people install Umami next to Matomo, run both for a while, then remove Matomo. Check Umami's docs and community for any current import options before you switch off your old data."
+        }
+      ]
+    },
+    {
+      "slug": "nextcloud-vs-seafile",
+      "a": "nextcloud",
+      "b": "seafile",
+      "intro": "Nextcloud and Seafile are self-hosted alternatives to Google Drive and Dropbox. Nextcloud is a broad platform for files, contacts, calendars and more, with an app store that adds things like mail and video chat. Seafile focuses on file sync and sharing, organizing files into libraries that sync separately and can be encrypted with your own password. It also adds metadata features like custom file properties. The main difference is an all-in-one suite versus a focused file sync system.",
+      "choose_a": [
+        "You want files, contacts and calendars on one server you control.",
+        "You want to add apps like Calendar, Mail and video chat.",
+        "You like having many hosting providers and ready-made devices to choose from."
+      ],
+      "choose_b": [
+        "File syncing is your main need, and you want it to stay focused.",
+        "You want libraries encrypted with your own password on the client side.",
+        "You want custom file properties and flexible views for organizing work."
+      ],
+      "verdict": "Pick Nextcloud if you want one place for files, calendars, contacts and extra apps, and you are happy to manage a larger platform. Pick Seafile if you mainly need reliable file sync and sharing, with per-library encryption and delta syncing, and prefer a tool that does that one job well.",
+      "faqs": [
+        {
+          "question": "Is Nextcloud better than Seafile?",
+          "answer": "Nextcloud is better if you want a full suite with calendars, contacts and many add-on apps. Seafile is better if you mostly care about file syncing, since it is built around libraries, delta transfers and history-based conflict handling. Think about whether you need extra apps or just dependable sync."
+        },
+        {
+          "question": "Can I migrate from Nextcloud to Seafile?",
+          "answer": "Neither README mentions a dedicated migration tool. Since both store regular files, the usual approach is to sync your Nextcloud files to a computer, then upload or sync them into Seafile libraries. Shares, versions and app data will not carry over automatically, so plan for that."
+        },
+        {
+          "question": "Does Seafile support encryption?",
+          "answer": "Yes. Seafile lets you encrypt a library with a password you choose, and its README notes client side encryption when using the desktop syncing client. Keep that password safe, since encrypted libraries depend on it. Check Seafile's docs for details on how encryption works with web access."
+        }
+      ]
+    },
+    {
+      "slug": "headscale-vs-netbird",
+      "a": "headscale",
+      "b": "netbird",
+      "intro": "Headscale and NetBird are open source ways to build a private WireGuard network you can self-host, often as a Tailscale alternative. Headscale is a self-hosted version of the Tailscale control server, so you keep using Tailscale clients while running the coordination server yourself. It focuses on a single network for personal use or small groups. NetBird is a complete platform with its own clients, a management service, an admin web UI, SSO, access policies and device posture checks. The main difference is scope.",
+      "choose_a": [
+        "You already use Tailscale clients and want to run the control server yourself.",
+        "You need a single private network for a homelab or small group.",
+        "You want a narrow, focused project rather than a full platform."
+      ],
+      "choose_b": [
+        "You want an admin web UI to manage peers and access policies.",
+        "You need SSO, MFA and identity provider integrations for your team.",
+        "You want device posture checks and activity logging built in."
+      ],
+      "verdict": "Pick Headscale if you like the Tailscale clients and want to self-host the control server for a homelab or small group. Pick NetBird if you are setting up a private network for a business, or anywhere you need SSO, granular access policies, posture checks and a full admin interface from a single platform.",
+      "faqs": [
+        {
+          "question": "Is Headscale better than NetBird?",
+          "answer": "Headscale is better for people who want to keep using Tailscale clients while hosting the control server themselves, usually for personal or small group use. NetBird is better for teams that need a complete platform with its own clients, a web admin panel, SSO and access policies. Match the tool to your scale."
+        },
+        {
+          "question": "Which is easier to self-host, Headscale or NetBird?",
+          "answer": "Headscale has a narrow scope, and its README says the team does not support or encourage running it behind reverse proxies or in containers. NetBird offers a self-hosting quickstart script that takes a few minutes if you have a domain and a VM. Read both install guides before choosing."
+        },
+        {
+          "question": "Can I migrate from Headscale to NetBird?",
+          "answer": "Neither README describes a migration tool between them. Headscale works with Tailscale clients, while NetBird uses its own clients, so moving means installing NetBird on each device and recreating your access rules. Plan a short overlap period and check NetBird's docs for setup guidance."
+        }
+      ]
+    },
+    {
+      "slug": "uptime-kuma-vs-gatus",
+      "a": "uptime-kuma",
+      "b": "gatus",
+      "intro": "Uptime Kuma and Gatus are self-hosted monitoring tools and alternatives to services like Pingdom. Uptime Kuma is an easy, friendly app where you add monitors through a web interface and get alerts through many notification services, with multiple status pages. Gatus is a developer-oriented health dashboard and status page that you set up in a YAML file, checking results against conditions like status code, response time, body content and certificate expiry. The main difference is point-and-click setup versus configuration as code.",
+      "choose_a": [
+        "You want to add and edit monitors through a friendly web interface.",
+        "You need many notification options, like Telegram, Discord, Slack and email.",
+        "You want multiple status pages, each mapped to its own domain."
+      ],
+      "choose_b": [
+        "You want monitoring defined in YAML files you can keep in Git.",
+        "You need checks with detailed conditions on status, body and response time.",
+        "You run Kubernetes and like declarative, config-driven tools."
+      ],
+      "verdict": "Pick Uptime Kuma if you want the quickest path to monitoring with a polished interface, especially for a homelab or small team. Pick Gatus if you are a developer who prefers keeping checks in version-controlled YAML, needs precise conditions on responses, and wants a status page that comes straight from that config.",
+      "faqs": [
+        {
+          "question": "Is Uptime Kuma better than Gatus?",
+          "answer": "Uptime Kuma is better if you want to set up monitors by clicking through a web interface. Gatus is better if you prefer configuration files, since everything lives in YAML and checks can test detailed conditions. Both send alerts to popular services, so the choice comes down to your workflow."
+        },
+        {
+          "question": "Which is easier to self-host, Uptime Kuma or Gatus?",
+          "answer": "Both are simple to start with Docker. Uptime Kuma provides a Docker Compose setup, and you then configure everything in the browser. Gatus starts with one docker run command, but you write your endpoints and alerts in a YAML file. Choose based on whether you prefer a UI or config files."
+        },
+        {
+          "question": "Can Gatus and Uptime Kuma show a public status page?",
+          "answer": "Yes. Uptime Kuma supports multiple status pages and can map them to specific domains. Gatus is itself a status page and health dashboard built from your configuration, and it also supports announcements. Check each project's docs for options like custom branding and access control."
+        }
+      ]
+    },
+    {
+      "slug": "coolify-vs-dokploy",
+      "a": "coolify",
+      "b": "dokploy",
+      "intro": "Coolify and Dokploy are open source, self-hostable platforms that let you deploy apps, databases and services on your own servers, as an alternative to Heroku, Vercel and Netlify. Coolify manages servers over SSH and offers a large catalog of one-click services, with your setup continuing to run if you stop using it. Dokploy builds on Docker, Docker Compose, Docker Swarm and Traefik, with features like preview deployments, scheduled backups and many templates. The main difference is in approach and ecosystem.",
+      "choose_a": [
+        "You want to manage many servers over SSH from one dashboard.",
+        "You want resources that keep running if you stop using Coolify.",
+        "You want a huge catalog of one-click services to deploy."
+      ],
+      "choose_b": [
+        "You want native Docker Compose and Docker Swarm support for complex stacks.",
+        "You want built-in DNS management for providers like Cloudflare and Route 53.",
+        "You want an AI assistant that suggests deploy setups or reads logs."
+      ],
+      "verdict": "Choose Coolify if you want an all-round dashboard that manages servers over SSH and leaves your apps running even if you remove it. Choose Dokploy if you live in the Docker world, want Swarm support, DNS management and secret manager integrations, and like its Traefik-based routing.",
+      "faqs": [
+        {
+          "question": "Is Coolify better than Dokploy?",
+          "answer": "Both cover the core jobs: deploying apps from Git or Docker images, running databases, HTTPS, previews and backups. Coolify stands out for SSH-based server management and its one-click service catalog. Dokploy stands out for Docker Swarm support, DNS management and secret manager integrations. Try both on a test server."
+        },
+        {
+          "question": "Which is easier to self-host, Coolify or Dokploy?",
+          "answer": "Coolify installs on a supported server with a single command, and its README notes you only need an SSH connection to manage servers. Dokploy also targets quick setup on your own server. Check each project's install docs for supported operating systems and minimum server specs before you start."
+        },
+        {
+          "question": "Can I migrate from Coolify to Dokploy?",
+          "answer": "Neither README describes a direct migration tool. Since both deploy from Git repositories, Docker images and Compose files, you can usually recreate each app in the new platform, then move databases with your normal backup and restore steps. Test on a staging server before switching production traffic."
+        }
+      ]
+    },
+    {
+      "slug": "wallabag-vs-linkwarden",
+      "a": "wallabag",
+      "b": "linkwarden",
+      "intro": "wallabag and Linkwarden are self-hosted tools for saving things from the web, and both are popular Pocket alternatives. wallabag is a read-it-later app. It saves articles, strips away clutter, and lets you read them later, with mobile apps and a browser extension. Linkwarden is a collaborative bookmark manager that saves a screenshot, PDF and HTML copy of each page to fight link rot, with highlights, annotations and shared collections. The main difference is reading articles versus preserving and organizing links.",
+      "choose_a": [
+        "You mainly want a clean, distraction-free view for reading saved articles.",
+        "You want official Android and iOS apps plus a browser extension.",
+        "You prefer a long-running project under the MIT License."
+      ],
+      "choose_b": [
+        "You want each page saved as a screenshot, PDF and HTML file.",
+        "You want to share collections and set permissions for other members.",
+        "You want optional local AI tagging to organize your links."
+      ],
+      "verdict": "Pick wallabag if your goal is reading saved articles later in a clean, distraction-free view, much like Pocket. Pick Linkwarden if you want to collect and keep web pages for the long term, with full-page copies, annotations and shared collections, so your saved links stay useful even when the original page disappears.",
+      "faqs": [
+        {
+          "question": "Is wallabag better than Linkwarden?",
+          "answer": "wallabag is better if you mostly want to read articles later without ads and pop-ups. Linkwarden is better if you want to archive pages as screenshots, PDFs and HTML, annotate them and share collections. Many people care about one of these jobs much more than the other, so start there."
+        },
+        {
+          "question": "Can I migrate from Pocket to wallabag or Linkwarden?",
+          "answer": "Neither README lists a Pocket importer, so check each project's documentation for the import formats they currently support. Many bookmark tools accept standard bookmark files, which is a common way to move links. Try a small export first to make sure tags and dates come across."
+        },
+        {
+          "question": "Which is easier to self-host, wallabag or Linkwarden?",
+          "answer": "wallabag's README shows a source install using git and make, then setting up a virtual host, and its docs list other methods. Linkwarden offers a hosted cloud plan and a self-hosting guide on its website. Read both install guides and pick the one that matches the tools you already run."
+        }
+      ]
+    },
+    {
+      "slug": "open-webui-vs-librechat",
+      "a": "open-webui",
+      "b": "librechat",
+      "intro": "Open WebUI and LibreChat are self-hosted chat interfaces for AI models and common ChatGPT alternatives. Open WebUI is an easy, extensible platform built to run fully offline, with strong support for local models through Ollama plus OpenAI-compatible APIs. LibreChat focuses on giving many users one place to reach lots of providers, like OpenAI, Anthropic, Google and local models, with agents, MCP, a code interpreter and multi-user sign-in. The main difference is a local-first setup versus a multi-provider platform.",
+      "choose_a": [
+        "You mainly run local models with Ollama and want an easy setup.",
+        "You want a single docker run command or a pip install.",
+        "You want a Docker image that comes bundled with Ollama."
+      ],
+      "choose_b": [
+        "You want one interface for many cloud providers and local models.",
+        "You need multi-user sign-in with OAuth2, LDAP or email.",
+        "You want agents, MCP tools and a sandboxed code interpreter built in."
+      ],
+      "verdict": "Pick Open WebUI if you want a friendly, offline-capable front end for local models, especially with Ollama, and a fast way to get started. Pick LibreChat if you need to give a group of users access to many AI providers in one place, with agents, a code interpreter and sign-in options suited to teams.",
+      "faqs": [
+        {
+          "question": "Is Open WebUI better than LibreChat?",
+          "answer": "Open WebUI is better if you mainly run local models and want a quick, offline-friendly setup. LibreChat is better if you want many cloud and local providers in one interface for several users, with agents and a code interpreter. Note that Open WebUI uses its own license that requires keeping its branding."
+        },
+        {
+          "question": "Which is easier to self-host, Open WebUI or LibreChat?",
+          "answer": "Open WebUI can start with a single docker run command or a pip install, and offers an image bundled with Ollama. LibreChat is usually run with its Docker Compose stacks, which set up several services at once. Both are well documented, so check their install guides before you start."
+        },
+        {
+          "question": "Can I import my ChatGPT conversations into LibreChat?",
+          "answer": "Yes. LibreChat's README lists importing conversations from ChatGPT, as well as from LibreChat and Chatbot UI. Export your data from ChatGPT first, then use LibreChat's import feature. Check its docs for the current supported formats, since export files can change over time."
+        }
+      ]
+    }
+  ]
+}

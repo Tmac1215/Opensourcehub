@@ -11,11 +11,13 @@
     },
     "open-webui/open-webui": {
       "category": "AI & LLMs",
-      "saas_alternative": "ChatGPT"
+      "saas_alternative": "ChatGPT",
+      "display_name": "Open WebUI"
     },
     "immich-app/immich": {
       "category": "Media & Photos",
-      "saas_alternative": "Google Photos"
+      "saas_alternative": "Google Photos",
+      "display_name": "Immich"
     },
     "Stirling-Tools/Stirling-PDF": {
       "category": "Forms & Documents",
@@ -23,7 +25,8 @@
     },
     "louislam/uptime-kuma": {
       "category": "Monitoring",
-      "saas_alternative": "Pingdom"
+      "saas_alternative": "Pingdom",
+      "display_name": "Uptime Kuma"
     },
     "unslothai/unsloth": {
       "category": "AI & LLMs",
@@ -31,11 +34,13 @@
     },
     "usememos/memos": {
       "category": "Notes & Docs",
-      "saas_alternative": "Evernote"
+      "saas_alternative": "Evernote",
+      "display_name": "Memos"
     },
     "coollabsio/coolify": {
       "category": "Deployment & Hosting",
-      "saas_alternative": "Heroku / Vercel"
+      "saas_alternative": "Heroku / Vercel",
+      "display_name": "Coolify"
     },
     "pathwaycom/serviette": {
       "category": "AI & LLMs",
@@ -43,11 +48,13 @@
     },
     "go-gitea/gitea": {
       "category": "Git & Code Hosting",
-      "saas_alternative": "GitHub"
+      "saas_alternative": "GitHub",
+      "display_name": "Gitea"
     },
     "appwrite/appwrite": {
       "category": "Backend / BaaS",
-      "saas_alternative": "Firebase"
+      "saas_alternative": "Firebase",
+      "display_name": "Appwrite"
     },
     "ClickHouse/ClickHouse": {
       "category": "Database",
@@ -59,15 +66,18 @@
     },
     "gogs/gogs": {
       "category": "Git & Code Hosting",
-      "saas_alternative": "GitHub"
+      "saas_alternative": "GitHub",
+      "display_name": "Gogs"
     },
     "siyuan-note/siyuan": {
       "category": "Notes & Docs",
-      "saas_alternative": "Notion"
+      "saas_alternative": "Notion",
+      "display_name": "SiYuan"
     },
     "janhq/jan": {
       "category": "AI & LLMs",
-      "saas_alternative": "ChatGPT"
+      "saas_alternative": "ChatGPT",
+      "display_name": "Jan"
     },
     "reactive-resume/reactive-resume": {
       "category": "Productivity",
@@ -83,7 +93,8 @@
     },
     "photoprism/photoprism": {
       "category": "Media & Photos",
-      "saas_alternative": "Google Photos"
+      "saas_alternative": "Google Photos",
+      "display_name": "PhotoPrism"
     },
     "TriliumNext/Trilium": {
       "category": "Notes & Docs",
@@ -91,11 +102,13 @@
     },
     "Dokploy/dokploy": {
       "category": "Deployment & Hosting",
-      "saas_alternative": "Heroku / Vercel"
+      "saas_alternative": "Heroku / Vercel",
+      "display_name": "Dokploy"
     },
     "khoj-ai/khoj": {
       "category": "AI & LLMs",
-      "saas_alternative": "Perplexity"
+      "saas_alternative": "Perplexity",
+      "display_name": "Khoj"
     },
     "glanceapp/glance": {
       "category": "Homelab & Dashboards",
@@ -132,7 +145,8 @@
     },
     "SigNoz/signoz": {
       "category": "Monitoring",
-      "saas_alternative": "Datadog"
+      "saas_alternative": "Datadog",
+      "display_name": "SigNoz"
     },
     "feder-cr/invisible_dots": {
       "category": "AI & LLMs",
@@ -140,7 +154,8 @@
     },
     "dokku/dokku": {
       "category": "Deployment & Hosting",
-      "saas_alternative": "Heroku / Vercel"
+      "saas_alternative": "Heroku / Vercel",
+      "display_name": "Dokku"
     },
     "Zackriya-Solutions/meetily": {
       "category": "AI & LLMs",
@@ -152,7 +167,8 @@
     },
     "karakeep-app/karakeep": {
       "category": "Productivity",
-      "saas_alternative": "Pocket"
+      "saas_alternative": "Pocket",
+      "display_name": "Karakeep"
     },
     "community-scripts/ProxmoxVE": {
       "category": "Homelab & Dashboards",
@@ -193,7 +209,8 @@
     },
     "navidrome/navidrome": {
       "category": "Media & Photos",
-      "saas_alternative": "Spotify"
+      "saas_alternative": "Spotify",
+      "display_name": "Navidrome"
     },
     "knadh/listmonk": {
       "category": "Email",
@@ -229,7 +246,8 @@
     },
     "linkwarden/linkwarden": {
       "category": "Productivity",
-      "saas_alternative": "Pocket"
+      "saas_alternative": "Pocket",
+      "display_name": "Linkwarden"
     },
     "C4illin/ConvertX": {
       "category": "Forms & Documents",
@@ -237,7 +255,8 @@
     },
     "docusealco/docuseal": {
       "category": "Forms & Documents",
-      "saas_alternative": "DocuSign"
+      "saas_alternative": "DocuSign",
+      "display_name": "DocuSeal"
     },
     "AsyncFuncAI/deepwiki-open": {
       "category": "AI & LLMs",
@@ -274,7 +293,8 @@
     },
     "documenso/documenso": {
       "category": "Forms & Documents",
-      "saas_alternative": "DocuSign"
+      "saas_alternative": "DocuSign",
+      "display_name": "Documenso"
     },
     "theonedev/onedev": {
       "category": "Git & Code Hosting",
@@ -330,11 +350,13 @@
     },
     "wallabag/wallabag": {
       "category": "Productivity",
-      "saas_alternative": "Pocket"
+      "saas_alternative": "Pocket",
+      "display_name": "Wallabag"
     },
     "plankanban/planka": {
       "category": "Project Management",
-      "saas_alternative": "Trello"
+      "saas_alternative": "Trello",
+      "display_name": "Planka"
     },
     "getumbrel/umbrel": {
       "category": "Homelab & Dashboards",
@@ -342,7 +364,8 @@
     },
     "TwiN/gatus": {
       "category": "Monitoring",
-      "saas_alternative": "Pingdom"
+      "saas_alternative": "Pingdom",
+      "display_name": "Gatus"
     },
     "illacloud/illa-builder": {
       "category": "Low-Code & Internal Tools",
@@ -434,7 +457,8 @@
     },
     "kanboard/kanboard": {
       "category": "Project Management",
-      "saas_alternative": "Trello"
+      "saas_alternative": "Trello",
+      "display_name": "Kanboard"
     },
     "runtipi/runtipi": {
       "category": "Homelab & Dashboards",
@@ -772,7 +796,8 @@
     },
     "go-vikunja/vikunja": {
       "category": "Project Management",
-      "saas_alternative": "Trello"
+      "saas_alternative": "Trello",
+      "display_name": "Vikunja"
     },
     "BaldissaraMatheus/Tasks.md": {
       "category": "Project Management",
@@ -808,7 +833,8 @@
     },
     "netdata/netdata": {
       "category": "Monitoring",
-      "saas_alternative": "Datadog"
+      "saas_alternative": "Datadog",
+      "display_name": "Netdata"
     },
     "ClickHouse/ClickStack": {
       "category": "Monitoring",
@@ -1004,7 +1030,8 @@
     },
     "wekan/wekan": {
       "category": "Project Management",
-      "saas_alternative": "Trello"
+      "saas_alternative": "Trello",
+      "display_name": "WeKan"
     },
     "mattermost/focalboard": {
       "category": "Project Management",
@@ -1012,43 +1039,53 @@
     },
     "dani-garcia/vaultwarden": {
       "category": "Auth & Security",
-      "saas_alternative": "1Password"
+      "saas_alternative": "1Password",
+      "display_name": "Vaultwarden"
     },
     "bitwarden/server": {
       "category": "Auth & Security",
-      "saas_alternative": "1Password"
+      "saas_alternative": "1Password",
+      "display_name": "Bitwarden"
     },
     "jitsi/jitsi-meet": {
       "category": "Chat & Messaging",
-      "saas_alternative": "Zoom"
+      "saas_alternative": "Zoom",
+      "display_name": "Jitsi Meet"
     },
     "bigbluebutton/bigbluebutton": {
       "category": "Chat & Messaging",
-      "saas_alternative": "Zoom"
+      "saas_alternative": "Zoom",
+      "display_name": "BigBlueButton"
     },
     "nocodb/nocodb": {
       "category": "Low-Code & Internal Tools",
-      "saas_alternative": "Airtable"
+      "saas_alternative": "Airtable",
+      "display_name": "NocoDB"
     },
     "chatwoot/chatwoot": {
       "category": "CRM & Marketing",
-      "saas_alternative": "Intercom"
+      "saas_alternative": "Intercom",
+      "display_name": "Chatwoot"
     },
     "keycloak/keycloak": {
       "category": "Auth & Security",
-      "saas_alternative": "Okta / Auth0"
+      "saas_alternative": "Okta / Auth0",
+      "display_name": "Keycloak"
     },
     "goauthentik/authentik": {
       "category": "Auth & Security",
-      "saas_alternative": "Okta / Auth0"
+      "saas_alternative": "Okta / Auth0",
+      "display_name": "authentik"
     },
     "zitadel/zitadel": {
       "category": "Auth & Security",
-      "saas_alternative": "Okta / Auth0"
+      "saas_alternative": "Okta / Auth0",
+      "display_name": "ZITADEL"
     },
     "supabase/supabase": {
       "category": "Backend / BaaS",
-      "saas_alternative": "Firebase"
+      "saas_alternative": "Firebase",
+      "display_name": "Supabase"
     },
     "pocketbase/pocketbase": {
       "category": "Backend / BaaS",
@@ -1056,19 +1093,23 @@
     },
     "ONLYOFFICE/DocumentServer": {
       "category": "Notes & Docs",
-      "saas_alternative": "Google Docs"
+      "saas_alternative": "Google Docs",
+      "display_name": "ONLYOFFICE Docs"
     },
     "medusajs/medusa": {
       "category": "Finance & ERP",
-      "saas_alternative": "Shopify"
+      "saas_alternative": "Shopify",
+      "display_name": "Medusa"
     },
     "saleor/saleor": {
       "category": "Finance & ERP",
-      "saas_alternative": "Shopify"
+      "saas_alternative": "Shopify",
+      "display_name": "Saleor"
     },
     "mattermost/mattermost": {
       "category": "Chat & Messaging",
-      "saas_alternative": "Slack"
+      "saas_alternative": "Slack",
+      "display_name": "Mattermost"
     },
     "RocketChat/Rocket.Chat": {
       "category": "Chat & Messaging",
@@ -1076,43 +1117,53 @@
     },
     "zulip/zulip": {
       "category": "Chat & Messaging",
-      "saas_alternative": "Slack"
+      "saas_alternative": "Slack",
+      "display_name": "Zulip"
     },
     "makeplane/plane": {
       "category": "Project Management",
-      "saas_alternative": "Jira"
+      "saas_alternative": "Jira",
+      "display_name": "Plane"
     },
     "twentyhq/twenty": {
       "category": "CRM & Marketing",
-      "saas_alternative": "HubSpot CRM"
+      "saas_alternative": "HubSpot CRM",
+      "display_name": "Twenty"
     },
     "formbricks/formbricks": {
       "category": "Forms & Documents",
-      "saas_alternative": "Typeform"
+      "saas_alternative": "Typeform",
+      "display_name": "Formbricks"
     },
     "heyform/heyform": {
       "category": "Forms & Documents",
-      "saas_alternative": "Typeform"
+      "saas_alternative": "Typeform",
+      "display_name": "HeyForm"
     },
     "grafana/grafana": {
       "category": "Monitoring",
-      "saas_alternative": "Datadog"
+      "saas_alternative": "Datadog",
+      "display_name": "Grafana"
     },
     "laurent22/joplin": {
       "category": "Notes & Docs",
-      "saas_alternative": "Evernote"
+      "saas_alternative": "Evernote",
+      "display_name": "Joplin"
     },
     "standardnotes/app": {
       "category": "Notes & Docs",
-      "saas_alternative": "Evernote"
+      "saas_alternative": "Evernote",
+      "display_name": "Standard Notes"
     },
     "hoppscotch/hoppscotch": {
       "category": "Developer Tools",
-      "saas_alternative": "Postman"
+      "saas_alternative": "Postman",
+      "display_name": "Hoppscotch"
     },
     "usebruno/bruno": {
       "category": "Developer Tools",
-      "saas_alternative": "Postman"
+      "saas_alternative": "Postman",
+      "display_name": "Bruno"
     },
     "calcom/cal.com": {
       "category": "Productivity",
@@ -1120,47 +1171,64 @@
     },
     "activepieces/activepieces": {
       "category": "Automation",
-      "saas_alternative": "Zapier"
+      "saas_alternative": "Zapier",
+      "display_name": "Activepieces"
     },
     "PostHog/posthog": {
       "category": "Analytics",
-      "saas_alternative": "Google Analytics"
+      "saas_alternative": "Google Analytics",
+      "display_name": "PostHog"
     },
     "gitlabhq/gitlabhq": {
       "category": "Git & Code Hosting",
-      "saas_alternative": "GitHub"
+      "saas_alternative": "GitHub",
+      "display_name": "GitLab"
     },
     "juanfont/headscale": {
       "category": "Networking",
-      "saas_alternative": "Tailscale"
+      "saas_alternative": "Tailscale",
+      "display_name": "Headscale"
     },
     "netbirdio/netbird": {
       "category": "Networking",
-      "saas_alternative": "Tailscale"
+      "saas_alternative": "Tailscale",
+      "display_name": "NetBird"
     },
     "strapi/strapi": {
       "category": "CMS & Blogging",
-      "saas_alternative": "Contentful"
+      "saas_alternative": "Contentful",
+      "display_name": "Strapi"
     },
     "directus/directus": {
       "category": "CMS & Blogging",
-      "saas_alternative": "Contentful"
+      "saas_alternative": "Contentful",
+      "display_name": "Directus"
     },
     "payloadcms/payload": {
       "category": "CMS & Blogging",
-      "saas_alternative": "Contentful"
+      "saas_alternative": "Contentful",
+      "display_name": "Payload"
     },
     "openstatusHQ/openstatus": {
       "category": "Monitoring",
-      "saas_alternative": "Statuspage"
+      "saas_alternative": "Statuspage",
+      "display_name": "OpenStatus"
     },
     "actualbudget/actual": {
       "category": "Finance & ERP",
-      "saas_alternative": "YNAB"
+      "saas_alternative": "YNAB",
+      "display_name": "Actual Budget"
     },
     "firefly-iii/firefly-iii": {
       "category": "Finance & ERP",
-      "saas_alternative": "YNAB"
+      "saas_alternative": "YNAB",
+      "display_name": "Firefly III"
+    },
+    "baserow/baserow": {
+      "display_name": "Baserow"
+    },
+    "mattermost-community/focalboard": {
+      "display_name": "Focalboard"
     }
   }
 }

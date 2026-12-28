@@ -34,6 +34,12 @@ export default function Navbar() {
           >
             Alternatives
           </Link>
+          <Link
+            href="/compare"
+            className="text-slate-400 hover:text-white transition-colors"
+          >
+            Compare
+          </Link>
           {SHOW_DEPLOY && (
             <a
               href={DEPLOY_PROVIDER.url}

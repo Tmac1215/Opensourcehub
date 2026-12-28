@@ -43,7 +43,11 @@ export default function SoftwareCard({ software: s, highlighted = false }: Props
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <h3 className="text-white font-semibold truncate group-hover:text-emerald-400 transition-colors leading-snug">
-            {s.name}
+            {s.saas_alternative ? (
+              <Link href={`/tool/${s.slug}`} className="hover:underline underline-offset-2">{s.name}</Link>
+            ) : (
+              s.name
+            )}
           </h3>
           <span className="text-xs font-medium text-emerald-400">{s.category}</span>
         </div>

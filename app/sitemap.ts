@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { getSaasAlternatives, getSoftwareBySaas, getGeneratedAt, saasToSlug } from '@/lib/software'
+import { getSaasAlternatives, getSoftwareBySaas, getGeneratedAt, saasToSlug, getPageTools, getComparisons } from '@/lib/software'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.saasalternatives.online'
 
@@ -30,5 +30,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     }))
 
-  return [...staticPages, ...alternativePages]
+  // Tool pages for tools on an indexable alternative page, plus head-to-head comparisons.
+  const toolPages: MetadataRoute.Sitemap = getPageTools()
+    .filter((t) => getSoftwareBySaas(t.saas_alternative).length >= 2)
+    .map((t) => ({
+      url: `${SITE_URL}/tool/${t.slug}`,
+      lastModified: dataUpdated,
+      changeFrequency: 'weekly',
+      priority: 0.6,
+    }))
+
+  const comparisons = getComparisons()
+  const comparePages: MetadataRoute.Sitemap = comparisons.length
+    ? [
+        { url: `${SITE_URL}/compare`, lastModified: dataUpdated, changeFrequency: 'weekly', priority: 0.7 },
+        ...comparisons.map((c) => ({
+          url: `${SITE_URL}/compare/${c.slug}`,
+          lastModified: dataUpdated,
+          changeFrequency: 'monthly' as const,
+          priority: 0.7,
+        })),
+      ]
+    : []
+
+  return [...staticPages, ...alternativePages, ...comparePages, ...toolPages]
 }

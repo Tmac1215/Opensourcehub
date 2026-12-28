@@ -17,6 +17,8 @@ import {
   displayLicense,
   getFaqs,
   getIntro,
+  getComparisonsForSaas,
+  getToolBySlug,
   getGeneratedAt,
   getSiteUrl,
   type Faq,
@@ -230,6 +232,7 @@ export default function AlternativePage({ params }: { params: { slug: string } }
   const year     = new Date().getFullYear();
   const summary  = buildSummary(saas, tools);
   const intro    = fillFaq(getIntro(saas), faqVars);
+  const comparisons = getComparisonsForSaas(saas);
   const topLicense = displayLicense(topPick.license);
   const dockerCount = tools.filter(t => t.has_docker).length;
 
@@ -495,6 +498,28 @@ export default function AlternativePage({ params }: { params: { slug: string } }
                   ))}
                 </div>
               </section>
+
+              {/* 5b. Head-to-head comparisons (from data/comparisons.json) */}
+              {comparisons.length > 0 && (
+                <section aria-labelledby="compare-heading">
+                  <h2 id="compare-heading" className="text-2xl font-bold text-white mb-4">
+                    Head-to-Head Comparisons
+                  </h2>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {comparisons.map(c => (
+                      <li key={c.slug}>
+                        <Link
+                          href={`/compare/${c.slug}`}
+                          className="flex items-center justify-between gap-3 bg-slate-800/50 border border-slate-700/50 hover:border-emerald-500/40 rounded-xl p-4 text-white font-semibold transition-colors"
+                        >
+                          {getToolBySlug(c.a)?.name} vs {getToolBySlug(c.b)?.name}
+                          <ArrowRight className="w-4 h-4 text-slate-400" aria-hidden="true" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
 
               {/* 6. FAQ (from data/faqs.json) */}
               {faqs.length > 0 && (

@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "open-webui",
+      "name": "Open WebUI",
       "slug": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "github_url": "https://github.com/open-webui/open-webui",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "name": "immich",
+      "name": "Immich",
       "slug": "immich",
       "description": "High performance self-hosted photo and video management solution.",
       "github_url": "https://github.com/immich-app/immich",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "name": "supabase",
+      "name": "Supabase",
       "slug": "supabase",
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "github_url": "https://github.com/supabase/supabase",
@@ -279,7 +279,7 @@
       ]
     },
     {
-      "name": "uptime-kuma",
+      "name": "Uptime Kuma",
       "slug": "uptime-kuma",
       "description": "A fancy self-hosted monitoring tool",
       "github_url": "https://github.com/louislam/uptime-kuma",
@@ -374,7 +374,7 @@
       ]
     },
     {
-      "name": "netdata",
+      "name": "Netdata",
       "slug": "netdata",
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "github_url": "https://github.com/netdata/netdata",
@@ -409,7 +409,7 @@
       ]
     },
     {
-      "name": "hoppscotch",
+      "name": "Hoppscotch",
       "slug": "hoppscotch",
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "github_url": "https://github.com/hoppscotch/hoppscotch",
@@ -469,7 +469,7 @@
       ]
     },
     {
-      "name": "grafana",
+      "name": "Grafana",
       "slug": "grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "github_url": "https://github.com/grafana/grafana",
@@ -499,7 +499,7 @@
       ]
     },
     {
-      "name": "strapi",
+      "name": "Strapi",
       "slug": "strapi",
       "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "github_url": "https://github.com/strapi/strapi",
@@ -533,7 +533,7 @@
       ]
     },
     {
-      "name": "vaultwarden",
+      "name": "Vaultwarden",
       "slug": "vaultwarden",
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "github_url": "https://github.com/dani-garcia/vaultwarden",
@@ -554,7 +554,7 @@
       ]
     },
     {
-      "name": "coolify",
+      "name": "Coolify",
       "slug": "coolify",
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "github_url": "https://github.com/coollabsio/coolify",
@@ -589,7 +589,7 @@
       ]
     },
     {
-      "name": "nocodb",
+      "name": "NocoDB",
       "slug": "nocodb",
       "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
       "github_url": "https://github.com/nocodb/nocodb",
@@ -618,7 +618,7 @@
       ]
     },
     {
-      "name": "memos",
+      "name": "Memos",
       "slug": "memos",
       "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
       "github_url": "https://github.com/usememos/memos",
@@ -647,7 +647,7 @@
       ]
     },
     {
-      "name": "plane",
+      "name": "Plane",
       "slug": "plane",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "github_url": "https://github.com/makeplane/plane",
@@ -682,7 +682,7 @@
       ]
     },
     {
-      "name": "twenty",
+      "name": "Twenty",
       "slug": "twenty",
       "description": "The open alternative to Salesforce, designed for AI.",
       "github_url": "https://github.com/twentyhq/twenty",
@@ -733,7 +733,7 @@
       ]
     },
     {
-      "name": "gitea",
+      "name": "Gitea",
       "slug": "gitea",
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "github_url": "https://github.com/go-gitea/gitea",
@@ -768,7 +768,7 @@
       ]
     },
     {
-      "name": "appwrite",
+      "name": "Appwrite",
       "slug": "appwrite",
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "github_url": "https://github.com/appwrite/appwrite",
@@ -838,7 +838,7 @@
       ]
     },
     {
-      "name": "joplin",
+      "name": "Joplin",
       "slug": "joplin",
       "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
       "github_url": "https://github.com/laurent22/joplin",
@@ -1013,7 +1013,7 @@
       ]
     },
     {
-      "name": "bruno",
+      "name": "Bruno",
       "slug": "bruno",
       "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
       "github_url": "https://github.com/usebruno/bruno",
@@ -1077,7 +1077,7 @@
       ]
     },
     {
-      "name": "gogs",
+      "name": "Gogs",
       "slug": "gogs",
       "description": "The painless way to host your own Git service",
       "github_url": "https://github.com/gogs/gogs",
@@ -1106,7 +1106,7 @@
       ]
     },
     {
-      "name": "siyuan",
+      "name": "SiYuan",
       "slug": "siyuan",
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
       "github_url": "https://github.com/siyuan-note/siyuan",
@@ -1131,7 +1131,7 @@
       ]
     },
     {
-      "name": "headscale",
+      "name": "Headscale",
       "slug": "headscale",
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "github_url": "https://github.com/juanfont/headscale",
@@ -1175,7 +1175,7 @@
       ]
     },
     {
-      "name": "jan",
+      "name": "Jan",
       "slug": "jan",
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "github_url": "https://github.com/janhq/jan",
@@ -1224,7 +1224,7 @@
       ]
     },
     {
-      "name": "payload",
+      "name": "Payload",
       "slug": "payload",
       "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.",
       "github_url": "https://github.com/payloadcms/payload",
@@ -1289,7 +1289,7 @@
       ]
     },
     {
-      "name": "chatwoot",
+      "name": "Chatwoot",
       "slug": "chatwoot",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "github_url": "https://github.com/chatwoot/chatwoot",
@@ -1323,7 +1323,7 @@
       ]
     },
     {
-      "name": "posthog",
+      "name": "PostHog",
       "slug": "posthog",
       "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "github_url": "https://github.com/PostHog/posthog",
@@ -1467,7 +1467,7 @@
       ]
     },
     {
-      "name": "photoprism",
+      "name": "PhotoPrism",
       "slug": "photoprism",
       "description": "AI-Powered Photos App 🌈💎✨",
       "github_url": "https://github.com/photoprism/photoprism",
@@ -1490,7 +1490,7 @@
       ]
     },
     {
-      "name": "mattermost",
+      "name": "Mattermost",
       "slug": "mattermost",
       "description": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..",
       "github_url": "https://github.com/mattermost/mattermost",
@@ -1546,7 +1546,7 @@
       ]
     },
     {
-      "name": "directus",
+      "name": "Directus",
       "slug": "directus",
       "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
       "github_url": "https://github.com/directus/directus",
@@ -1581,7 +1581,7 @@
       ]
     },
     {
-      "name": "dokploy",
+      "name": "Dokploy",
       "slug": "dokploy",
       "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
       "github_url": "https://github.com/Dokploy/dokploy",
@@ -1709,7 +1709,7 @@
       ]
     },
     {
-      "name": "keycloak",
+      "name": "Keycloak",
       "slug": "keycloak",
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "github_url": "https://github.com/keycloak/keycloak",
@@ -1727,7 +1727,7 @@
       ]
     },
     {
-      "name": "khoj",
+      "name": "Khoj",
       "slug": "khoj",
       "description": "Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)",
       "github_url": "https://github.com/khoj-ai/khoj",
@@ -1793,7 +1793,7 @@
       ]
     },
     {
-      "name": "medusa",
+      "name": "Medusa",
       "slug": "medusa",
       "description": "The world's most flexible commerce platform for agents and developers",
       "github_url": "https://github.com/medusajs/medusa",
@@ -2111,7 +2111,7 @@
       ]
     },
     {
-      "name": "signoz",
+      "name": "SigNoz",
       "slug": "signoz",
       "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
       "github_url": "https://github.com/SigNoz/signoz",
@@ -2146,7 +2146,7 @@
       ]
     },
     {
-      "name": "dokku",
+      "name": "Dokku",
       "slug": "dokku",
       "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
       "github_url": "https://github.com/dokku/dokku",
@@ -2172,7 +2172,7 @@
       ]
     },
     {
-      "name": "netbird",
+      "name": "NetBird",
       "slug": "netbird",
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "github_url": "https://github.com/netbirdio/netbird",
@@ -2197,7 +2197,7 @@
       ]
     },
     {
-      "name": "karakeep",
+      "name": "Karakeep",
       "slug": "karakeep",
       "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
       "github_url": "https://github.com/karakeep-app/karakeep",
@@ -2276,8 +2276,8 @@
       ]
     },
     {
-      "name": "actual",
-      "slug": "actual",
+      "name": "Actual Budget",
+      "slug": "actual-budget",
       "description": "A local-first personal finance app",
       "github_url": "https://github.com/actualbudget/actual",
       "stars": 31087,
@@ -2330,7 +2330,7 @@
       ]
     },
     {
-      "name": "jitsi-meet",
+      "name": "Jitsi Meet",
       "slug": "jitsi-meet",
       "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "github_url": "https://github.com/jitsi/jitsi-meet",
@@ -2704,7 +2704,7 @@
       ]
     },
     {
-      "name": "focalboard",
+      "name": "Focalboard",
       "slug": "focalboard",
       "description": "Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.",
       "github_url": "https://github.com/mattermost-community/focalboard",
@@ -2729,7 +2729,7 @@
       ]
     },
     {
-      "name": "zulip",
+      "name": "Zulip",
       "slug": "zulip",
       "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
       "github_url": "https://github.com/zulip/zulip",
@@ -2756,7 +2756,7 @@
       ]
     },
     {
-      "name": "activepieces",
+      "name": "Activepieces",
       "slug": "activepieces",
       "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
       "github_url": "https://github.com/activepieces/activepieces",
@@ -2784,7 +2784,7 @@
       ]
     },
     {
-      "name": "navidrome",
+      "name": "Navidrome",
       "slug": "navidrome",
       "description": "🎧 Your Personal Streaming Service",
       "github_url": "https://github.com/navidrome/navidrome",
@@ -2813,7 +2813,7 @@
       ]
     },
     {
-      "name": "firefly-iii",
+      "name": "Firefly III",
       "slug": "firefly-iii",
       "description": "Firefly III: a personal finances manager",
       "github_url": "https://github.com/firefly-iii/firefly-iii",
@@ -2931,8 +2931,8 @@
       ]
     },
     {
-      "name": "gitlabhq",
-      "slug": "gitlabhq",
+      "name": "GitLab",
+      "slug": "gitlab",
       "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com",
       "github_url": "https://github.com/gitlabhq/gitlabhq",
       "stars": 24538,
@@ -3054,7 +3054,7 @@
       ]
     },
     {
-      "name": "saleor",
+      "name": "Saleor",
       "slug": "saleor",
       "description": "Saleor Core: the high performance, composable, headless commerce API.",
       "github_url": "https://github.com/saleor/saleor",
@@ -3268,7 +3268,7 @@
       ]
     },
     {
-      "name": "wekan",
+      "name": "WeKan",
       "slug": "wekan",
       "description": "FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry.",
       "github_url": "https://github.com/wekan/wekan",
@@ -3327,8 +3327,8 @@
       ]
     },
     {
-      "name": "server",
-      "slug": "server",
+      "name": "Bitwarden",
+      "slug": "bitwarden",
       "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
       "github_url": "https://github.com/bitwarden/server",
       "stars": 20924,
@@ -3353,7 +3353,7 @@
       ]
     },
     {
-      "name": "linkwarden",
+      "name": "Linkwarden",
       "slug": "linkwarden",
       "description": "⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place.",
       "github_url": "https://github.com/linkwarden/linkwarden",
@@ -3474,7 +3474,7 @@
       ]
     },
     {
-      "name": "docuseal",
+      "name": "DocuSeal",
       "slug": "docuseal",
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
       "github_url": "https://github.com/docusealco/docuseal",
@@ -3877,7 +3877,7 @@
       ]
     },
     {
-      "name": "documenso",
+      "name": "Documenso",
       "slug": "documenso",
       "description": "The Open Source DocuSign Alternative.",
       "github_url": "https://github.com/documenso/documenso",
@@ -3932,7 +3932,7 @@
       ]
     },
     {
-      "name": "zitadel",
+      "name": "ZITADEL",
       "slug": "zitadel",
       "description": "ZITADEL - Identity infrastructure, simplified for you.",
       "github_url": "https://github.com/zitadel/zitadel",
@@ -4362,7 +4362,7 @@
       ]
     },
     {
-      "name": "formbricks",
+      "name": "Formbricks",
       "slug": "formbricks",
       "description": "The Open Source Qualtrics Alternative",
       "github_url": "https://github.com/formbricks/formbricks",
@@ -4394,7 +4394,7 @@
       ]
     },
     {
-      "name": "gatus",
+      "name": "Gatus",
       "slug": "gatus",
       "description": "Automated developer-oriented status page with alerting and incident support",
       "github_url": "https://github.com/TwiN/gatus",
@@ -4429,7 +4429,7 @@
       ]
     },
     {
-      "name": "wallabag",
+      "name": "Wallabag",
       "slug": "wallabag",
       "description": "wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.",
       "github_url": "https://github.com/wallabag/wallabag",
@@ -4478,7 +4478,7 @@
       ]
     },
     {
-      "name": "planka",
+      "name": "Planka",
       "slug": "planka",
       "description": "Elegant open source project tracking. Self-hosted Kanban for teams — free Community edition, with PLANKA Pro for organisations.",
       "github_url": "https://github.com/plankanban/planka",
@@ -5581,7 +5581,7 @@
       ]
     },
     {
-      "name": "kanboard",
+      "name": "Kanboard",
       "slug": "kanboard",
       "description": "Kanban project management software",
       "github_url": "https://github.com/kanboard/kanboard",
@@ -5996,7 +5996,7 @@
       ]
     },
     {
-      "name": "openstatus",
+      "name": "OpenStatus",
       "slug": "openstatus",
       "description": "Open-source status page, incident response and uptime monitoring",
       "github_url": "https://github.com/openstatusHQ/openstatus",
@@ -6030,7 +6030,7 @@
       ]
     },
     {
-      "name": "bigbluebutton",
+      "name": "BigBlueButton",
       "slug": "bigbluebutton",
       "description": "A complete web conferencing system for virtual classes and more!",
       "github_url": "https://github.com/bigbluebutton/bigbluebutton",
@@ -6096,7 +6096,7 @@
       ]
     },
     {
-      "name": "heyform",
+      "name": "HeyForm",
       "slug": "heyform",
       "description": "Open-Source Form Builder",
       "github_url": "https://github.com/heyform/heyform",
@@ -6953,8 +6953,8 @@
       ]
     },
     {
-      "name": "DocumentServer",
-      "slug": "documentserver",
+      "name": "ONLYOFFICE Docs",
+      "slug": "onlyoffice-docs",
       "description": "ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and presentations, forms and PDF, fully compatible with Office Open XML formats: .docx, .xlsx, .pptx and enabling collaborative editing in real time.",
       "github_url": "https://github.com/ONLYOFFICE/DocumentServer",
       "stars": 7237,
@@ -7262,8 +7262,8 @@
       ]
     },
     {
-      "name": "app",
-      "slug": "app",
+      "name": "Standard Notes",
+      "slug": "standard-notes",
       "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help.",
       "github_url": "https://github.com/standardnotes/app",
       "stars": 6786,
@@ -7303,7 +7303,7 @@
       ]
     },
     {
-      "name": "baserow",
+      "name": "Baserow",
       "slug": "baserow",
       "description": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
       "github_url": "https://github.com/baserow/baserow",
@@ -7364,7 +7364,7 @@
       ]
     },
     {
-      "name": "vikunja",
+      "name": "Vikunja",
       "slug": "vikunja",
       "description": "The task manager you actually own.",
       "github_url": "https://github.com/go-vikunja/vikunja",

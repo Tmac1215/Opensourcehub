@@ -8,6 +8,7 @@ import { Menu, X } from 'lucide-react';
 const LINKS = [
   { href: '/', label: 'Browse All' },
   { href: '/alternative', label: 'Alternatives' },
+  { href: '/compare', label: 'Compare' },
   { href: '/submit', label: 'Submit a Tool' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },

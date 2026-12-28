@@ -1,6 +1,8 @@
 import rawData from '../data/software.json';
 import faqData from '../data/faqs.json';
 import introData from '../data/intros.json';
+import toolNoteData from '../data/tool-notes.json';
+import comparisonData from '../data/comparisons.json';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -163,4 +165,57 @@ export function formatDate(iso: string): string {
 
 export function getSiteUrl(): string {
   return process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.saasalternatives.online';
+}
+
+// ── Tool pages and comparisons ────────────────────────────────────────────────
+
+
+export interface Comparison {
+  slug: string;
+  a: string;
+  b: string;
+  intro: string;
+  choose_a: string[];
+  choose_b: string[];
+  verdict: string;
+  faqs: Faq[];
+}
+
+export function getToolBySlug(slug: string): Software | undefined {
+  return getAllSoftware().find(s => s.slug === slug);
+}
+
+/** Tools that get their own page: every tool matched to a SaaS product. */
+export function getPageTools(): Software[] {
+  return getAllSoftware().filter(s => Boolean(s.saas_alternative));
+}
+
+export function hasToolPage(s: Software): boolean {
+  return getPageTools().some(t => t.slug === s.slug);
+}
+
+export function getToolNote(slug: string): string {
+  return (toolNoteData as { notes: Record<string, string> }).notes[slug] ?? '';
+}
+
+/** Comparisons whose two tools both still exist in the data. */
+export function getComparisons(): Comparison[] {
+  const list = (comparisonData as { comparisons: Comparison[] }).comparisons;
+  return list.filter(c => getToolBySlug(c.a) && getToolBySlug(c.b));
+}
+
+export function getComparison(slug: string): Comparison | undefined {
+  return getComparisons().find(c => c.slug === slug);
+}
+
+export function getComparisonsForTool(slug: string): Comparison[] {
+  return getComparisons().filter(c => c.a === slug || c.b === slug);
+}
+
+export function getComparisonsForSaas(saas: string): Comparison[] {
+  return getComparisons().filter(c => {
+    const a = getToolBySlug(c.a);
+    const b = getToolBySlug(c.b);
+    return a?.saas_alternative === saas || b?.saas_alternative === saas;
+  });
 }

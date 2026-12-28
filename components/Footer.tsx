@@ -101,6 +101,9 @@ export default function Footer() {
                 <Link href="/alternative" className="hover:text-white transition-colors">All Alternatives</Link>
               </li>
               <li>
+                <Link href="/compare" className="hover:text-white transition-colors">Comparisons</Link>
+              </li>
+              <li>
                 <Link href="/submit" className="hover:text-white transition-colors">Submit a Tool</Link>
               </li>
               <li>
