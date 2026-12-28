@@ -188,6 +188,834 @@
         "question": "Are they free?",
         "answer": "The core projects are free to self-host, but some have paid editions or restrictions, and GitHub did not detect a standard license for some of them. Read each license first."
       }
+    ],
+    "1Password": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "It depends on who will use it. For one person or a family, vaultwarden is a common pick because it is light and works with the official Bitwarden apps and browser extensions. Teams that need folder-level access, LDAP or SSO, and an audit trail may prefer TeamPass. Right now the most starred option on this page is {top}."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. vaultwarden, Bitwarden's server and TeamPass all have Docker setups, so you can run them on your own machine or server. nodewarden runs on Cloudflare Workers instead of a regular server. lesspass is different: it does not store a vault at all, so there is less to host. Whatever you pick, set up backups and HTTPS before you move real passwords in."
+      },
+      {
+        "question": "Can I import my passwords from {saas}?",
+        "answer": "Usually, yes, but check the docs first. The Bitwarden apps that connect to vaultwarden, nodewarden or Bitwarden's own server include an import tool, and Bitwarden's help pages list which {saas} export formats it accepts. TeamPass handles imports its own way, so read its documentation. lesspass does not store passwords, so moving to it means changing each site's password instead of importing."
+      },
+      {
+        "question": "Vaultwarden vs Bitwarden server: which should I use?",
+        "answer": "Both work with the official Bitwarden clients. vaultwarden is an unofficial rewrite in Rust that is light enough for a small home server and covers nearly all of the Bitwarden client API. Bitwarden's own server is the official backend and needs more resources to run. vaultwarden is not made by Bitwarden, so report its bugs to the vaultwarden project, not to Bitwarden support."
+      }
+    ],
+    "Bugsnag / Rollbar": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For the closest match in features, Sentry (self-hosted) is the usual answer, though its README says it is packaged for low-volume deployments and proofs of concept. If you want something light, rustrak runs as a single small process. If you also want session replay and logs, look at highlight. The most starred tool on this page right now is {top}."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes, every tool on this page can be self-hosted. Sentry (self-hosted) and rustrak come with Docker setups. highlight offers a hobby self-hosted setup with Docker and recommends at least 8GB of RAM, 4 CPUs and 64GB of disk. rustrak is the easiest to run on a small box, since it is a single process that uses SQLite by default."
+      },
+      {
+        "question": "Do I need to change my code to switch from {saas}?",
+        "answer": "You will need to swap the {saas} SDK for another one. If you pick Sentry (self-hosted) or rustrak, you can use the standard Sentry SDKs, and rustrak says it speaks the Sentry protocol, so there is no extra vendor library. highlight has its own SDKs. Check each project's docs for your language before you plan the move."
+      },
+      {
+        "question": "Sentry vs rustrak: which should I use?",
+        "answer": "Pick Sentry (self-hosted) if you want the full Sentry feature set and are fine running a larger stack. Pick rustrak if you want a small install: it runs as one process with SQLite by default and works with the Sentry SDKs. rustrak is a newer and smaller project, so test it with your own traffic before you rely on it."
+      }
+    ],
+    "Datadog": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "There is no single winner. For {saas}-style APM with traces, logs and metrics together, SigNoz, uptrace and ClickStack are the closest fits. For live infrastructure metrics with little setup, netdata stands out. If you already run Prometheus or Loki, grafana may be all you need on top. Right now {top} is the most starred tool on this page."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Every tool here is open source and free to self-host, though you still pay for your own servers and storage. Some projects, such as SigNoz and monoscope, also sell a hosted cloud version, and some features may only be in the paid plans. Check each project's license and docs to see what the free self-hosted version includes."
+      },
+      {
+        "question": "Can I use OpenTelemetry with a {saas} alternative?",
+        "answer": "Yes, with most of them. SigNoz calls itself OpenTelemetry-native, uptrace collects traces, metrics and logs through OpenTelemetry, and ClickStack is powered by ClickHouse and OpenTelemetry. netdata also lists OpenTelemetry among its integrations. Sending data through OpenTelemetry makes it easier to switch tools later, because your app code is not tied to one vendor."
+      },
+      {
+        "question": "Grafana vs SigNoz: which should I use?",
+        "answer": "grafana is a dashboard and alerting tool that reads from many sources, like Prometheus, Loki and Elasticsearch, so you pair it with other storage. SigNoz is a full platform that stores and shows logs, metrics and traces in one tool, with APM built in. Pick grafana if you already have data stores you like. Pick SigNoz if you want one install."
+      }
+    ],
+    "Feedly": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For most people, FreshRSS or Miniflux. FreshRSS is multi-user and has lots of options. Miniflux is minimalist and only needs PostgreSQL. If you read alone and want the simplest setup, fusion is a single binary with SQLite built in. The most starred project on this page right now is {top}."
+      },
+      {
+        "question": "Can I import my feeds from {saas}?",
+        "answer": "Yes, through OPML. Export your subscriptions from {saas} as an OPML file, then import it into your new reader. Miniflux, CommaFeed, fusion and selfoss all list OPML import in their docs, and FreshRSS works with OPML too. This moves your feed list. Saved articles and read history usually do not come along, so check before you cancel."
+      },
+      {
+        "question": "Can I use mobile RSS apps with a self-hosted {saas} alternative?",
+        "answer": "Often, yes. Miniflux, CommaFeed and fusion support the Fever and Google Reader APIs, which many mobile readers use, and fusion names apps like Reeder, NetNewsWire and ReadYou. FreshRSS also has an API for mobile clients. Check which API your favorite app supports before you choose a server."
+      },
+      {
+        "question": "FreshRSS vs Miniflux: which should I use?",
+        "answer": "FreshRSS is a PHP app with many settings, multi-user support, custom tags and basic web scraping for sites without feeds. Miniflux is a single Go binary that keeps things minimal and opinionated, with PostgreSQL as its only requirement. Pick FreshRSS if you like to tweak things. Pick Miniflux if you want fewer choices and a fast, plain reader."
+      }
+    ],
+    "Google Docs": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "If you mostly write and share text, Docs (La Suite) is a close match, with real-time collaboration and a clean, structured editor. If you also need spreadsheets and slides, or work a lot with Microsoft Office files, ONLYOFFICE DocumentServer covers more ground. The most starred project here right now is {top}."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Docs (La Suite) is built with Django and React and is made so you keep full ownership of your data. ONLYOFFICE DocumentServer can run on your own server, and it can also connect to other platforms such as Nextcloud and Moodle. Read each project's install guide first, since both need a few services running together."
+      },
+      {
+        "question": "Can I move my files from {saas}?",
+        "answer": "You can download your {saas} files in Office formats such as .docx, and Google's spreadsheet and slide files as .xlsx and .pptx. ONLYOFFICE DocumentServer is built around those formats, so it is the easier choice for bringing files over. For Docs (La Suite), check its docs for the import formats it supports today. Comments and edit history may not carry over."
+      },
+      {
+        "question": "Docs (La Suite) vs ONLYOFFICE: which should I use?",
+        "answer": "Docs (La Suite) focuses on writing: a web-native text editor with real-time collaboration and nested documents, under the MIT license. ONLYOFFICE DocumentServer is a full office suite with text, spreadsheets, presentations, forms and PDF, under AGPL-3.0. Choose Docs (La Suite) for notes and team writing. Choose ONLYOFFICE if you need every office file type."
+      }
+    ],
+    "HubSpot CRM": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "twenty is a strong pick if you want a flexible CRM with custom objects, views and workflows. Django-CRM fits small teams that want sales, support tickets and invoices in one place. relaticle is worth a look if you plan to connect AI tools like Claude or ChatGPT to your CRM. The most starred project here right now is {top}."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. All {count} tools on this page are open source and free to self-host. Django-CRM is MIT licensed and says it has no per-seat pricing, no user caps and no feature paywall. twenty, Django-CRM and relaticle also have hosted versions if you would rather not run a server. Check each project's license and docs for what the self-hosted version includes."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. twenty runs with Docker Compose, relaticle offers Docker and can be self-hosted or used in the cloud, and Django-CRM can be self-hosted or used as a hosted app. A CRM holds customer data, so set up backups and user access rules before you invite your team."
+      },
+      {
+        "question": "Can I import my contacts from {saas}?",
+        "answer": "In most cases you can export contacts, companies and deals from {saas} as spreadsheet files and bring them into a new CRM. How the import works is different in each tool, so check the twenty, Django-CRM or relaticle docs before you start. Try a small file first to make sure your fields map the way you expect."
+      }
+    ],
+    "Linktree": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "It depends on how hands-on you want to be. littlelink is a lightweight template you edit yourself, so it is great if you are fine changing a little HTML. LinkStack gives you a full app with an interface and themes, so you can manage links without touching code. Right now {top} is the most starred option here."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. The tools on this page are open source and free to use. littlelink is MIT licensed and LinkStack is AGPL-3.0. You still need somewhere to put your page, such as your own domain and a place to host it, and that may have its own cost."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes, that is what these tools are made for. LinkStack runs as a PHP app on your own server and is managed through a web interface. littlelink is a lightweight page you edit and upload yourself, and its Button Builder helps you make custom buttons. Check each project's README for the setup steps."
+      },
+      {
+        "question": "LinkStack vs littlelink: which should I use?",
+        "answer": "Choose littlelink if you want a fast, lightweight page and do not mind editing files, since it comes with more than 100 branded button styles. Choose LinkStack if you want a dashboard to add and reorder links and pick themes without touching code. LinkStack needs a server that can run PHP, while littlelink has far less to set up."
+      }
+    ],
+    "MyFitnessPal": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For food logging that feels most like {saas}, SparkyFitness is the closer fit. It tracks nutrition, exercise, water and body metrics, has iOS and Android apps, and supports several profiles for a family. If strength training matters more to you, wger has detailed workout routines plus calorie logging. Right now {top} is the most starred tool here."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. SparkyFitness and wger are open source and free to self-host. You run them on your own server or home computer, so your food and health logs stay with you. Check each project's license and docs before you set one up, and plan for backups so you do not lose your history."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "Check each project's docs before you switch. Export whatever you can from {saas} first, then look at the SparkyFitness and wger documentation for import options. If there is no direct way to bring it over, you may need to start fresh and keep your old export as a record."
+      },
+      {
+        "question": "SparkyFitness vs wger: which should I use?",
+        "answer": "Pick SparkyFitness if your focus is daily food logging and overall health, with family profiles plus mobile and watch apps. Pick wger if you care most about workout routines with automatic weight progression and want nutrition tracking on the side. wger's food database comes from Open Food Facts. Both can be self-hosted."
+      }
+    ],
+    "Otter.ai": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For personal note taking that feels close to {saas}, meetily is a good fit. It runs on your computer, transcribes locally and does not need a bot in the meeting. If you want a bot that joins calls and sends transcripts to other tools, vexa is built for that. Right now the most starred tool on this page is {top}."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. meetily is free and open source under the MIT license, and vexa is open source under Apache-2.0. meetily also sells a Pro version with extras like speaker identification and more export formats, and vexa offers a hosted service. Check each project's docs to see what the free version includes."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. vexa can be fully self-hosted, and you can point it at your own transcription service. meetily runs on your own computer with on-device speech models, so there is no server to set up. Either way, your recordings and transcripts stay on hardware you control."
+      },
+      {
+        "question": "Meetily vs Vexa: which should I use?",
+        "answer": "Choose meetily if you want a private desktop app for your own meetings, with no bot joining the call. Choose vexa if you need bots that join Google Meet, Teams or Zoom and stream speaker-attributed transcripts to your apps through an API or an MCP server. meetily suits individuals, while vexa is more of a building block for teams and developers."
+      }
+    ],
+    "QuickBooks": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For a small business or freelancer, Akaunting and Bigcapital are the closest matches to {saas}. Bigcapital adds inventory and detailed financial reports. If you mainly send invoices and track time, Invoice Ninja may be enough. Growing companies that need more than accounting can look at ERPNext. The most starred project here right now is {top}."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes, you can self-host these tools without paying for a license, but read the licenses closely. ERPNext is GPL-3.0 and Bigcapital is AGPL-3.0. Invoice Ninja calls itself source-available, and Akaunting has an App Store where some extensions may cost extra. Check each project's docs to see what the free version covers."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "Check each project's docs before you switch. Many accounting tools can take spreadsheet imports of customers, vendors and items, but moving your full history, like past transactions and balances, is harder. Ask your accountant what you need to keep, export your reports from {saas} first, and save them as a record."
+      },
+      {
+        "question": "Akaunting vs Bigcapital: which should I use?",
+        "answer": "Akaunting is built for small businesses and freelancers, and you can extend it with apps from its App Store. Bigcapital covers accounting plus inventory, with a focus on financial statements and reports, and is licensed AGPL-3.0. Try a test install of each with a few sample invoices, since the right pick depends on how you like to work."
+      }
+    ],
+    "Spotify": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "If you have your own music files, navidrome is a popular choice. It is light on resources, supports multiple users and works with Subsonic apps. gonic is another lean Subsonic server with podcast support. If looks matter most, try swingmusic. None of these come with a music catalog, so you bring your own files. Right now {top} is the most starred tool here."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes, if you already own your music. Every tool on this page is open source and free to self-host. They stream music files you already have, so they do not replace the {saas} catalog. You will need a computer or server to run them and enough disk space for your library."
+      },
+      {
+        "question": "Can I listen on my phone with a self-hosted {saas} alternative?",
+        "answer": "Yes. navidrome and gonic support the Subsonic API, so they work with many existing Subsonic apps. blackcandy has its own apps on the App Store and Google Play, mStream has open-source mobile apps, and swingmusic has an Android client. Check your app store before you choose a server."
+      },
+      {
+        "question": "Navidrome vs gonic: which should I use?",
+        "answer": "Both are Go servers that speak the Subsonic API. navidrome has its own web player, per-user play counts and playlists, and good support for compilations and box sets. gonic is lean and adds podcasts, a jukebox mode and on-the-fly transcoding. Pick navidrome for a full web experience, or gonic if you mostly listen through Subsonic apps."
+      }
+    ],
+    "Trello": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For a board that feels like {saas}, wekan and planka are the closest. planka is a polished Kanban app with real-time syncing for teams. wekan is MIT licensed and can import {saas} boards. If you want more than boards, vikunja adds list, Gantt and table views. The most starred project here right now is {top}."
+      },
+      {
+        "question": "Can I import my boards from {saas}?",
+        "answer": "Yes, with some tools. wekan can import {saas} boards from JSON, including a .zip of many boards with their files. vikunja lists {saas} among the services it can import from, along with Todoist and Microsoft To-Do. For planka and the others, check the docs before you move. Try one board first to see how labels and attachments come across."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. You can self-host every tool here without paying. Some projects also sell extras: planka has a Pro edition for organisations, and vikunja offers a hosted cloud plus an optional Pro version for self-hosted instances. vikunja says self-hosting stays free for any number of users. Check each project's docs for the details."
+      },
+      {
+        "question": "Wekan vs Planka: which should I use?",
+        "answer": "planka has a clean, modern feel and instant syncing across users, with a Pro edition for larger organisations. wekan is MIT licensed, has no telemetry and supports a long list of import formats, including {saas} and Jira. Try planka if looks and ease of use matter most, or wekan if you want the widest set of features and imports."
+      }
+    ],
+    "YouTube": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "It depends on your goal. mediacms is a good pick if you want a clean video portal for a team or community. AVideo fits creators and businesses who need live streaming and ways to earn money, like memberships and pay-per-view. Right now {top} is the most starred tool on this page."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. mediacms and AVideo are both made to run on your own server, and AVideo has a Docker Compose quickstart. Check each project's install guide for the steps. Video needs a lot of storage and processing power for encoding, so plan your server size and backups before you upload a big library."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. mediacms is open source under AGPL-3.0, and AVideo is a self-hosted platform you can run yourself. You pay only for the server, storage and bandwidth you use. Check each project's license and docs, since some AVideo features come as plugins and their terms can differ."
+      },
+      {
+        "question": "MediaCMS vs AVideo: which should I use?",
+        "answer": "Pick mediacms if you want a modern, fully featured place to upload, organize and share videos, built with Python. Pick AVideo if you need live broadcasts, money-making options like memberships or pay-per-view, and white-label layouts, built with PHP and MySQL. If you plan to charge viewers, that is where they differ most."
+      }
+    ],
+    "Adobe Acrobat": [
+      {
+        "question": "What is the best open-source alternative to Adobe Acrobat?",
+        "answer": "It depends on how you work. Stirling-PDF is the most complete option here, with 50+ tools for editing, signing, redacting, OCR, compressing, and converting, plus no-code automation and a REST API. BentoPDF is lighter and runs fully in your browser. Of the {count} tools listed, {top} has the most GitHub stars right now."
+      },
+      {
+        "question": "Is there a free alternative to Adobe Acrobat?",
+        "answer": "Yes. Both {tools} are free to use and self-host. Stirling-PDF is open-core, so some enterprise features sit in paid plans, and BentoPDF sells separate commercial licenses for certain uses. For everyday merging, splitting, signing, and compressing, the free versions cover a lot. Check each project's license before using it in a business."
+      },
+      {
+        "question": "Can I edit PDFs without uploading them to a server?",
+        "answer": "Yes. BentoPDF processes files in your browser, so your documents are never uploaded anywhere. Stirling-PDF can also keep files private when you run it yourself, either as a desktop app or on your own server. Either way, your PDFs stay on hardware you control instead of a third-party cloud."
+      },
+      {
+        "question": "Stirling-PDF vs BentoPDF: which should I use?",
+        "answer": "Pick Stirling-PDF if you want one tool for a whole team, with OCR, redaction, no-code pipelines, SSO, and an API for processing files in bulk. Pick BentoPDF if you want something simple that runs in the browser with no server-side processing. Both can be self-hosted with Docker, so it is easy to try them side by side."
+      }
+    ],
+    "Disqus": [
+      {
+        "question": "What is the best open-source alternative to Disqus?",
+        "answer": "For most blogs, Remark42 or Artalk is a good start. Both ship as a single Go binary, support social login, and include moderation tools. Isso is the lightest choice if you just want simple Markdown comments stored in SQLite. Waline fits static sites deployed on serverless platforms. {top} currently has the most GitHub stars of the group."
+      },
+      {
+        "question": "Can I import my comments from Disqus?",
+        "answer": "Yes, with most of them. Remark42 imports from Disqus, WordPress, and Commento. Isso imports Disqus and WordPress comments. Artalk supports migrating from Disqus, WordPress, Waline, Valine, Twikoo, Commento, and Typecho. For Waline, check its docs for current migration options before you switch, and always keep a backup of your Disqus export."
+      },
+      {
+        "question": "Is there a free Disqus alternative without ads?",
+        "answer": "Yes. All {count} tools here, {tools}, are open source and free to self-host. You run the comment server yourself, so you decide what shows up on your pages and reader data stays with you. Remark42 even describes itself as a comment engine that doesn't spy on users."
+      },
+      {
+        "question": "Remark42 vs Isso: which should I use?",
+        "answer": "Isso is smaller and simpler: a Python server, an SQLite database, and one JavaScript file to embed. Remark42 does more out of the box, with social and email login, voting, image uploads, notifications, and multi-site support, all in one self-contained binary. Choose Isso for a quiet personal blog and Remark42 if you want richer features."
+      }
+    ],
+    "Firebase": [
+      {
+        "question": "What is the best open-source alternative to Firebase?",
+        "answer": "Supabase and Appwrite are the two main choices. Supabase says it is building the features of Firebase with enterprise-grade open-source tools, centered on Postgres. Appwrite offers a similar set of building blocks, with SDKs for client and server apps. Right now {top} has more GitHub stars, at {topStars}."
+      },
+      {
+        "question": "Can I self-host a Firebase alternative?",
+        "answer": "Yes. Both can run on infrastructure you control. Appwrite's README walks through self-hosting with Docker on Unix and Windows. Supabase can also be self-hosted, and both offer a managed cloud if you would rather not run servers yourself. Check each project's self-hosting docs for current requirements."
+      },
+      {
+        "question": "Supabase vs Appwrite: which should I use?",
+        "answer": "Choose Supabase if you want a real Postgres database, SQL, and auto-generated REST and GraphQL APIs, plus vector tools for AI apps. Choose Appwrite if you want auth, databases, storage, functions, messaging, realtime, and hosting together under one platform. Both have a dashboard, so building a small test project in each is the quickest way to decide."
+      },
+      {
+        "question": "Can I migrate my data from Firebase?",
+        "answer": "It is possible, but plan for some work, since Firebase's data model and auth setup differ from these tools. Supabase stores data in Postgres, so Firestore collections need to be mapped to tables. Check the Supabase and Appwrite docs for any current migration guides or import scripts before you plan the move."
+      }
+    ],
+    "Google Drive / Dropbox": [
+      {
+        "question": "What is the best open-source alternative to Google Drive or Dropbox?",
+        "answer": "Nextcloud is the most complete choice, covering files, contacts, and calendars, with an app store that adds mail, video chat, and more. If you only need fast file sync, Seafile is focused and efficient. For a smaller, lighter setup, try OxiCloud. Of the {count} tools listed, {top} currently has the most GitHub stars."
+      },
+      {
+        "question": "Can I self-host my own Dropbox?",
+        "answer": "Yes. Every tool on this page, {tools}, is built to run on your own server. OxiCloud and ownCloud support standard protocols like WebDAV, CalDAV, and CardDAV, so existing apps can connect. OxiCloud and Sync-in both document Docker setups. Start with the project's quick start guide and test with a few folders first."
+      },
+      {
+        "question": "Nextcloud vs Seafile: which should I use?",
+        "answer": "Pick Nextcloud if you want a full suite with calendars, contacts, and lots of add-on apps. Pick Seafile if file sync is the main job. It sends only the changed parts of files, handles conflicts using file history, and lets you encrypt each library with your own password. Seafile also adds file properties and table or Kanban views."
+      },
+      {
+        "question": "What is the difference between ownCloud and ocis?",
+        "answer": "ownCloud Core is the server behind ownCloud Classic, written in PHP, with WebDAV, CalDAV, and CardDAV servers and a plugin system for apps. ownCloud Infinite Scale (ocis) is the newer, next-generation platform, written in Go. If you are starting fresh, read ownCloud's docs to see which version they recommend for new installs."
+      }
+    ],
+    "Intercom": [
+      {
+        "question": "What is the best open-source alternative to Intercom?",
+        "answer": "Chatwoot is the closest match in features. It brings live chat, email, Facebook, Instagram, WhatsApp, Telegram, SMS, and more into one inbox, and adds a help center and an AI agent called Captain. Libredesk is a good pick if you want something lighter. Right now {top} has the most GitHub stars of the {count} listed."
+      },
+      {
+        "question": "Can I self-host an Intercom alternative?",
+        "answer": "Yes. Both tools are built to be self-hosted. Libredesk is distributed as a single binary, which keeps setup simple. Chatwoot is a larger app with more moving parts, and it is listed with Docker support. Check each project's docs for setup steps, and test the chat widget on a staging site before going live."
+      },
+      {
+        "question": "Chatwoot vs Libredesk: which should I use?",
+        "answer": "Choose Chatwoot if you talk to customers on many channels and want social inboxes, a help center, contact segments, and AI help in one place. Choose Libredesk if email, live chat, and WhatsApp cover your needs and you want a small app that is easy to run. Libredesk still includes automations, macros, SLA tracking, CSAT, and SSO."
+      },
+      {
+        "question": "Is there a free alternative to Intercom?",
+        "answer": "Yes. Chatwoot and Libredesk are both open source, so you can run them yourself without paying for a license. Libredesk uses the AGPL-3.0 license. Some advanced features in these kinds of projects can sit in paid or enterprise editions, so check each project's license and docs before you build your support setup on it."
+      }
+    ],
+    "Looker": [
+      {
+        "question": "What is the best open-source alternative to Looker?",
+        "answer": "Lightdash is closest to Looker's model. You define metrics, joins, and permissions once in a context layer, using dbt projects or Lightdash YAML, and everyone works from those. Evidence is better for polished reports that analysts write in SQL and Markdown. {top} has the most GitHub stars of the two right now."
+      },
+      {
+        "question": "Can I self-host a Looker alternative?",
+        "answer": "Yes. Evidence builds a static site you can host on your own infrastructure, or you can publish it to Evidence Studio. Lightdash can also be self-hosted, though its README points to Lightdash Cloud as the fastest way to start. Check each project's docs for current setup steps and requirements."
+      },
+      {
+        "question": "Evidence vs Lightdash: which should I use?",
+        "answer": "Use Evidence when a small data team wants code-based reports, built with SQL and Markdown and checked into Git. Use Lightdash when many business users need to explore data themselves, ask questions in plain English, and build dashboards on shared, governed metrics. Lightdash is also a natural fit if your team already uses dbt."
+      },
+      {
+        "question": "Do these Looker alternatives work with dbt?",
+        "answer": "Lightdash does. Its context layer can be defined from dbt projects or with standalone Lightdash YAML pointed at your warehouse. Evidence is built around writing SQL queries directly in your reports. If dbt is central to your stack, check the Evidence docs to see how it fits with your setup."
+      }
+    ],
+    "NordVPN": [
+      {
+        "question": "What is the best open-source alternative to NordVPN?",
+        "answer": "It depends on what you use NordVPN for. If you want a private tunnel you control, wireguard-install is a quick way to run a WireGuard server. setup-ipsec-vpn supports IPsec/L2TP, Cisco IPsec, and IKEv2. If you need traffic that is harder to spot, look at VpnHood. Of the {count} tools here, {top} has the most GitHub stars."
+      },
+      {
+        "question": "Can I run my own VPN server instead of using a VPN service?",
+        "answer": "Yes. setup-ipsec-vpn and wireguard-install set up a server on common Linux systems like Ubuntu and Debian, and both support Raspberry Pi OS. docker-ipsec-vpn-server does the same inside a Docker container. Keep in mind that your own server gives you one location, not a network of servers in many countries."
+      },
+      {
+        "question": "Is a self-hosted VPN as private as NordVPN?",
+        "answer": "It is private in a different way. With your own server, you don't have to trust a VPN company with your traffic. But websites see your server's IP address, and that server is linked to you. A self-hosted VPN is great for securing public Wi-Fi and reaching your home network, but it won't blend you in with other users."
+      },
+      {
+        "question": "WireGuard vs IPsec: which should I use?",
+        "answer": "WireGuard is newer and simple to set up, and wireguard-install includes an interactive setup and client management. Subspace adds a web GUI with SAML single sign-on for managing WireGuard devices, though its original repo recommends a more active community fork. IPsec, through setup-ipsec-vpn or docker-ipsec-vpn-server, supports IKEv2 and L2TP, which many devices handle with built-in VPN settings."
+      }
+    ],
+    "Pastebin": [
+      {
+        "question": "What is the best open-source alternative to Pastebin?",
+        "answer": "PrivateBin is the closest match. It works like Pastebin for text and code, but data is encrypted and decrypted in the browser with 256-bit AES, so the server never sees what you paste. If you mainly share one-time secrets or files, Enclosed may fit better. {top} has the most GitHub stars of the {count} listed."
+      },
+      {
+        "question": "Can I self-host a private pastebin?",
+        "answer": "Yes. Both {tools} are built to self-host. Enclosed has a one-line Docker command in its README and supports AMD64 and ARM64. PrivateBin runs on PHP. Whichever you choose, serve it over HTTPS, since PrivateBin's own docs point out that users have to trust the server admin and the connection."
+      },
+      {
+        "question": "PrivateBin vs Enclosed: which should I use?",
+        "answer": "Use PrivateBin for a classic pastebin feel: paste text or code, set an optional password, and share the link. Use Enclosed when you want to send a note or file that expires or self-destructs after it is read. Enclosed also has a CLI for creating notes from the terminal and optional email and password sign-in."
+      },
+      {
+        "question": "Are encrypted pastes really private?",
+        "answer": "Mostly, if you use them with care. The server can't read your paste, but the key needed to open it travels with the link. Anyone who gets the full link can read it unless you also set a password. Share links privately, add a password for sensitive content, and only use instances run by people you trust."
+      }
+    ],
+    "Statuspage": [
+      {
+        "question": "What is the best open-source alternative to Statuspage?",
+        "answer": "If you just want a status page you update by hand, Cachet is simple and focused. If you want the page to update from real checks, openstatus is closer to a full setup, with uptime monitoring, incident updates, and email, RSS, and webhook notifications for subscribers. Right now {top} has the most GitHub stars of the two."
+      },
+      {
+        "question": "Can I self-host a status page?",
+        "answer": "Yes. Cachet is built for self-hosting and needs PHP and a database such as MariaDB, MySQL, PostgreSQL, or SQLite. openstatus is available as a managed service or self-hosted under AGPL-3.0. One tip: run your status page somewhere separate from your main app, so it stays up when your app goes down."
+      },
+      {
+        "question": "Cachet vs openstatus: which should I use?",
+        "answer": "Cachet suits teams that already have monitoring and just need a clean page to post incidents and maintenance. openstatus suits teams that want monitoring and the status page in one tool, plus extras like custom domains, password protection, and config in YAML or Terraform. Cachet is being rebuilt as version 3.x, so check its docs for current status."
+      },
+      {
+        "question": "Does an open-source status page include uptime monitoring?",
+        "answer": "Some do. openstatus runs checks from many regions in parallel and sets the page status from the results, so you don't need a separate monitoring service. Cachet focuses on the status page itself, so you would pair it with your own monitoring. Check each project's docs for how it receives updates from other tools."
+      }
+    ],
+    "Typeform": [
+      {
+        "question": "What is the best open-source alternative to Typeform?",
+        "answer": "For Typeform-style forms, HeyForm is the closest. It builds conversational forms, quizzes, and polls with many input types and conditional logic. For customer research, Formbricks is the stronger pick, since it can run surveys inside your app and on your website, not just as a link. {top} currently has the most GitHub stars of the two."
+      },
+      {
+        "question": "Is there a free alternative to Typeform?",
+        "answer": "Yes. HeyForm and Formbricks are both open source and can be self-hosted, and each also offers a hosted cloud version run by its makers. Some advanced features may differ between the self-hosted edition and paid plans, so check each project's docs and license before you commit to one."
+      },
+      {
+        "question": "HeyForm vs Formbricks: which should I use?",
+        "answer": "Choose HeyForm for standalone forms like sign-ups, quizzes, and feedback, with branded themes, custom CSS, and drop-off analytics. Choose Formbricks if you want to ask users questions at key moments in your product, target surveys to user groups, and work on surveys with teammates. Both connect to Zapier, and Formbricks also connects to Slack, Notion, and n8n."
+      },
+      {
+        "question": "Can I import my forms from Typeform?",
+        "answer": "Neither project lists a Typeform importer in its README, so plan to rebuild your forms by hand. Before you cancel, download your past responses from Typeform so you keep a copy. Check each project's docs for current import options, since features can change between releases."
+      }
+    ],
+    "Zapier": [
+      {
+        "question": "What is the best open-source alternative to Zapier?",
+        "answer": "n8n is a strong pick if you want flexibility: a visual canvas, JavaScript or Python when you need it, and a big library of integrations. Activepieces is easier for non-technical users. Automatisch is built as a straightforward Zapier replacement that needs no coding. {top} has the most GitHub stars of the {count} listed."
+      },
+      {
+        "question": "Is n8n really open source?",
+        "answer": "n8n calls itself fair-code rather than open source. The source is visible and you can self-host it, but it is released under the Sustainable Use License, which limits some commercial uses. Automatisch Community Edition uses AGPL-3.0, with a separate enterprise edition. Read each project's license before you use it in a business."
+      },
+      {
+        "question": "Can I self-host a Zapier alternative?",
+        "answer": "Yes. n8n has a one-line install script and a Docker command in its README. Automatisch starts with docker compose up after you clone the repo. Activepieces also documents self-hosted installs. Once it is running, your workflows and the data they handle stay on your own server."
+      },
+      {
+        "question": "What is awesome-n8n-templates?",
+        "answer": "It is a community collection of free, ready-to-use n8n workflow templates, not a separate automation tool. It covers apps like Gmail, Slack, Telegram, Google Drive, Notion, and OpenAI, plus AI agents and chatbots. If you choose n8n, it can save you time when rebuilding the Zaps you relied on before."
+      }
+    ],
+    "Airtable": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "It depends on how you use {saas}. NocoDB is a good pick if you mostly live in grids, kanban boards, forms and calendars, or if you already run PostgreSQL or MySQL and want a spreadsheet view on top of it. Baserow suits teams that also want to build apps, portals and automations on their data. {top} is currently the most starred option on this page."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "NocoDB lists Airtable as an import source, along with CSV, Excel and JSON files. Baserow also documents an Airtable import, so check its docs for what carries over. With any tool, test the import on a copy of one base first, since formulas, automations and linked records may need some cleanup after the move."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. NocoDB runs with Docker, using SQLite for a quick test or PostgreSQL for real use, and it has an install script that sets up a production stack. Baserow can also be self-hosted with Docker, Docker Compose or Helm. Each project's docs walk through setup, upgrades and backups, so read those before you move your team over."
+      },
+      {
+        "question": "NocoDB vs Baserow: which should I use?",
+        "answer": "Pick NocoDB if you want a familiar spreadsheet feel with many view types, or if you want to point it at a database you already have. Pick Baserow if your team wants to build apps, dashboards and automations on top of its tables, or likes having a hosted cloud version as an option. Trying each with a small sample base is the quickest way to decide."
+      }
+    ],
+    "DocuSign": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For most small teams, DocuSeal is the easiest start: one Docker command, a visual field builder, and signing that works well on phones. OpenSign is a strong choice if you want templates, signing order, expiring documents and an audit trail out of the box. Documenso fits developers who want a modern codebase to build on. {top} currently leads this list by GitHub stars."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. The tools on this page are open source, so you can run them on your own server without paying a license fee. Some of them also sell a hosted version or paid extras. For example, DocuSeal keeps features like SSO, white-labeling and bulk send in its Pro plan. Check each project's site to see which features are in the free self-hosted version."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. DocuSeal runs from a single Docker command. OpenSign provides an official Docker Compose setup and an installation guide. Documenso can be self-hosted too and needs Node.js and a PostgreSQL database. You will also need a working email setup so signers get their invitations. Read each project's self-hosting docs before going live with real contracts."
+      },
+      {
+        "question": "Are signatures from open-source e-signature tools legally valid?",
+        "answer": "Electronic signatures are accepted for many kinds of documents in many countries, and these tools record signed PDFs plus details like signer emails and timestamps. DocuSeal adds PDF signature verification, and OpenSign produces an audit trail and completion certificate. Rules differ by country and document type, so check with a legal advisor for contracts that carry real risk."
+      }
+    ],
+    "GitHub": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For most people, Gitea is the closest match. It covers Git hosting, pull requests, issues, wikis, a package registry and CI/CD that can reuse GitHub Actions. GitLab offers even more but needs a bigger server. Gogs is the simplest option if you only need repos and basic collaboration. {top} currently has the most stars on this page."
+      },
+      {
+        "question": "Can I move my repositories from {saas} to a self-hosted Git server?",
+        "answer": "Yes. Every Git repo can be pushed to a new remote, so your code and history move with you. Gogs supports migration from other code hosts, and Gitea and GitLab both have repository migration tools that can bring in more than plain Git data. What carries over, such as issues or pull requests, depends on the tool, so check its migration docs first."
+      },
+      {
+        "question": "Gitea vs Gogs: which should I use?",
+        "answer": "Both are written in Go and are easy to run on a small server. Gogs aims to stay simple and stable, which suits personal use or a small team that mainly needs code hosting. Gitea covers more ground, with a package registry, project boards and built-in CI/CD that can reuse GitHub Actions workflows. Pick Gitea if you want to replace more of {saas}."
+      },
+      {
+        "question": "Is there a self-hosted alternative to GitHub Gist?",
+        "answer": "Yes, Opengist. It is a pastebin where every snippet is stored as a Git repository, so you can clone, pull and push snippets with normal Git commands. It supports public, unlisted and private snippets, syntax highlighting, search, revisions and embedding. You can sign in with GitHub, GitLab, Gitea or OpenID Connect, and it runs with Docker or a Helm chart."
+      }
+    ],
+    "Jira": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Plane is a good default if you want something close to {saas} with sprints (called cycles), modules, saved views, docs and analytics. Kaneo is better if you want less setup and a cleaner board. It's a Plan and Paca make sense if you want AI agents to pick up tasks alongside your team. {top} is currently the most starred tool here."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Every tool on this page is open source and can be self-hosted at no license cost. Paca promises to stay free with no paid editions at all. Plane, Kaneo and It's a Plan also offer hosted cloud versions, and some have paid plans with extra features. Check each project's site to see what the free self-hosted version includes."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "It varies by tool. It's a Plan documents imports from Linear, Trello and Plane, but not Jira. For Plane, Kaneo and Paca, check each project's docs for a current Jira importer before you plan a move. If there isn't one, you can export your issues from {saas} as a CSV file and bring them in through the tool's API."
+      },
+      {
+        "question": "Plane vs Kaneo: which should I use?",
+        "answer": "Plane fits teams that want a full replacement for {saas}, with cycles, modules, custom views, pages for docs and analytics. Kaneo is for teams that want a tracker that stays out of the way: board, list, calendar and Gantt views, time tracking, and GitHub or Gitea integration that can move tasks for you. Both can be self-hosted or used in the cloud."
+      }
+    ],
+    "Mailchimp": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "If you mainly send newsletters, listmonk or Keila will feel the most familiar and are the easiest to run. If you use {saas} for automated journeys and A/B tests, Notifuse covers those with a drag-and-drop email builder. Mautic is the deepest marketing automation option. {top} currently has the most GitHub stars on this page."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Listmonk ships as a single binary or a Docker image and uses PostgreSQL. Keila has an official Docker image and a sample Docker Compose file. Notifuse, Mautic and Dittofeed can be self-hosted as well. You still need an email sending service or SMTP server to deliver mail, such as Amazon SES, Mailgun, Postmark or SendGrid, depending on what the tool supports."
+      },
+      {
+        "question": "Can I import my subscribers from {saas}?",
+        "answer": "In most cases, yes. You can export your audience from {saas} as a CSV file and then load it into the new tool. How you map fields, tags and unsubscribed contacts differs from tool to tool, so check the import section of each project's docs. Keep unsubscribed and bounced contacts out of your active lists so you don't email people who opted out."
+      },
+      {
+        "question": "Listmonk vs Mautic: which should I use?",
+        "answer": "Listmonk is built for sending newsletters to mailing lists quickly. It is light and easy to keep running. Mautic is a full marketing automation platform with campaigns, segmentation and integrations, so it takes more setup and upkeep. Choose listmonk if you send regular newsletters, and Mautic if you need multi-step campaigns and lead tracking."
+      }
+    ],
+    "Perplexity": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For deep, cited research on your own hardware, Local Deep Research is built for that job and works with local and cloud models. Khoj is a broader personal AI that answers from the web and your notes, PDFs and other files, and can run scheduled briefings. Keep in mind Khoj is now in maintenance mode. {top} currently has the most stars here."
+      },
+      {
+        "question": "Can I run a {saas} alternative completely locally?",
+        "answer": "Yes. Local Deep Research can run with a local model through Ollama and a self-hosted SearXNG instance for web search, so your questions stay on your machine. Khoj can also use local models through Ollama, LM Studio or vLLM. Web search still contacts search engines, so if you need full privacy, check each tool's docs for how search is set up."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Khoj and Local Deep Research are open source and free to self-host. Your costs depend on how you run them. With a local model on your own computer you pay nothing extra, but a capable model needs a decent GPU. If you connect a cloud model like OpenAI, Anthropic or Gemini instead, you pay that provider for usage."
+      },
+      {
+        "question": "Khoj vs Local Deep Research: which should I use?",
+        "answer": "Pick Khoj if you want a personal assistant that knows your notes, PDFs and other documents, connects to Obsidian or Emacs, and can email you scheduled briefings. Pick Local Deep Research if your main goal is thorough research reports with citations from many sources, including arXiv and PubMed. Khoj is in maintenance mode, so expect fewer new features."
+      }
+    ],
+    "Postman": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Hoppscotch is the closest in feel, with collections, environments, team workspaces and support for REST and GraphQL, and you can use it on the web, desktop or self-host it. Bruno is the pick if you want a local-only app that stores collections in a folder you can track with Git. {top} currently has the most GitHub stars on this page."
+      },
+      {
+        "question": "Can I import my collections from {saas}?",
+        "answer": "Yes, both projects document importing {saas} collections, so you can move existing requests without retyping them. Export your collection and environments from {saas}, then use the import option in the new app. Scripts and tests may need small changes because each tool has its own scripting setup, so check the import docs and run a few requests to confirm."
+      },
+      {
+        "question": "Is there an offline alternative to {saas}?",
+        "answer": "Yes. Bruno is offline-only and its team says there are no plans to add cloud sync. Your collections live in a folder on your own computer. Hoppscotch also supports offline use and can run on-prem, and it has a desktop app. If you need to share work with teammates without a cloud service, Bruno users usually share collections through Git."
+      },
+      {
+        "question": "Hoppscotch vs Bruno: which should I use?",
+        "answer": "Choose Hoppscotch if your team wants shared workspaces and collections, a web app with no install, or a self-hosted server everyone signs in to. Choose Bruno if you prefer a desktop app that keeps everything on your machine and lets you review API changes in pull requests like code. Bruno also has a CLI for running collections in CI."
+      }
+    ],
+    "Shopify": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "If you want something that looks like a ready-made store, Openfront comes closest, with an admin dashboard, customer storefront, Stripe and PayPal payments, and inventory tools. If you have developers and need custom flows, Medusa and Saleor give you more freedom. {top} is currently the most starred project in this list."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Openfront, Medusa and Saleor are open source and can run on your own servers. Medusa needs Node.js and a PostgreSQL database, and you can create a project with its create-medusa-app command. Medusa and Saleor also offer managed cloud options. Plan for some developer time either way, since you are responsible for hosting, updates, backups and security."
+      },
+      {
+        "question": "Is there a {saas} alternative that doesn't need a developer?",
+        "answer": "These tools are less plug-and-play than {saas}. Openfront is the most complete out of the box, since it includes a storefront and admin dashboard, and it adds a built-in AI assistant for managing products and prices. Medusa and Saleor are built for developers to customize. If no one on your team can run a server, look for a hosted version first."
+      },
+      {
+        "question": "Medusa vs Saleor: which should I use?",
+        "answer": "Both are built for developers. Saleor is headless and API-only, using GraphQL, with built-in multichannel control of pricing, currency and stock. Medusa provides commerce modules plus a framework for customization, with an admin dashboard and an optional Next.js starter storefront. Pick Saleor if your team likes GraphQL, and Medusa if you want to work in TypeScript and Node.js."
+      }
+    ],
+    "Tailscale": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For a homelab or a small group already used to {saas}, Headscale is the closest, since it is a self-hosted version of the Tailscale control server. For a company that wants access policies and an admin UI, NetBird is a strong pick. Netmaker suits site-to-site and multi-cloud setups. {top} currently has the most GitHub stars on this page."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Headscale is built for self-hosting and covers a single tailnet. NetBird has a quickstart for a Linux VM with a public domain, using Docker Compose. Netmaker offers an install script for an Ubuntu cloud VM with a public IP. Each one lists the ports and DNS setup it needs, so read the install docs before you start."
+      },
+      {
+        "question": "Can I use the Tailscale apps with Headscale?",
+        "answer": "Headscale is designed to stand in for the Tailscale control server, so devices connect to it using Tailscale clients pointed at your own server. Support differs by operating system and client version, so check the client and OS support page in the Headscale docs before you move your devices over. NetBird and Netmaker use their own clients."
+      },
+      {
+        "question": "NetBird vs Netmaker: which should I use?",
+        "answer": "NetBird focuses on connecting people and machines with a peer-to-peer WireGuard overlay and managing who can reach what from one admin UI, which suits remote access for teams. Netmaker focuses on automating WireGuard networks between data centers, clouds and edge devices, including site-to-site and Kubernetes setups. Both offer a managed cloud version and a self-hosted one."
+      }
+    ],
+    "WeTransfer": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Gokapi is the safest choice on this page right now. It handles expiring shares, user roles, file requests from outside people, encryption and optional S3 storage, and it runs on Docker or bare metal. Palmr is archived, and YouTransfer is looking for a new maintainer, so both carry more risk for long-term use. {top} currently leads by GitHub stars."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Gokapi can be started with a single Docker command, or run directly on Linux, macOS or Windows. YouTransfer has a Docker image as well. Palmr uses SQLite and local file storage for easy setup, with optional S3 storage, but it is archived. Since you store the files, plan enough disk space or object storage for large uploads."
+      },
+      {
+        "question": "Is there a {saas} alternative with expiring links?",
+        "answer": "Yes. Gokapi removes shared files automatically after a set number of downloads or days, which is close to how {saas} links work. It also lets you create a link that others can use to upload files to you. Check each tool's docs for the exact expiry and password options, since they differ between projects."
+      },
+      {
+        "question": "Is Palmr still maintained?",
+        "answer": "No. Palmr's README says the project has been archived because its solo developer is focusing on other projects. It was also marked as beta and not recommended for production. You can still run it or fork it, but it is unlikely to get updates or security fixes. Gokapi is a better choice for something you plan to keep running."
+      }
+    ],
+    "Zoom": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For everyday meetings, Jitsi Meet is the easiest switch. People join from a browser or the mobile apps, and you can self-host it with Debian packages or Docker. BigBlueButton is better for teaching, with shared slides, whiteboards, polls and recordings. MiroTalk SFU is a good fit if you need recording, room passwords and an API. {top} has the most stars here."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Jitsi Meet has a free public service at meet.jit.si, and you can also run it on your own server. BigBlueButton, MiroTalk SFU and Nettu Meet are open source and free to self-host. Running your own video server does cost something in hosting and bandwidth, and larger meetings need more server power, so test with your usual group size."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Jitsi Meet provides Debian packages and a Docker setup, with a step-by-step handbook. BigBlueButton installs on Ubuntu 24.04 with its bbb-install.sh script. MiroTalk SFU runs on Node.js and has self-hosting docs. Nettu Meet needs Node.js, Redis and MongoDB. Video needs good bandwidth, so plan your server around how many people join at once."
+      },
+      {
+        "question": "Jitsi Meet vs BigBlueButton: which should I use?",
+        "answer": "Jitsi Meet is the better general meeting tool: quick to join from a browser, with chat, polls, screen sharing and virtual backgrounds. BigBlueButton is built for online teaching, with slides and whiteboard annotations, multi-user whiteboards, polling and recording for playback. Pick Jitsi for team calls and BigBlueButton for classes, tutoring or training."
+      }
+    ],
+    "Buffer / Hootsuite": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "It depends on how you work. If you post on your own and mostly use Facebook, X or the open networks like Mastodon and Bluesky, Mixpost is easy to start with. If you manage several brands or clients and need approvals and team roles, BrightBean Studio fits better. {top} is currently the most starred option on this page."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Both {tools} are open source, so you can run them on your own server without a license fee. Mixpost's free Lite edition covers one person and a set of networks, while some extra networks and team features sit in its paid Pro edition. BrightBean Studio says it has no per-seat or per-channel limits. Check each project's docs for current details."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes, that is the main point of these tools. Mixpost and BrightBean Studio both run on your own server, so your connected accounts, posts and media stay with you. BrightBean Studio offers a Docker setup, and Mixpost has a Docker install guide in its docs. You will still need to create your own app keys with each social network you connect."
+      },
+      {
+        "question": "Mixpost vs BrightBean Studio: which should I use?",
+        "answer": "Pick Mixpost if you are a solo creator who wants a clean calendar and posting to Facebook, X, Mastodon, Bluesky and Pixelfed. Pick BrightBean Studio if you need Instagram, LinkedIn, TikTok or YouTube in the free version, or if you work with a team or clients and want approval workflows and a shared inbox for comments."
+      }
+    ],
+    "Contentful": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Strapi is the most familiar swap for most teams, since it is a headless CMS with a content editor and APIs, much like {saas}. Payload is a strong pick if your site is built with Next.js. Directus is best when you already have a database and want an admin panel and API on top of it. {top} is currently the most starred of the {count}."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Strapi, Payload and Directus can all run on your own server, so your content and media live in a database you control. Each project has setup guides in its docs, including ways to run it in production. You will be responsible for updates, backups and scaling, which {saas} handles for you today."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "There is no one-click path we can confirm for every tool on this page. A common approach is to export your {saas} space, recreate the content types in the new CMS, and write a small script that loads the entries through its API. Check each project's docs and community for migration guides before you plan the move."
+      },
+      {
+        "question": "Strapi vs Payload vs Directus: which should I use?",
+        "answer": "Choose Strapi if you want a well known headless CMS with an editor that non-developers can use. Choose Payload if your team works in Next.js and wants the CMS inside the same TypeScript codebase. Choose Directus if you already have a SQL database and want instant APIs and an admin panel for it without reshaping your data."
+      }
+    ],
+    "Evernote": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "For most people Joplin is the easiest move. It has notebooks, tags, a web clipper, apps for desktop and mobile, and it can import notes exported from {saas}. If privacy is your main reason for leaving, Notesnook and Standard Notes encrypt everything end to end. {top} is currently the most starred of the {count} tools on this page."
+      },
+      {
+        "question": "Can I import my notes from {saas}?",
+        "answer": "Yes, with some tools. Joplin can import notes exported from {saas}, including formatting, images, attachments and metadata. Notesnook also has an importer for other note apps. For the rest of {tools}, check each project's docs, since import support varies. Export your notes from {saas} first so you have a full backup either way."
+      },
+      {
+        "question": "Is there a free, private alternative to {saas}?",
+        "answer": "Yes. Every tool listed here is open source and free to use. Notesnook and Standard Notes are built around end-to-end encryption, so the server cannot read your notes. Joplin can encrypt notes when it syncs. Self-hosted apps like Memos, Blinko and NoteDiscovery keep your notes on a server you control."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Memos, Blinko, Trilium and NoteDiscovery are built to run on your own server, and several of them offer Docker setups. Joplin can sync through your own storage, such as Nextcloud or WebDAV. If you want a simple personal timeline, try Memos. If you want a deep knowledge base with linked notes, try Trilium."
+      }
+    ],
+    "Heroku / Vercel": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "If you want a web dashboard and one-click services like databases, Coolify and Dokploy are the closest match to {saas}. If you like the command line and a git push to deploy, Dokku is a well known choice. {top} is currently the most starred of the {count} tools here. Pick based on how much you want to manage yourself."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative on my own server?",
+        "answer": "Yes, every tool on this page runs on infrastructure you control. Most are built on Docker. Coolify, Dokploy and Dokku work well on a single server. Uncloud spreads apps across several Docker hosts without Kubernetes. Kubero and bex run on Kubernetes. Note that bex says it is still in active development and not ready for production yet."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. All {count} tools are open source, so the software itself is free. You still pay for the servers you run them on. Sidekick, for example, turns a single Ubuntu VPS into a deploy target with HTTPS and zero downtime deploys. Some projects also offer a paid hosted version, so check each one's docs for details."
+      },
+      {
+        "question": "Coolify vs Dokku: which should I use?",
+        "answer": "Choose Coolify if you want a web interface, built-in databases and a large set of one-click services, much like a hosted platform. Choose Dokku if you prefer a lighter, command-line tool that works like Heroku, with git push deploys and plugins. Both run on your own server. Try each on a test machine before moving production apps."
+      }
+    ],
+    "LaunchDarkly": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Flagsmith and FeatBit are both solid choices. Flagsmith covers feature flags, remote config, user segments and A/B testing, with SDKs for 15+ languages. FeatBit offers targeted rollouts, instant rollback and A/B testing, and fits well if your team uses .NET. {top} is currently the more starred of the two."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. Flagsmith can be started with Docker Compose and also runs in other setups described in its docs. FeatBit offers Docker Compose for trying it out and Helm charts for Kubernetes. Self-hosting keeps your flag rules and user data inside your own network, which is often the main reason teams look for a {saas} alternative."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Both {tools} are open source, so you can self-host them without a license fee. Flagsmith's open-source build is free, and it also has a paid Enterprise edition. FeatBit has a free self-hosted version and a hosted cloud option. Check each project's site for what is included in each edition."
+      },
+      {
+        "question": "Flagsmith vs FeatBit: which should I use?",
+        "answer": "Pick Flagsmith if you want a wide choice of SDKs, remote config and an easy Docker Compose start. Pick FeatBit if your stack leans on .NET or you want its Bayesian A/B testing and Kubernetes Helm charts. Both handle gradual rollouts and segments, so trying each with one small feature is the quickest way to decide."
+      }
+    ],
+    "Okta / Auth0": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Keycloak is the long-standing choice and supports standards like OpenID Connect and SAML. Authentik and Zitadel are often picked by teams that want a more modern setup. If you only need simple passkey login for a few apps, Pocket ID is much lighter. {top} is currently the most starred of the {count} tools here."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. All of {tools} can run on your own infrastructure, which keeps user data and login records in your hands. Pocket ID and Authentik recommend Docker for setup. Running your own identity server is serious work, so plan for updates, backups and security patches. Check each project's docs for production guidance."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Every tool on this page is open source, so there is no per-user license fee when you self-host. Some projects, like Authgear and Zitadel, also offer a hosted cloud service, but the self-hosted code is free to use under its license. Read the license of each project to see how it fits your use."
+      },
+      {
+        "question": "Keycloak vs Pocket ID: which should I use?",
+        "answer": "Use Keycloak if you need a full identity platform with many login methods, protocols and admin options for a company or product. Use Pocket ID if you want something small and easy for a home lab or a handful of apps, and you are happy with passkey-only sign-in. Its own README notes that Keycloak can be too complex for simple needs."
+      }
+    ],
+    "Pingdom": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Uptime Kuma is the easiest place to start. It checks HTTP, TCP, ping, DNS and more, and sends alerts to over 90 services like Slack, Telegram and email. Gatus is great if you prefer setting checks in a config file. CheckCle adds server and SSL monitoring. {top} is currently the most starred of the {count}."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. {tools} are all open source and free to run on your own server. You only pay for the machine they run on. One thing to keep in mind: a self-hosted monitor checks from one place, so if that server goes down, your alerts stop too. Some people run a second monitor elsewhere for that reason."
+      },
+      {
+        "question": "Can I make a public status page with a {saas} alternative?",
+        "answer": "Yes. Uptime Kuma supports multiple status pages and can map them to your own domains. Gatus is built around an automated status page with alerting and incident support. CheckCle also offers public status pages. This lets you show customers what is up or down without paying for a separate status page service."
+      },
+      {
+        "question": "Uptime Kuma vs Gatus: which should I use?",
+        "answer": "Choose Uptime Kuma if you want to add and manage monitors through a web interface with no config files. Choose Gatus if you like keeping checks in a YAML file you can store in git, which suits developers and Kubernetes setups. Both run in Docker and both send alerts to many services, including Slack and Discord."
+      }
+    ],
+    "Pushover": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "It mostly depends on your phone. Gotify is a strong pick for Android, with a web interface, user and app management, and an Android app. Bark Server pairs with the Bark app to send custom notifications to an iPhone. Both are simple to run and easy to call from scripts. {top} is currently the more starred of the two."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes, both {tools} are made for self-hosting. Bark Server has a ready Docker image and a Docker Compose file in its README. Gotify is a small Go server you can run on your own machine, and Docker images are available too. Once it runs, you send notifications with a simple HTTP request from any script or app."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Gotify and Bark Server are open source and free to run. You only need a small server or home machine that your phone can reach. Many monitoring tools can send alerts to them directly, so they fit nicely into a self-hosted setup. Check each project's docs for the client apps and setup steps."
+      },
+      {
+        "question": "Gotify vs Bark: which should I use?",
+        "answer": "Use Gotify if you are on Android or want a web interface where you can see and manage messages and apps. Use Bark if you are on an iPhone, since Bark Server is the backend for the Bark iOS app. If your household has both kinds of phones, you could run both, as each server is lightweight."
+      }
+    ],
+    "Slack": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Mattermost is often the easiest switch because its channels and layout feel familiar to {saas} users. Rocket.Chat is a good fit for organizations with strict security needs. Zulip is the best choice if your team struggles to follow busy channels, since every message lives in a topic. {top} is currently the most starred of the {count}."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "Some tools have guides for this. Zulip has an official import from {saas} in its help center, and Mattermost has a {saas} migration guide in its documentation. For Rocket.Chat, check its docs for current import options. Results depend on what your {saas} plan lets you export, so test with a copy first."
+      },
+      {
+        "question": "Can I self-host a {saas} alternative?",
+        "answer": "Yes. {tools} can all run on your own servers. Zulip can be installed on Ubuntu or Debian, or run in Docker. Mattermost and Rocket.Chat also offer self-hosted setups. Keep in mind that you take over updates, backups and uptime, so plan for some admin time each month."
+      },
+      {
+        "question": "Mattermost vs Zulip: which should I use?",
+        "answer": "Pick Mattermost if you want something that looks and works much like {saas}, with channels and threads, so your team needs little training. Pick Zulip if your team has lots of parallel discussions, because its topics keep each conversation separate and easy to catch up on later. Both are open source and can be self-hosted."
+      }
+    ],
+    "Toggl": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Solidtime is the closest to {saas} in look and feel, with a modern interface built for freelancers and agencies. Kimai is a strong choice for teams and companies that need invoices, rates, budgets and detailed permissions. {top} is currently the more starred of the two. Both run in a web browser and support multiple users."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "Yes, with solidtime. Its README lists {saas} as a supported import source, along with Clockify and a time entry CSV format. For Kimai, check its docs and plugin store for current import options. Either way, export your full history from {saas} before you cancel, so you keep a backup."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Solidtime and Kimai are both open source and free to self-host. Both also offer a paid hosted version if you do not want to run a server. Kimai has a plugin store, and some plugins may cost extra. Check each project's site for details on what is included."
+      },
+      {
+        "question": "Solidtime vs Kimai: which should I use?",
+        "answer": "Choose solidtime if you want a fresh, simple tracker that feels like {saas} and an easy way to bring over your old entries. Choose Kimai if you need invoicing, LDAP or SAML login, two-factor auth, customer rates and budgets. Kimai suits larger teams, while solidtime is quicker to pick up for freelancers."
+      }
+    ],
+    "YNAB": [
+      {
+        "question": "What is the best open-source alternative to {saas}?",
+        "answer": "Actual is the closest fit, since it uses envelope budgeting like {saas} and runs as a local-first app. Firefly III suits people who want detailed tracking, rules and reports. ezBookkeeping is a lighter option with strong import support and a mobile-friendly web app. {top} is currently the most starred of the {count}."
+      },
+      {
+        "question": "Can I import my data from {saas}?",
+        "answer": "Yes, with Actual. Its documentation has migration guides for both the current {saas} and the older YNAB4. Firefly III and ezBookkeeping can import from common files like CSV, and ezBookkeeping also reads OFX, QIF and more. Check each project's docs for the exact steps before you switch."
+      },
+      {
+        "question": "Is there a free alternative to {saas}?",
+        "answer": "Yes. Actual, Firefly III and ezBookkeeping are all open source and free to use. Actual even has desktop apps for Windows, Mac and Linux that run on your own device. Firefly III and ezBookkeeping are self-hosted web apps with Docker images, so you need a small server or home machine."
+      },
+      {
+        "question": "Actual vs Firefly III: which should I use?",
+        "answer": "Pick Actual if you like the {saas} style of giving every dollar a job, and want something that feels familiar right away. Pick Firefly III if you care more about tracking where money goes, with categories, tags, rules and reports. Firefly III takes more setup, while Actual is quicker to start with."
+      }
     ]
   }
 }

@@ -1,5 +1,6 @@
 import rawData from '../data/software.json';
 import faqData from '../data/faqs.json';
+import introData from '../data/intros.json';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -57,6 +58,12 @@ export function getSaasAlternatives(): string[] {
 export function getFaqs(saas: string): Faq[] {
   const map = (faqData as { faqs: Record<string, Faq[]> }).faqs;
   return map[saas] ?? [];
+}
+
+/** Hand-written intro for an alternative page, from data/intros.json (empty string when none). */
+export function getIntro(saas: string): string {
+  const map = (introData as { intros: Record<string, string> }).intros;
+  return map[saas] ?? '';
 }
 
 export function getGeneratedAt(): string {

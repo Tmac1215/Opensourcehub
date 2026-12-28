@@ -16,6 +16,7 @@ import {
   formatDate,
   displayLicense,
   getFaqs,
+  getIntro,
   getGeneratedAt,
   getSiteUrl,
   type Faq,
@@ -228,6 +229,7 @@ export default function AlternativePage({ params }: { params: { slug: string } }
   const related  = getSaasAlternativesByPopularity(2).filter(s => s !== saas).slice(0, 10);
   const year     = new Date().getFullYear();
   const summary  = buildSummary(saas, tools);
+  const intro    = fillFaq(getIntro(saas), faqVars);
   const topLicense = displayLicense(topPick.license);
   const dockerCount = tools.filter(t => t.has_docker).length;
 
@@ -283,9 +285,13 @@ export default function AlternativePage({ params }: { params: { slug: string } }
             </h1>
 
             <p className="text-lg text-slate-400 mb-4 max-w-2xl leading-relaxed">
-              Looking to move off {saas}? These free, open-source tools can be self-hosted, which means you
-              keep control of your data and avoid per-seat pricing. Hosting a small instance typically
-              starts around <strong className="text-white">$5/month</strong> on a VPS.
+              {intro || (
+                <>
+                  Looking to move off {saas}? These free, open-source tools can be self-hosted, which means you
+                  keep control of your data and avoid per-seat pricing. Hosting a small instance typically
+                  starts around <strong className="text-white">$5/month</strong> on a VPS.
+                </>
+              )}
             </p>
 
             <p className="text-base text-slate-400 mb-8 max-w-2xl leading-relaxed">
