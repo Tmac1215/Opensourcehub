@@ -54,6 +54,11 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       url: `/alternative/${params.slug}`,
       siteName: 'OpenSourceHub',
       locale: 'en_US',
+      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: `Open-source alternatives to ${saas}` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      images: ['/opengraph-image'],
     },
     alternates: {
       canonical: `/alternative/${params.slug}`,

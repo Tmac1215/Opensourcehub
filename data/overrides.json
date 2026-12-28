@@ -31,7 +31,7 @@
     },
     "usememos/memos": {
       "category": "Notes & Docs",
-      "saas_alternative": ""
+      "saas_alternative": "Evernote"
     },
     "coollabsio/coolify": {
       "category": "Deployment & Hosting",
@@ -95,7 +95,7 @@
     },
     "khoj-ai/khoj": {
       "category": "AI & LLMs",
-      "saas_alternative": ""
+      "saas_alternative": "Perplexity"
     },
     "glanceapp/glance": {
       "category": "Homelab & Dashboards",
@@ -144,7 +144,7 @@
     },
     "Zackriya-Solutions/meetily": {
       "category": "AI & LLMs",
-      "saas_alternative": ""
+      "saas_alternative": "Otter.ai"
     },
     "vxcontrol/pentagi": {
       "category": "Auth & Security",
@@ -165,7 +165,7 @@
     },
     "ArchiveBox/ArchiveBox": {
       "category": "Productivity",
-      "saas_alternative": ""
+      "saas_alternative": "Pocket"
     },
     "hwdsl2/setup-ipsec-vpn": {
       "category": "Networking",
@@ -205,7 +205,7 @@
     },
     "fosrl/pangolin": {
       "category": "Networking",
-      "saas_alternative": ""
+      "saas_alternative": "ngrok"
     },
     "chaitin/SafeLine": {
       "category": "Auth & Security",
@@ -286,7 +286,7 @@
     },
     "cachethq/cachet": {
       "category": "Monitoring",
-      "saas_alternative": ""
+      "saas_alternative": "Statuspage"
     },
     "alexta69/metube": {
       "category": "Media & Photos",
@@ -294,8 +294,7 @@
     },
     "oblien/openship": {
       "category": "Deployment & Hosting",
-      "saas_alternative": "",
-      "display_name": "Openship (oblien)"
+      "saas_alternative": "Heroku / Vercel"
     },
     "liketrek/TREK": {
       "category": "Productivity",
@@ -343,7 +342,7 @@
     },
     "TwiN/gatus": {
       "category": "Monitoring",
-      "saas_alternative": ""
+      "saas_alternative": "Pingdom"
     },
     "illacloud/illa-builder": {
       "category": "Low-Code & Internal Tools",
@@ -387,7 +386,7 @@
     },
     "blinkospace/blinko": {
       "category": "Notes & Docs",
-      "saas_alternative": ""
+      "saas_alternative": "Evernote"
     },
     "getumbrel/llama-gpt": {
       "category": "AI & LLMs",
@@ -443,7 +442,7 @@
     },
     "pocket-id/pocket-id": {
       "category": "Auth & Security",
-      "saas_alternative": ""
+      "saas_alternative": "Okta / Auth0"
     },
     "pacifio/atlas": {
       "category": "AI & LLMs",
@@ -463,11 +462,11 @@
     },
     "highlight/highlight": {
       "category": "Monitoring",
-      "saas_alternative": ""
+      "saas_alternative": "Bugsnag / Rollbar"
     },
     "LearningCircuit/local-deep-research": {
       "category": "AI & LLMs",
-      "saas_alternative": ""
+      "saas_alternative": "Perplexity"
     },
     "wealthfolio/wealthfolio": {
       "category": "Finance & ERP",
@@ -483,7 +482,7 @@
     },
     "solidtime-io/solidtime": {
       "category": "Project Management",
-      "saas_alternative": ""
+      "saas_alternative": "Toggl"
     },
     "homarr-labs/dashboard-icons": {
       "category": "Other",
@@ -499,7 +498,7 @@
     },
     "PrivateBin/PrivateBin": {
       "category": "Notes & Docs",
-      "saas_alternative": ""
+      "saas_alternative": "Pastebin"
     },
     "deeplethe/utopia": {
       "category": "AI & LLMs",
@@ -770,6 +769,398 @@
     "colanode/colanode": {
       "category": "Notes & Docs",
       "saas_alternative": "Notion"
+    },
+    "go-vikunja/vikunja": {
+      "category": "Project Management",
+      "saas_alternative": "Trello"
+    },
+    "BaldissaraMatheus/Tasks.md": {
+      "category": "Project Management",
+      "saas_alternative": "Trello"
+    },
+    "gamosoft/NoteDiscovery": {
+      "category": "Notes & Docs",
+      "saas_alternative": "Evernote"
+    },
+    "Kovah/LinkAce": {
+      "category": "Productivity",
+      "saas_alternative": "Pocket"
+    },
+    "shaarli/Shaarli": {
+      "category": "Productivity",
+      "saas_alternative": "Pocket"
+    },
+    "goniszewski/grimoire": {
+      "category": "Productivity",
+      "saas_alternative": "Pocket"
+    },
+    "operacle/checkcle": {
+      "category": "Monitoring",
+      "saas_alternative": "Pingdom"
+    },
+    "milesmcc/shynet": {
+      "category": "Analytics",
+      "saas_alternative": "Google Analytics"
+    },
+    "msgbyte/tianji": {
+      "category": "Monitoring",
+      "saas_alternative": "Google Analytics"
+    },
+    "netdata/netdata": {
+      "category": "Monitoring",
+      "saas_alternative": "Datadog"
+    },
+    "ClickHouse/ClickStack": {
+      "category": "Monitoring",
+      "saas_alternative": "Datadog"
+    },
+    "uptrace/uptrace": {
+      "category": "Monitoring",
+      "saas_alternative": "Datadog"
+    },
+    "parseablehq/parseable": {
+      "category": "Monitoring",
+      "saas_alternative": "Datadog"
+    },
+    "apache/hertzbeat": {
+      "category": "Monitoring",
+      "saas_alternative": "Datadog"
+    },
+    "blackcandy-org/blackcandy": {
+      "category": "Media & Photos",
+      "saas_alternative": "Spotify"
+    },
+    "sentriz/gonic": {
+      "category": "Media & Photos",
+      "saas_alternative": "Spotify"
+    },
+    "IrosTheBeggar/mStream": {
+      "category": "Media & Photos",
+      "saas_alternative": "Spotify"
+    },
+    "swingmx/swingmusic": {
+      "category": "Media & Photos",
+      "saas_alternative": "Spotify"
+    },
+    "zoriya/Kyoo": {
+      "category": "Media & Photos",
+      "saas_alternative": "Plex / Netflix"
+    },
+    "nilsteampassnet/TeamPass": {
+      "category": "Auth & Security",
+      "saas_alternative": "1Password"
+    },
+    "lesspass/lesspass": {
+      "category": "Auth & Security",
+      "saas_alternative": "1Password"
+    },
+    "dromara/MaxKey": {
+      "category": "Auth & Security",
+      "saas_alternative": "Okta / Auth0"
+    },
+    "fmeringdal/nettu-meet": {
+      "category": "Chat & Messaging",
+      "saas_alternative": "Zoom"
+    },
+    "windmill-labs/windmill": {
+      "category": "Low-Code & Internal Tools",
+      "saas_alternative": "Retool"
+    },
+    "AtalayaLabs/OxiCloud": {
+      "category": "File Storage",
+      "saas_alternative": "Google Drive / Dropbox"
+    },
+    "dittofeed/dittofeed": {
+      "category": "Email",
+      "saas_alternative": "Mailchimp"
+    },
+    "MightyMoud/sidekick": {
+      "category": "Deployment & Hosting",
+      "saas_alternative": "Heroku / Vercel"
+    },
+    "psviderski/uncloud": {
+      "category": "Deployment & Hosting",
+      "saas_alternative": "Heroku / Vercel"
+    },
+    "LibreChat-AI/LibreChat": {
+      "category": "AI & LLMs",
+      "saas_alternative": "ChatGPT"
+    },
+    "sugarforever/chat-ollama": {
+      "category": "AI & LLMs",
+      "saas_alternative": "ChatGPT"
+    },
+    "Finb/bark-server": {
+      "category": "Productivity",
+      "saas_alternative": "Pushover"
+    },
+    "sethcottle/littlelink": {
+      "category": "Productivity",
+      "saas_alternative": "Linktree"
+    },
+    "LinkStackOrg/LinkStack": {
+      "category": "Productivity",
+      "saas_alternative": "Linktree"
+    },
+    "isso-comments/isso": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Disqus"
+    },
+    "umputun/remark42": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Disqus"
+    },
+    "walinejs/waline": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Disqus"
+    },
+    "ArtalkJS/Artalk": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Disqus"
+    },
+    "YouTransfer/YouTransfer": {
+      "category": "File Storage",
+      "saas_alternative": "WeTransfer"
+    },
+    "kyantech/Palmr": {
+      "category": "File Storage",
+      "saas_alternative": "WeTransfer"
+    },
+    "Forceu/Gokapi": {
+      "category": "File Storage",
+      "saas_alternative": "WeTransfer"
+    },
+    "kimai/kimai": {
+      "category": "Finance & ERP",
+      "saas_alternative": "Toggl"
+    },
+    "inovector/mixpost": {
+      "category": "CRM & Marketing",
+      "saas_alternative": "Buffer / Hootsuite"
+    },
+    "brightbeanxyz/brightbean-studio": {
+      "category": "CRM & Marketing",
+      "saas_alternative": "Buffer / Hootsuite"
+    },
+    "krateng/maloja": {
+      "category": "Media & Photos",
+      "saas_alternative": "Last.fm"
+    },
+    "Yooooomi/your_spotify": {
+      "category": "Media & Photos",
+      "saas_alternative": "Last.fm"
+    },
+    "CorentinTh/enclosed": {
+      "category": "Notes & Docs",
+      "saas_alternative": "Pastebin"
+    },
+    "Django-CRM/Django-CRM": {
+      "category": "CRM & Marketing",
+      "saas_alternative": "HubSpot CRM"
+    },
+    "relaticle/relaticle": {
+      "category": "CRM & Marketing",
+      "saas_alternative": "HubSpot CRM"
+    },
+    "Flagsmith/flagsmith": {
+      "category": "Developer Tools",
+      "saas_alternative": "LaunchDarkly"
+    },
+    "featbit/featbit": {
+      "category": "Developer Tools",
+      "saas_alternative": "LaunchDarkly"
+    },
+    "wger-project/wger": {
+      "category": "Productivity",
+      "saas_alternative": "MyFitnessPal"
+    },
+    "CodeWithCJ/SparkyFitness": {
+      "category": "Productivity",
+      "saas_alternative": "MyFitnessPal"
+    },
+    "mediacms-io/mediacms": {
+      "category": "Media & Photos",
+      "saas_alternative": "YouTube"
+    },
+    "WWBN/AVideo": {
+      "category": "Media & Photos",
+      "saas_alternative": "YouTube"
+    },
+    "Vexa-ai/vexa": {
+      "category": "AI & LLMs",
+      "saas_alternative": "Otter.ai"
+    },
+    "evidence-dev/evidence": {
+      "category": "Analytics",
+      "saas_alternative": "Looker"
+    },
+    "lightdash/lightdash": {
+      "category": "Analytics",
+      "saas_alternative": "Looker"
+    },
+    "mayswind/ezbookkeeping": {
+      "category": "Finance & ERP",
+      "saas_alternative": "YNAB"
+    },
+    "wekan/wekan": {
+      "category": "Project Management",
+      "saas_alternative": "Trello"
+    },
+    "mattermost/focalboard": {
+      "category": "Project Management",
+      "saas_alternative": "Trello"
+    },
+    "dani-garcia/vaultwarden": {
+      "category": "Auth & Security",
+      "saas_alternative": "1Password"
+    },
+    "bitwarden/server": {
+      "category": "Auth & Security",
+      "saas_alternative": "1Password"
+    },
+    "jitsi/jitsi-meet": {
+      "category": "Chat & Messaging",
+      "saas_alternative": "Zoom"
+    },
+    "bigbluebutton/bigbluebutton": {
+      "category": "Chat & Messaging",
+      "saas_alternative": "Zoom"
+    },
+    "nocodb/nocodb": {
+      "category": "Low-Code & Internal Tools",
+      "saas_alternative": "Airtable"
+    },
+    "chatwoot/chatwoot": {
+      "category": "CRM & Marketing",
+      "saas_alternative": "Intercom"
+    },
+    "keycloak/keycloak": {
+      "category": "Auth & Security",
+      "saas_alternative": "Okta / Auth0"
+    },
+    "goauthentik/authentik": {
+      "category": "Auth & Security",
+      "saas_alternative": "Okta / Auth0"
+    },
+    "zitadel/zitadel": {
+      "category": "Auth & Security",
+      "saas_alternative": "Okta / Auth0"
+    },
+    "supabase/supabase": {
+      "category": "Backend / BaaS",
+      "saas_alternative": "Firebase"
+    },
+    "pocketbase/pocketbase": {
+      "category": "Backend / BaaS",
+      "saas_alternative": "Firebase"
+    },
+    "ONLYOFFICE/DocumentServer": {
+      "category": "Notes & Docs",
+      "saas_alternative": "Google Docs"
+    },
+    "medusajs/medusa": {
+      "category": "Finance & ERP",
+      "saas_alternative": "Shopify"
+    },
+    "saleor/saleor": {
+      "category": "Finance & ERP",
+      "saas_alternative": "Shopify"
+    },
+    "mattermost/mattermost": {
+      "category": "Chat & Messaging",
+      "saas_alternative": "Slack"
+    },
+    "RocketChat/Rocket.Chat": {
+      "category": "Chat & Messaging",
+      "saas_alternative": "Slack"
+    },
+    "zulip/zulip": {
+      "category": "Chat & Messaging",
+      "saas_alternative": "Slack"
+    },
+    "makeplane/plane": {
+      "category": "Project Management",
+      "saas_alternative": "Jira"
+    },
+    "twentyhq/twenty": {
+      "category": "CRM & Marketing",
+      "saas_alternative": "HubSpot CRM"
+    },
+    "formbricks/formbricks": {
+      "category": "Forms & Documents",
+      "saas_alternative": "Typeform"
+    },
+    "heyform/heyform": {
+      "category": "Forms & Documents",
+      "saas_alternative": "Typeform"
+    },
+    "grafana/grafana": {
+      "category": "Monitoring",
+      "saas_alternative": "Datadog"
+    },
+    "laurent22/joplin": {
+      "category": "Notes & Docs",
+      "saas_alternative": "Evernote"
+    },
+    "standardnotes/app": {
+      "category": "Notes & Docs",
+      "saas_alternative": "Evernote"
+    },
+    "hoppscotch/hoppscotch": {
+      "category": "Developer Tools",
+      "saas_alternative": "Postman"
+    },
+    "usebruno/bruno": {
+      "category": "Developer Tools",
+      "saas_alternative": "Postman"
+    },
+    "calcom/cal.com": {
+      "category": "Productivity",
+      "saas_alternative": "Calendly"
+    },
+    "activepieces/activepieces": {
+      "category": "Automation",
+      "saas_alternative": "Zapier"
+    },
+    "PostHog/posthog": {
+      "category": "Analytics",
+      "saas_alternative": "Google Analytics"
+    },
+    "gitlabhq/gitlabhq": {
+      "category": "Git & Code Hosting",
+      "saas_alternative": "GitHub"
+    },
+    "juanfont/headscale": {
+      "category": "Networking",
+      "saas_alternative": "Tailscale"
+    },
+    "netbirdio/netbird": {
+      "category": "Networking",
+      "saas_alternative": "Tailscale"
+    },
+    "strapi/strapi": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Contentful"
+    },
+    "directus/directus": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Contentful"
+    },
+    "payloadcms/payload": {
+      "category": "CMS & Blogging",
+      "saas_alternative": "Contentful"
+    },
+    "openstatusHQ/openstatus": {
+      "category": "Monitoring",
+      "saas_alternative": "Statuspage"
+    },
+    "actualbudget/actual": {
+      "category": "Finance & ERP",
+      "saas_alternative": "YNAB"
+    },
+    "firefly-iii/firefly-iii": {
+      "category": "Finance & ERP",
+      "saas_alternative": "YNAB"
     }
   }
 }
