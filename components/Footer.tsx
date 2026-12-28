@@ -43,6 +43,20 @@ export default function Footer() {
                 src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1301242&theme=light&t=1793599000921"
               />
             </a>
+            <a
+              href="https://fazier.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block mt-3"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light"
+                width={120}
+                alt="Fazier badge"
+                loading="lazy"
+              />
+            </a>
           </div>
 
           {/* Browse */}
